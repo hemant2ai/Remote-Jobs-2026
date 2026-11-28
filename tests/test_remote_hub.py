@@ -24,13 +24,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class TestRemoteHubIntegrity(unittest.TestCase):
-    def test_companies_csv_has_52_valid_entries(self) -> None:
+    def test_companies_csv_has_valid_entries(self) -> None:
         path = ROOT / "companies.csv"
         with path.open("r", newline="", encoding="utf-8") as fh:
             reader = csv.DictReader(fh)
             self.assertEqual(reader.fieldnames, COMPANY_FIELDS)
             rows = list(reader)
-        self.assertEqual(len(rows), 52)
+        self.assertGreaterEqual(len(rows), 52)
         for row in rows:
             self.assertTrue(row["Company"])
             self.assertTrue(row["Career Link"].startswith(("http://", "https://")))
@@ -234,7 +234,7 @@ class TestSyncAndFilters(unittest.TestCase):
         if (ROOT / "Remote_Jobs.csv").exists():
             stats = compute_stats()
             self.assertGreater(stats["total_jobs"], 0)
-            self.assertEqual(stats["total_companies"], 52)
+            self.assertGreaterEqual(stats["total_companies"], 52)
 
 
 if __name__ == "__main__":

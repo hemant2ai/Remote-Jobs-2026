@@ -1,13 +1,13 @@
-# 🌍 Remote Jobs Hub 2026 — 52+ Companies & Live Feed Portal
+# 🌍 Remote Jobs Hub 2026 — Live Remote Jobs & Companies Portal
 
 [![CI Validation & Tests](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/ci.yml)
 [![Auto-Sync Remote Jobs](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/auto-sync.yml)
 
-A **centralized, auto-updated remote jobs hub** combining a curated directory of **52 remote-friendly tech companies** (Cloudflare, GitLab, Atlassian, Docker, Shopify, Automattic, Canonical, Buffer, Doist, Contra, and more) with **live auto-synced remote job openings** fetched every 6 hours.
+A **centralized, auto-updated remote jobs hub** combining a curated directory of **remote-friendly tech & AI companies** (Cloudflare, GitLab, Canonical, Elastic, Tailscale, PostHog, Supabase, Stripe, Databricks, Automattic, Doist, and more) with **live remote job openings** synced every 6 hours across **9 public ATS & remote job feeds**.
 
 - **Interactive Web Portal (GitHub Pages):** [`https://hemant2ai.github.io/Remote-Jobs-2026/`](https://hemant2ai.github.io/Remote-Jobs-2026/)
 - **Live Remote Jobs CSV:** [`Remote_Jobs.csv`](Remote_Jobs.csv)
-- **52 Companies Directory CSV:** [`companies.csv`](companies.csv)
+- **Tracked Companies CSV:** [`companies.csv`](companies.csv)
 
 ---
 
@@ -16,7 +16,7 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-28 (UTC)
 - **Live Remote Openings:** 2308 active remote jobs (59 with salary disclosed)
-- **Curated Remote Companies:** 52 companies (17 with live ATS feeds active)
+- **Curated Remote Companies:** 90 companies (49 with live ATS feeds active)
 - **Seniority Breakdown:** Mid-Level (`947`), Senior (`929`), Staff / Principal (`389`), Entry / Junior (`40`), Intern (`3`)
 - **Top Categories:** Engineering (`669`), Sales & Marketing (`466`), AI & Data (`244`), Cloud & DevOps (`148`), Product & Design (`125`)
 - **Feed Sources:** Live: Greenhouse (`1410`), Live: Ashby (`646`), Live: RemoteOK (`96`), Live: Jobicy (`50`), Live: WorkingNomads (`34`), Live: Lever (`23`), Live: Himalayas (`20`), Live: Remotive (`16`), Live: Arbeitnow (`13`)
@@ -28,12 +28,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 ```mermaid
 flowchart LR
-    A[52 Remote Companies\ncompanies.csv] --> C[updater.py]
-    B[Public ATS & Remote Feeds\nGreenhouse + Ashby + Remotive + Arbeitnow] --> C
+    A[Tracked Companies Directory\ncompanies.csv] --> C[updater.py]
+    B[Public ATS & Remote Feeds\nGreenhouse + Lever + Ashby + Jobicy\n+ Himalayas + RemoteOK + WorkingNomads + Remotive + Arbeitnow] --> C
     C --> D[Remote_Jobs.csv]
     C --> E[data/remote_jobs.json]
     C --> F[README.md Live Table]
-    E --> G[index.html Portal\nJobs + Companies + Tracker]
+    E --> G[index.html Portal\nPagination + Quick Chips + Seniority + Salary + Tracker]
     D --> H[filter.py & stats.py CLI]
 ```
 
@@ -88,7 +88,7 @@ python updater.py
 
 # 2. Search & filter from terminal
 python filter.py --category "AI & Data" --region Global
-python filter.py --keyword "Python" --limit 15
+python filter.py --seniority Entry --has-salary --limit 15
 
 # 3. View stats
 python stats.py
@@ -99,9 +99,9 @@ python -m http.server 8000
 
 ---
 
-## 🏢 Featured Remote-First & Remote-Friendly Companies
+## 🏢 Tracked Remote-First & Remote-Friendly Companies
 
-All **52 companies** are browsable and searchable in [`companies.csv`](companies.csv) and the **52 Companies Directory** tab on the web portal, with live opening counts automatically updated for companies with public Greenhouse/Ashby boards.
+All tracked companies are browsable and searchable in [`companies.csv`](companies.csv) and the **Companies Directory** tab on the web portal, with live opening counts automatically updated for companies with public Greenhouse, Lever, or Ashby boards.
 
 ---
 

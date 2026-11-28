@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Remote Jobs 2026 — Live Remote Opportunities &amp; 52 Companies Hub</title>
+  <title>Remote Jobs Hub 2026 — Live Remote Jobs &amp; Companies Directory</title>
   <style>
     :root {
       --bg: #090e1c;
@@ -268,7 +268,7 @@
       <div>
         <h1>Remote Jobs Hub 2026</h1>
         <p class="subtitle">
-          Live, auto-synced remote job openings paired with a curated directory of 52 remote-friendly companies worldwide.
+          Live, auto-synced remote job openings paired with a curated directory of remote-friendly tech and AI companies worldwide.
         </p>
       </div>
       <div class="header-actions">
@@ -300,7 +300,7 @@
 
     <nav class="tabs" aria-label="Views">
       <button type="button" class="tab-btn active" data-tab="jobs">Live Remote Jobs</button>
-      <button type="button" class="tab-btn" data-tab="companies">52 Companies Directory</button>
+      <button type="button" class="tab-btn" id="companies-tab-btn" data-tab="companies">Companies Directory</button>
     </nav>
 
     <section id="jobs-panel">
@@ -394,9 +394,9 @@
 
     <section id="companies-panel" hidden>
       <div class="controls" style="grid-template-columns: 2fr 1fr;">
-        <input type="search" id="company-search" placeholder="Search 52 remote companies by name or industry..." />
+        <input type="search" id="company-search" placeholder="Search remote companies by name or industry..." />
         <select id="ats-filter" aria-label="Filter companies by feed status">
-          <option value="all">All 52 Companies</option>
+          <option value="all">All Tracked Companies</option>
           <option value="live">With Live Auto-Synced Jobs</option>
           <option value="manual">Direct Career Page</option>
         </select>
@@ -506,6 +506,7 @@
       document.getElementById("kpi-jobs").textContent = String(allJobs.length);
       document.getElementById("kpi-salary").textContent = String(salaryCount);
       document.getElementById("kpi-companies").textContent = String(allCompanies.length);
+      document.getElementById("companies-tab-btn").textContent = `Companies Directory (${allCompanies.length})`;
       updateTrackerKPI();
     }
 

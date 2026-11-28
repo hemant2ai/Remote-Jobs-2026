@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T09:34:27.897866+00:00",
+  "generated_at": "2026-11-28T09:39:24.075328+00:00",
   "as_of_date": "2026-11-28",
   "total_jobs": 2308,
-  "total_companies": 52,
+  "total_companies": 90,
   "jobs": [
     {
       "Company": "YipitData",
@@ -30373,6 +30373,272 @@
       "ATS Source": "Manual",
       "Open Remote Roles": "0",
       "Career Link": "https://lnkd.in/dk3NwDn6"
+    },
+    {
+      "Company": "Elastic",
+      "Category": "Search & Observability",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "200",
+      "Career Link": "https://boards.greenhouse.io/elastic"
+    },
+    {
+      "Company": "Netlify",
+      "Category": "Web Cloud Platform",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "5",
+      "Career Link": "https://boards.greenhouse.io/netlify"
+    },
+    {
+      "Company": "Tailscale",
+      "Category": "Networking & Security",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "43",
+      "Career Link": "https://boards.greenhouse.io/tailscale"
+    },
+    {
+      "Company": "Mozilla",
+      "Category": "Open Web & AI",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "43",
+      "Career Link": "https://boards.greenhouse.io/mozilla"
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Category": "Open Knowledge",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "13",
+      "Career Link": "https://boards.greenhouse.io/wikimedia"
+    },
+    {
+      "Company": "Fivetran",
+      "Category": "Data Pipelines",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "28",
+      "Career Link": "https://boards.greenhouse.io/fivetran"
+    },
+    {
+      "Company": "MongoDB",
+      "Category": "Databases / Cloud",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "0",
+      "Career Link": "https://boards.greenhouse.io/mongodb"
+    },
+    {
+      "Company": "Datadog",
+      "Category": "Cloud Monitoring",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "40",
+      "Career Link": "https://boards.greenhouse.io/datadog"
+    },
+    {
+      "Company": "Block",
+      "Category": "Fintech / Payments",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "2",
+      "Career Link": "https://boards.greenhouse.io/block"
+    },
+    {
+      "Company": "Stripe",
+      "Category": "Fintech / Software",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "111",
+      "Career Link": "https://boards.greenhouse.io/stripe"
+    },
+    {
+      "Company": "Databricks",
+      "Category": "Data & AI",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "71",
+      "Career Link": "https://boards.greenhouse.io/databricks"
+    },
+    {
+      "Company": "Figma",
+      "Category": "Design / Software",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "1",
+      "Career Link": "https://boards.greenhouse.io/figma"
+    },
+    {
+      "Company": "Duolingo",
+      "Category": "EdTech / AI",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "0",
+      "Career Link": "https://boards.greenhouse.io/duolingo"
+    },
+    {
+      "Company": "Scale AI",
+      "Category": "AI / Machine Learning",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "0",
+      "Career Link": "https://boards.greenhouse.io/scaleai"
+    },
+    {
+      "Company": "Anthropic",
+      "Category": "AI Research",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "59",
+      "Career Link": "https://boards.greenhouse.io/anthropic"
+    },
+    {
+      "Company": "Airbnb",
+      "Category": "Travel Tech",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "23",
+      "Career Link": "https://boards.greenhouse.io/airbnb"
+    },
+    {
+      "Company": "Lyft",
+      "Category": "Mobility / Software",
+      "ATS Source": "Greenhouse",
+      "Open Remote Roles": "1",
+      "Career Link": "https://boards.greenhouse.io/lyft"
+    },
+    {
+      "Company": "Palantir",
+      "Category": "Enterprise Data & AI",
+      "ATS Source": "Lever",
+      "Open Remote Roles": "1",
+      "Career Link": "https://jobs.lever.co/palantir"
+    },
+    {
+      "Company": "Spotify",
+      "Category": "Consumer Tech / Audio",
+      "ATS Source": "Lever",
+      "Open Remote Roles": "22",
+      "Career Link": "https://jobs.lever.co/spotify"
+    },
+    {
+      "Company": "Zoox",
+      "Category": "Autonomous Vehicles",
+      "ATS Source": "Lever",
+      "Open Remote Roles": "0",
+      "Career Link": "https://jobs.lever.co/zoox"
+    },
+    {
+      "Company": "Wealthfront",
+      "Category": "Fintech",
+      "ATS Source": "Lever",
+      "Open Remote Roles": "0",
+      "Career Link": "https://jobs.lever.co/wealthfront"
+    },
+    {
+      "Company": "PostHog",
+      "Category": "Open Source Analytics",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "8",
+      "Career Link": "https://jobs.ashbyhq.com/posthog"
+    },
+    {
+      "Company": "Supabase",
+      "Category": "Open Source Backend",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "81",
+      "Career Link": "https://jobs.ashbyhq.com/supabase"
+    },
+    {
+      "Company": "Linear",
+      "Category": "Developer Tools",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "19",
+      "Career Link": "https://jobs.ashbyhq.com/linear"
+    },
+    {
+      "Company": "Ashby",
+      "Category": "Recruiting SaaS",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "74",
+      "Career Link": "https://jobs.ashbyhq.com/ashby"
+    },
+    {
+      "Company": "Render",
+      "Category": "Cloud Hosting",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "38",
+      "Career Link": "https://jobs.ashbyhq.com/render"
+    },
+    {
+      "Company": "Vanta",
+      "Category": "Security Compliance",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "34",
+      "Career Link": "https://jobs.ashbyhq.com/vanta"
+    },
+    {
+      "Company": "Cursor",
+      "Category": "AI Developer Tools",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "37",
+      "Career Link": "https://jobs.ashbyhq.com/cursor"
+    },
+    {
+      "Company": "Modal",
+      "Category": "AI Cloud Infrastructure",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "2",
+      "Career Link": "https://jobs.ashbyhq.com/modal"
+    },
+    {
+      "Company": "ElevenLabs",
+      "Category": "Voice & Audio AI",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "90",
+      "Career Link": "https://jobs.ashbyhq.com/elevenlabs"
+    },
+    {
+      "Company": "Perplexity",
+      "Category": "AI Search",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "0",
+      "Career Link": "https://jobs.ashbyhq.com/perplexity"
+    },
+    {
+      "Company": "Notion",
+      "Category": "Productivity / Software",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "1",
+      "Career Link": "https://jobs.ashbyhq.com/notion"
+    },
+    {
+      "Company": "Ramp",
+      "Category": "Fintech / Automation",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "28",
+      "Career Link": "https://jobs.ashbyhq.com/ramp"
+    },
+    {
+      "Company": "Cohere",
+      "Category": "Enterprise AI",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "84",
+      "Career Link": "https://jobs.ashbyhq.com/cohere"
+    },
+    {
+      "Company": "OpenAI",
+      "Category": "AI Research",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "37",
+      "Career Link": "https://jobs.ashbyhq.com/openai"
+    },
+    {
+      "Company": "Replit",
+      "Category": "AI Developer Tools",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "1",
+      "Career Link": "https://jobs.ashbyhq.com/replit"
+    },
+    {
+      "Company": "Suno",
+      "Category": "Generative Audio AI",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "1",
+      "Career Link": "https://jobs.ashbyhq.com/suno"
+    },
+    {
+      "Company": "Harvey",
+      "Category": "Legal AI",
+      "ATS Source": "Ashby",
+      "Open Remote Roles": "24",
+      "Career Link": "https://jobs.ashbyhq.com/harvey"
     }
   ]
 }
