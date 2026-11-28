@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:17:53.652818+00:00",
+  "generated_at": "2026-11-28T09:19:16.882948+00:00",
   "as_of_date": "2026-11-28",
   "total_jobs": 922,
   "total_companies": 52,
@@ -518,7 +518,7 @@
       "Region": "Global / Anywhere",
       "Work Type": "Remote",
       "Posted Date": "2026-11-25",
-      "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8417964?gh_jid=8417964",
+      "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8417979?gh_jid=8417979",
       "Source": "Live: Greenhouse"
     },
     {
@@ -635,11 +635,11 @@
       "Company": "Abnormal Security",
       "Role/Title": "Sales Development Representative, Dutch Speaking",
       "Category": "Sales & Marketing",
-      "Location": "Remote - UK",
+      "Location": "Remote - Ireland",
       "Region": "EMEA / Europe",
       "Work Type": "Remote",
       "Posted Date": "2026-11-25",
-      "Application Link": "https://abnormal.ai/careers/jobs/8035807003?gh_jid=8035807003",
+      "Application Link": "https://abnormal.ai/careers/jobs/8036661003?gh_jid=8036661003",
       "Source": "Live: Greenhouse"
     },
     {
@@ -816,17 +816,6 @@
       "Work Type": "Remote",
       "Posted Date": "2026-11-24",
       "Application Link": "https://boards.greenhouse.io/cloudflare/jobs/8410750?gh_jid=8410750",
-      "Source": "Live: Greenhouse"
-    },
-    {
-      "Company": "Cloudbeds",
-      "Role/Title": "Data Services Import Analyst",
-      "Category": "Hospitality SaaS",
-      "Location": "Latin America",
-      "Region": "Global / Multi-Region",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-24",
-      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4758278005",
       "Source": "Live: Greenhouse"
     },
     {
@@ -1174,11 +1163,22 @@
       "Company": "Abnormal Security",
       "Role/Title": "Enterprise Account Executive",
       "Category": "Sales & Marketing",
-      "Location": "Remote - UK",
-      "Region": "EMEA / Europe",
+      "Location": "Remote - Sweden",
+      "Region": "Global / Multi-Region",
       "Work Type": "Remote",
       "Posted Date": "2026-11-23",
-      "Application Link": "https://abnormal.ai/careers/jobs/8208400003?gh_jid=8208400003",
+      "Application Link": "https://abnormal.ai/careers/jobs/7767163003?gh_jid=7767163003",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Company": "Abnormal Security",
+      "Role/Title": "Strategic Events Manager, APJ",
+      "Category": "AI Security",
+      "Location": "Remote - Australia",
+      "Region": "APAC",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-23",
+      "Application Link": "https://abnormal.ai/careers/jobs/8214599003?gh_jid=8214599003",
       "Source": "Live: Greenhouse"
     },
     {
@@ -1471,11 +1471,11 @@
       "Company": "GitLab",
       "Role/Title": "Professional Services, Program Manager",
       "Category": "DevSecOps",
-      "Location": "Remote, Canada",
+      "Location": "Remote, United States",
       "Region": "Americas",
       "Work Type": "Remote",
       "Posted Date": "2026-11-20",
-      "Application Link": "https://job-boards.greenhouse.io/gitlab/jobs/8957093002",
+      "Application Link": "https://job-boards.greenhouse.io/gitlab/jobs/8929468002",
       "Source": "Live: Greenhouse"
     },
     {
@@ -1953,6 +1953,17 @@
     },
     {
       "Company": "Cloudbeds",
+      "Role/Title": "Data Services Import Analyst",
+      "Category": "Hospitality SaaS",
+      "Location": "Philippines",
+      "Region": "Global / Multi-Region",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-19",
+      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4752793005",
+      "Source": "Live: Greenhouse"
+    },
+    {
+      "Company": "Cloudbeds",
       "Role/Title": "Mid-Market Onboarding Lead",
       "Category": "Hospitality SaaS",
       "Location": "Europe; Ireland; Malta; Portugal",
@@ -2246,17 +2257,6 @@
       "Work Type": "Remote",
       "Posted Date": "2026-11-18",
       "Application Link": "https://abnormal.ai/careers/jobs/7730831003?gh_jid=7730831003",
-      "Source": "Live: Greenhouse"
-    },
-    {
-      "Company": "Abnormal Security",
-      "Role/Title": "Strategic Events Manager, APJ",
-      "Category": "AI Security",
-      "Location": "Remote - Singapore",
-      "Region": "APAC",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-18",
-      "Application Link": "https://abnormal.ai/careers/jobs/8037221003?gh_jid=8037221003",
       "Source": "Live: Greenhouse"
     },
     {
@@ -2692,11 +2692,11 @@
       "Company": "Cloudbeds",
       "Role/Title": "Customer Support Coach",
       "Category": "Operations & People",
-      "Location": "Latin America",
+      "Location": "Belgium; Greece; Morocco; Portugal; South Africa; Switzerland",
       "Region": "Global / Multi-Region",
       "Work Type": "Remote",
       "Posted Date": "2026-11-16",
-      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4466015005",
+      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4723676005",
       "Source": "Live: Greenhouse"
     },
     {
@@ -2835,33 +2835,22 @@
       "Company": "Cloudbeds",
       "Role/Title": "Mid Market Onboarding Coach",
       "Category": "Hospitality SaaS",
-      "Location": "Latin America",
+      "Location": "Morocco; Philippines; Portugal; Switzerland",
       "Region": "Global / Multi-Region",
       "Work Type": "Remote",
       "Posted Date": "2026-11-16",
-      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4740331005",
-      "Source": "Live: Greenhouse"
-    },
-    {
-      "Company": "Cloudbeds",
-      "Role/Title": "Onboarding Coach",
-      "Category": "Hospitality SaaS",
-      "Location": "Portugal",
-      "Region": "Global / Multi-Region",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-16",
-      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4658116005",
+      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4708876005",
       "Source": "Live: Greenhouse"
     },
     {
       "Company": "Cloudbeds",
       "Role/Title": "Onboarding Project Manager",
       "Category": "Hospitality SaaS",
-      "Location": "Europe",
-      "Region": "EMEA / Europe",
+      "Location": "Latin America",
+      "Region": "Global / Multi-Region",
       "Work Type": "Remote",
       "Posted Date": "2026-11-16",
-      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4697369005",
+      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4697370005",
       "Source": "Live: Greenhouse"
     },
     {
@@ -4276,11 +4265,11 @@
       "Company": "GitLab",
       "Role/Title": "Business Development Representative",
       "Category": "DevSecOps",
-      "Location": "Remote, North America",
-      "Region": "Americas",
+      "Location": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
+      "Region": "EMEA / Europe",
       "Work Type": "Remote",
       "Posted Date": "2026-11-06",
-      "Application Link": "https://job-boards.greenhouse.io/gitlab/jobs/8532272002",
+      "Application Link": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
       "Source": "Live: Greenhouse"
     },
     {
@@ -5591,6 +5580,17 @@
       "Posted Date": "2026-11-03",
       "Application Link": "https://jobs.ashbyhq.com/constructor/9d2a4f27-c1fd-4cab-87e8-af845624ba91",
       "Source": "Live: Ashby"
+    },
+    {
+      "Company": "Cloudbeds",
+      "Role/Title": "Onboarding Coach",
+      "Category": "Hospitality SaaS",
+      "Location": "Morocco",
+      "Region": "Global / Multi-Region",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-03",
+      "Application Link": "https://job-boards.greenhouse.io/cloudbeds/jobs/4716572005",
+      "Source": "Live: Greenhouse"
     },
     {
       "Company": "Buffer",
