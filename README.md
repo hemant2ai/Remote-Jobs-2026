@@ -15,11 +15,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-28 (UTC)
-- **Live Remote Openings:** 2308 active remote jobs (59 with salary disclosed)
-- **Curated Remote Companies:** 90 companies (49 with live ATS feeds active)
-- **Seniority Breakdown:** Mid-Level (`947`), Senior (`929`), Staff / Principal (`389`), Entry / Junior (`40`), Intern (`3`)
-- **Top Categories:** Engineering (`669`), Sales & Marketing (`466`), AI & Data (`244`), Cloud & DevOps (`148`), Product & Design (`125`)
-- **Feed Sources:** Live: Greenhouse (`1410`), Live: Ashby (`646`), Live: RemoteOK (`96`), Live: Jobicy (`50`), Live: WorkingNomads (`34`), Live: Lever (`23`), Live: Himalayas (`20`), Live: Remotive (`16`), Live: Arbeitnow (`13`)
+- **Live Remote Openings:** 2317 active remote jobs (59 with salary disclosed)
+- **Curated Remote Companies:** 90 companies (50 with live ATS feeds active)
+- **Seniority Breakdown:** Mid-Level (`951`), Senior (`933`), Staff / Principal (`390`), Entry / Junior (`40`), Intern (`3`)
+- **Top Categories:** Engineering (`669`), Sales & Marketing (`467`), AI & Data (`244`), Cloud & DevOps (`148`), Product & Design (`127`)
+- **Feed Sources:** Live: Greenhouse (`1410`), Live: Ashby (`646`), Live: RemoteOK (`96`), Live: Jobicy (`50`), Live: WorkingNomads (`34`), Live: Lever (`32`), Live: Himalayas (`20`), Live: Remotive (`16`), Live: Arbeitnow (`13`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -70,7 +70,7 @@ flowchart LR
 | StackAdapt | Account Manager, Enterprise | Senior | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157637-account-manager-enterprise) |
 | StackAdapt | Account Executive, Vertical | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157631-account-executive-vertical) |
 
-*Showing 25 of 2308 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2317 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
