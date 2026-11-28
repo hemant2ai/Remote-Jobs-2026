@@ -15,11 +15,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-28 (UTC)
-- **Live Remote Openings:** 2317 active remote jobs (59 with salary disclosed)
-- **Curated Remote Companies:** 90 companies (50 with live ATS feeds active)
-- **Seniority Breakdown:** Mid-Level (`951`), Senior (`933`), Staff / Principal (`390`), Entry / Junior (`40`), Intern (`3`)
-- **Top Categories:** Engineering (`669`), Sales & Marketing (`467`), AI & Data (`244`), Cloud & DevOps (`148`), Product & Design (`127`)
-- **Feed Sources:** Live: Greenhouse (`1410`), Live: Ashby (`646`), Live: RemoteOK (`96`), Live: Jobicy (`50`), Live: WorkingNomads (`34`), Live: Lever (`32`), Live: Himalayas (`20`), Live: Remotive (`16`), Live: Arbeitnow (`13`)
+- **Live Remote Openings:** 2310 active remote jobs (58 with salary disclosed)
+- **Curated Remote Companies:** 90 companies (51 with live ATS feeds active)
+- **Seniority Breakdown:** Mid-Level (`959`), Senior (`930`), Staff / Principal (`377`), Entry / Junior (`41`), Intern (`3`)
+- **Top Categories:** Engineering (`674`), Sales & Marketing (`458`), AI & Data (`245`), Cloud & DevOps (`147`), Product & Design (`129`)
+- **Feed Sources:** Live: Greenhouse (`1412`), Live: Ashby (`647`), Live: RemoteOK (`95`), Live: Jobicy (`42`), Live: WorkingNomads (`33`), Live: Lever (`32`), Live: Himalayas (`20`), Live: Remotive (`15`), Live: Arbeitnow (`14`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -44,33 +44,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| YipitData | Group Product Manager, Investor Experience | Senior | $185k–$195k | Americas | 2026-11-28 | [Apply](https://himalayas.app/companies/yipitdata/jobs/group-product-manager-investor-experience?utm_source=api) |
-| Who Gives A Crap | Director of Brand Strategy | Staff / Principal | — | APAC | 2026-11-28 | [Apply](https://jobicy.com/jobs/164609-director-of-brand-strategy) |
-| Wheel | Director, Customer Support | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157632-director-customer-support) |
-| Welo Global | Customs & Trade Compliance Subject Matter Expert (Mexico) | Mid-Level | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/157574-customs-trade-compliance-subject-matter-expert-mexico) |
-| Wellhub | Staff Product Manager \| Referral Program and Client Management | Staff / Principal | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164624-staff-product-manager-referral-program-and-client-management) |
-| Wellhub | Staff Platform Engineer \| Observability | Staff / Principal | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164619-staff-platform-engineer-observability) |
-| Wellhub | Staff Platform Engineer | Staff / Principal | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164617-staff-platform-engineer-5) |
-| Wellhub | Staff Corporate Network Engineer \| CorpIT | Staff / Principal | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164615-staff-corporate-network-engineer-corpit) |
-| Wellhub | Senior Director of Growth, Web Strategy & Operations | Staff / Principal | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164613-senior-director-of-growth-web-strategy-operations) |
-| Wellhub | Head of Growth, Web Strategy & Digital Experience | Staff / Principal | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164611-head-of-growth-web-strategy-digital-experience) |
-| Veeam Software | Federal Health (VA, DHA, HHS) Account Executive (Remote: DC/MD/VA) | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157652-federal-health-va-dha-hhs-account-executive-remote-dc-md-va) |
-| Veeam Software | Digital Web Research Analyst | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157638-digital-web-research-analyst) |
-| Twilio | Strategic Account Executive 3 (Central EMEA) | Staff / Principal | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164606-strategic-account-executive-3-central-emea) |
-| Twilio | Staff Data Engineer | Staff / Principal | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164604-staff-data-engineer-6) |
-| Twilio | Presales Engineer | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164600-presales-engineer-2) |
-| TRM Labs | Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/164605-threat-intelligence-analyst-crypto-transnational-crime-organizations) |
-| TRM Labs | Customer Success Manager, Israel | Senior | — | Global / Multi-Region | 2026-11-28 | [Apply](https://jobicy.com/jobs/164601-customer-success-manager-israel) |
-| Testlio | Principal Software Architect | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157679-principal-software-architect-2) |
-| Temporal Technologies | Manager, Business Development, APJ | Senior | — | APAC | 2026-11-28 | [Apply](https://jobicy.com/jobs/164602-manager-business-development-apj) |
-| Sweat Pants Agency | PPC Marketing Specialist | Mid-Level | — | Global / Multi-Region | 2026-11-28 | [Apply](https://himalayas.app/companies/sweat-pants-agency/jobs/ppc-marketing-specialist-1893240370?utm_source=api) |
-| StackAdapt | Account Manager, Western Canada | Senior | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157655-account-manager-western-canada) |
-| StackAdapt | Art Director | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157658-art-director-2) |
-| StackAdapt | Account Manager, SoCal | Senior | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157647-account-manager-socal) |
-| StackAdapt | Account Manager, Enterprise | Senior | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157637-account-manager-enterprise) |
-| StackAdapt | Account Executive, Vertical | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/157631-account-executive-vertical) |
+| Wordbank LLC | PreProduction Coordinator (Remote, India) | Entry / Junior | $10/hr | India / APAC | 2026-11-28 | [Apply](https://himalayas.app/companies/wordbank-llc/jobs/preproduction-coordinator-remote-india?utm_source=api) |
+| Veeam Software | Partner Solution Architect - Data & AI Security | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164683-partner-solution-architect-data-ai-security) |
+| Truelogic | Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico) | Senior | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164691-senior-back-end-engineer-net-azure-creative-media-social-mexico) |
+| Truelogic | Sr. Mobile Engineer (iOS and Android) - Travel Industry | Senior | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164689-sr-mobile-engineer-ios-and-android-travel-industry) |
+| Truelogic | Senior Data Engineer - Real Estate - Brazil | Senior | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164686-senior-data-engineer-real-estate-brazil) |
+| Truelogic | Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil) | Senior | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164681-senior-back-end-engineer-net-azure-creative-media-social-brazil) |
+| Truelogic | Senior Front-End Engineer (Next.js/React) - Real Estate | Senior | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164671-senior-front-end-engineer-next-js-react-real-estate-2) |
+| TRM Labs | Staff Agent Engineer - US Remote | Staff / Principal | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/164706-staff-agent-engineer-us-remote) |
+| SupportYourApp | (fluent English & French) Social Media Video Editor | Mid-Level | — | Global / Multi-Region | 2026-11-28 | [Apply](https://himalayas.app/companies/supportyourapp/jobs/fluent-english-french-social-media-video-editor?utm_source=api) |
+| Staff Domain Inc. | Civil Designer (AutoCAD & Civil 3D) AU \| WFH | Mid-Level | — | Global / Multi-Region | 2026-11-28 | [Apply](https://himalayas.app/companies/staff-domain-inc/jobs/civil-designer-autocad-civil-3d-au-wfh-591702236?utm_source=api) |
+| Samsara | Senior Sales Engineer - UK | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164695-senior-sales-engineer-uk-3) |
+| Samsara | Senior Sales Engineer - Enterprise UK&I | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164694-senior-sales-engineer-enterprise-uk-i) |
+| Samsara | Mid-Market Account Executive - Mexico | Staff / Principal | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164693-mid-market-account-executive-mexico-2) |
+| Samsara | Manager, Mid-Market Sales Engineering-Mexico | Senior | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164692-manager-mid-market-sales-engineering-mexico) |
+| Samsara | Manager, Account Management | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164690-manager-account-management-2) |
+| Samsara | Installation Coordinator | Mid-Level | — | LATAM | 2026-11-28 | [Apply](https://jobicy.com/jobs/164688-installation-coordinator-2) |
+| Samsara | Enterprise Core Sales Engineer - France | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164685-enterprise-core-sales-engineer-france) |
+| Samsara | Enterprise Core Sales Engineer - DACH | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164679-enterprise-core-sales-engineer-dach) |
+| Rubrik | Account Executive, Product Sales Specialist (SAAS) - DACH | Mid-Level | — | Global / Anywhere | 2026-11-28 | [Apply](https://www.arbeitnow.com/jobs/companies/rubrik/remote-account-executive-product-sales-specialist-saas-dach-497523) |
+| Rockstardevelopers GmbH | Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d) | Senior | — | Global / Multi-Region | 2026-11-28 | [Apply](https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110) |
+| RevenueCat | Senior Application Security Engineer | Senior | — | Americas | 2026-11-28 | [Apply](https://jobicy.com/jobs/164672-senior-application-security-engineer-5) |
+| QuBit Consulting & Solutions AG | Senior AI Engineer (Java / Spring Boot / Kafka) | Senior | — | Global / Multi-Region | 2026-11-28 | [Apply](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031) |
+| Precision Medicine Group | Clinical Research Associate II/ Senior Clinical Research Associate | Entry / Junior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164669-clinical-research-associate-ii-senior-clinical-research-associate-2) |
+| N2JSoft | Growth Marketer - SaaS B2B | Senior | €42k–€52k | EMEA / Europe | 2026-11-28 | [Apply](https://himalayas.app/companies/n2jsoft/jobs/growth-marketer-saas-b2b?utm_source=api) |
+| Minio | Sr Regional Sales Manager, Public Sector (EU) | Senior | — | Global / Anywhere | 2026-11-28 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/minio/remote-sr-regional-sales-manager-public-sector-eu-425971) |
 
-*Showing 25 of 2317 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2310 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
