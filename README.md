@@ -1,4 +1,4 @@
-# 🌍 Remote Jobs Hub 2026 — 52+ Companies & Live Feed Portal
+# 🌍 Remote Jobs Hub 2026 — Companies & Live Feed Portal
 
 [![CI Validation & Tests](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/ci.yml)
 [![Auto-Sync Remote Jobs](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/auto-sync.yml)
