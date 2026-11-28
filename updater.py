@@ -23,6 +23,8 @@ JOB_FIELDS = [
     "Company",
     "Role/Title",
     "Category",
+    "Seniority",
+    "Salary",
     "Location",
     "Region",
     "Work Type",
@@ -67,24 +69,29 @@ def update_readme(jobs: list[dict[str, str]], companies: list[dict[str, str]], r
     today_str = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     by_source = Counter(j["Source"] for j in jobs)
     by_cat = Counter(j["Category"] for j in jobs)
+    by_seniority = Counter(j.get("Seniority", "Mid-Level") for j in jobs)
+    salary_count = sum(1 for j in jobs if j.get("Salary"))
     synced_companies = sum(1 for c in companies if int(c.get("Open Remote Roles") or 0) > 0)
 
     stats_md = (
         f"- **Last Synced:** {today_str} (UTC)\n"
-        f"- **Live Remote Openings:** {len(jobs)} active remote jobs\n"
+        f"- **Live Remote Openings:** {len(jobs)} active remote jobs ({salary_count} with salary disclosed)\n"
         f"- **Curated Remote Companies:** {len(companies)} companies ({synced_companies} with live ATS feeds active)\n"
+        f"- **Seniority Breakdown:** " + ", ".join(f"{k} (`{v}`)" for k, v in by_seniority.most_common()) + "\n"
         f"- **Top Categories:** " + ", ".join(f"{k} (`{v}`)" for k, v in by_cat.most_common(5)) + "\n"
         f"- **Feed Sources:** " + ", ".join(f"{k} (`{v}`)" for k, v in by_source.most_common())
     )
 
     preview = jobs[:25]
     lines = [
-        "| Company | Role | Category | Region | Posted | Apply |",
-        "| --- | --- | --- | --- | --- | --- |",
+        "| Company | Role | Level | Salary | Region | Posted | Apply |",
+        "| --- | --- | --- | --- | --- | --- | --- |",
     ]
     for j in preview:
+        sal = _esc(j.get("Salary") or "—")
+        lvl = _esc(j.get("Seniority") or "Mid-Level")
         lines.append(
-            f"| {_esc(j['Company'])} | {_esc(j['Role/Title'])} | {_esc(j['Category'])} | "
+            f"| {_esc(j['Company'])} | {_esc(j['Role/Title'])} | {lvl} | {sal} | "
             f"{_esc(j['Region'])} | {_esc(j['Posted Date'])} | [Apply]({j['Application Link']}) |"
         )
     if len(jobs) > len(preview):

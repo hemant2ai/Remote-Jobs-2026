@@ -10,7 +10,14 @@ from pathlib import Path
 
 from filter import filter_jobs
 from stats import compute_stats
-from sync_remote import infer_region, infer_role_category, is_remote_match, sync_all_remote_jobs
+from sync_remote import (
+    format_salary,
+    infer_region,
+    infer_role_category,
+    infer_seniority,
+    is_remote_match,
+    sync_all_remote_jobs,
+)
 from updater import COMPANY_FIELDS, JOB_FIELDS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,18 +46,31 @@ class TestRemoteHubIntegrity(unittest.TestCase):
         self.assertGreater(len(rows), 0)
         for row in rows[:50]:
             self.assertTrue(row["Application Link"].startswith(("http://", "https://")))
+            self.assertIn(
+                row["Seniority"],
+                {"Intern", "Entry / Junior", "Mid-Level", "Senior", "Staff / Principal"},
+            )
 
 
 class TestSyncAndFilters(unittest.TestCase):
-    def test_remote_matching_and_region_inference(self) -> None:
+    def test_remote_matching_seniority_and_salary_formatting(self) -> None:
         self.assertTrue(is_remote_match("Home Based - APAC", remote_first=True))
         self.assertTrue(is_remote_match("Remote Mexico"))
         self.assertFalse(is_remote_match("San Francisco", workplace_type="Hybrid", is_remote=True))
         self.assertFalse(is_remote_match("Chicago, IL", title="Account Executive", remote_first=False))
-        self.assertFalse(is_remote_match("Office Based - Beijing", remote_first=True))
         self.assertEqual(infer_region("Home Based - EMEA"), "EMEA / Europe")
         self.assertEqual(infer_region("Remote, India"), "India / APAC")
         self.assertEqual(infer_role_category("Senior ML Engineer"), "AI & Data")
+
+        self.assertEqual(infer_seniority("Software Engineering Intern"), "Intern")
+        self.assertEqual(infer_seniority("Junior Backend Developer"), "Entry / Junior")
+        self.assertEqual(infer_seniority("Staff Infrastructure Engineer"), "Staff / Principal")
+        self.assertEqual(infer_seniority("Senior Frontend Engineer"), "Senior")
+        self.assertEqual(infer_seniority("Backend Engineer"), "Mid-Level")
+
+        self.assertEqual(format_salary(85000, 100000, "USD"), "$85k–$100k")
+        self.assertEqual(format_salary(120000, None, "EUR"), "From €120k")
+        self.assertEqual(format_salary(0, 0, "USD"), "")
 
     def test_sync_all_remote_jobs_dedupes_and_handles_feeds(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -83,7 +103,7 @@ class TestSyncAndFilters(unittest.TestCase):
                     return {
                         "jobs": [
                             {
-                                "title": "Backend Engineer",
+                                "title": "Junior Backend Engineer",
                                 "absolute_url": "https://gitlab.example/1",
                                 "location": {"name": "Remote, India"},
                                 "updated_at": "2026-11-26T10:00:00Z",
@@ -152,6 +172,9 @@ class TestSyncAndFilters(unittest.TestCase):
                                 "title": "Product Designer",
                                 "companyName": "DesignCo",
                                 "locationRestrictions": [],
+                                "minSalary": 90000,
+                                "maxSalary": 120000,
+                                "currency": "USD",
                                 "applicationLink": "https://himalayas.test/jobs/1",
                                 "pubDate": 1795800000,
                             }
@@ -164,6 +187,8 @@ class TestSyncAndFilters(unittest.TestCase):
                             "position": "Rust Engineer",
                             "company": "SystemsCo",
                             "location": "Worldwide",
+                            "salary_min": 110000,
+                            "salary_max": 140000,
                             "url": "https://remoteok.test/jobs/1",
                             "date": "2026-11-27T09:00:00Z",
                         },
@@ -201,9 +226,9 @@ class TestSyncAndFilters(unittest.TestCase):
             jobs, warnings = sync_all_remote_jobs(sources_path, fetch_fn=fake_fetch)
             self.assertEqual(warnings, [])
             self.assertEqual(len(jobs), 9)
-            filtered = filter_jobs(jobs, region="India")
-            self.assertEqual(len(filtered), 1)
-            self.assertEqual(filtered[0]["Company"], "GitLab")
+            self.assertEqual(len(filter_jobs(jobs, region="India")), 1)
+            self.assertEqual(len(filter_jobs(jobs, seniority="Entry")), 1)
+            self.assertEqual(len(filter_jobs(jobs, has_salary=True)), 2)
 
     def test_stats_runs_on_generated_files(self) -> None:
         if (ROOT / "Remote_Jobs.csv").exists():

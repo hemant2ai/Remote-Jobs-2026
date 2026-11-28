@@ -85,7 +85,7 @@
     .tabs {
       display: flex;
       gap: 8px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 10px;
     }
@@ -107,18 +107,44 @@
       color: #ffffff;
     }
 
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .chip {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+
+    .chip:hover { border-color: var(--accent); color: var(--text); }
+    .chip.active {
+      background: rgba(56, 189, 248, 0.18);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
     .controls {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 14px;
       display: grid;
-      grid-template-columns: 2fr repeat(5, minmax(130px, 1fr));
+      grid-template-columns: 2fr repeat(6, minmax(120px, 1fr));
       gap: 10px;
       margin-bottom: 12px;
     }
 
-    @media (max-width: 1080px) {
+    @media (max-width: 1120px) {
       .controls { grid-template-columns: repeat(3, 1fr); }
       .controls input { grid-column: 1 / -1; }
     }
@@ -134,7 +160,7 @@
       border: 1px solid var(--border);
       background: var(--bg);
       color: var(--text);
-      font-size: 0.9rem;
+      font-size: 0.89rem;
       outline: none;
     }
 
@@ -160,7 +186,7 @@
       overflow-x: auto;
     }
 
-    table { width: 100%; border-collapse: collapse; min-width: 920px; }
+    table { width: 100%; border-collapse: collapse; min-width: 980px; }
     th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.9rem; vertical-align: middle; }
     th {
       background: var(--surface-2);
@@ -188,6 +214,8 @@
     }
 
     .badge-new { background: rgba(16, 185, 129, 0.22); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.35); }
+    .badge-salary { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.25); }
+    .badge-level { background: rgba(245, 158, 11, 0.14); color: #fcd34d; }
     .badge-live { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
     .badge-manual { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; }
     .badge-cat { background: rgba(167, 139, 250, 0.16); color: #c4b5fd; }
@@ -220,6 +248,17 @@
     }
     .apply-link:hover { background: var(--accent-strong); color: #fff; }
 
+    .pagination-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 16px;
+      border-top: 1px solid var(--border);
+      background: var(--surface-2);
+    }
+
     .empty-state { text-align: center; padding: 38px 20px; color: var(--muted); }
   </style>
 </head>
@@ -246,12 +285,12 @@
         <div class="kpi-value" id="kpi-jobs">—</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Remote Companies</div>
-        <div class="kpi-value" id="kpi-companies">—</div>
+        <div class="kpi-label">With Salary Disclosed</div>
+        <div class="kpi-value" id="kpi-salary">—</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Live ATS Feeds Active</div>
-        <div class="kpi-value" id="kpi-feeds">—</div>
+        <div class="kpi-label">Remote Companies</div>
+        <div class="kpi-value" id="kpi-companies">—</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">My Tracker (Saved / Applied)</div>
@@ -265,10 +304,30 @@
     </nav>
 
     <section id="jobs-panel">
+      <div class="chips" aria-label="Quick filters">
+        <button type="button" class="chip active" id="chip-all">All Remote</button>
+        <button type="button" class="chip" id="chip-worldwide">🌍 Global / Anywhere</button>
+        <button type="button" class="chip" id="chip-india">🇮🇳 India / APAC</button>
+        <button type="button" class="chip" id="chip-ai">🤖 AI &amp; Data</button>
+        <button type="button" class="chip" id="chip-eng">💻 Engineering</button>
+        <button type="button" class="chip" id="chip-entry">🔰 Entry &amp; Interns</button>
+        <button type="button" class="chip" id="chip-salary">💰 Salary Listed</button>
+        <button type="button" class="chip" id="chip-new">✨ New This Week</button>
+      </div>
+
       <div class="controls">
         <input type="search" id="search" placeholder="Search role, company, tech stack, location..." />
         <select id="category-filter" aria-label="Filter by category">
           <option value="all">All Categories</option>
+        </select>
+        <select id="seniority-filter" aria-label="Filter by seniority">
+          <option value="all">All Levels</option>
+          <option value="entry_or_intern">Entry + Intern</option>
+          <option value="Intern">Intern</option>
+          <option value="Entry / Junior">Entry / Junior</option>
+          <option value="Mid-Level">Mid-Level</option>
+          <option value="Senior">Senior</option>
+          <option value="Staff / Principal">Staff / Principal</option>
         </select>
         <select id="region-filter" aria-label="Filter by region">
           <option value="all">All Regions</option>
@@ -276,8 +335,8 @@
         <select id="source-filter" aria-label="Filter by feed source">
           <option value="all">All Sources</option>
           <option value="Live: Greenhouse">Greenhouse</option>
-          <option value="Live: Lever">Lever</option>
           <option value="Live: Ashby">Ashby</option>
+          <option value="Live: Lever">Lever</option>
           <option value="Live: RemoteOK">RemoteOK</option>
           <option value="Live: Jobicy">Jobicy</option>
           <option value="Live: Himalayas">Himalayas</option>
@@ -312,10 +371,10 @@
             <tr>
               <th>Company</th>
               <th>Role / Title</th>
+              <th>Level &amp; Salary</th>
               <th>Category</th>
               <th>Region / Location</th>
               <th>Posted</th>
-              <th>Source</th>
               <th>Tracker</th>
               <th>Apply</th>
             </tr>
@@ -323,7 +382,12 @@
           <tbody id="jobs-body"></tbody>
         </table>
         <div id="jobs-empty" class="empty-state" hidden>
-          No remote jobs matched your filters. Try resetting filters or switching to the Companies Directory tab.
+          No remote jobs matched your filters. Try clicking "Reset Filters" or switching to the Companies Directory tab.
+        </div>
+        <div id="pagination-bar" class="pagination-bar" hidden>
+          <span id="pagination-info" class="sub-text" style="font-size: 0.88rem;"></span>
+          <button type="button" class="btn btn-sm" id="load-more-btn">Load 50 More</button>
+          <button type="button" class="btn btn-sm" id="show-all-btn">Show All Matching</button>
         </div>
       </div>
     </section>
@@ -363,11 +427,15 @@
   <script>
     const TRACKER_KEY = "remote_jobs_2026_tracker_v1";
     const NEW_WINDOW_DAYS = 7;
+    const PAGE_SIZE = 50;
 
     let allJobs = [];
     let allCompanies = [];
     let asOfDateStr = new Date().toISOString().slice(0, 10);
     let activeTab = "jobs";
+    let salaryOnly = false;
+    let newOnly = false;
+    let visibleLimit = PAGE_SIZE;
     let trackerState = loadTracker();
 
     function loadTracker() {
@@ -434,19 +502,22 @@
         regSel.appendChild(o);
       });
 
-      const activeFeeds = allCompanies.filter(c => Number(c["Open Remote Roles"] || 0) > 0).length;
+      const salaryCount = allJobs.filter(j => Boolean((j["Salary"] || "").trim())).length;
       document.getElementById("kpi-jobs").textContent = String(allJobs.length);
+      document.getElementById("kpi-salary").textContent = String(salaryCount);
       document.getElementById("kpi-companies").textContent = String(allCompanies.length);
-      document.getElementById("kpi-feeds").textContent = String(activeFeeds);
       updateTrackerKPI();
     }
 
     function applyQueryParams() {
       const params = new URLSearchParams(window.location.search);
       if (params.get("tab") === "companies") switchTab("companies", false);
+      if (params.get("salary") === "1") salaryOnly = true;
+      if (params.get("new") === "1") newOnly = true;
       const map = {
         q: "search",
         category: "category-filter",
+        seniority: "seniority-filter",
         region: "region-filter",
         source: "source-filter",
         tracker: "tracker-filter",
@@ -463,11 +534,15 @@
     }
 
     function syncUrl() {
-      const defaults = { q: "", category: "all", region: "all", source: "all", tracker: "all", sort: "posted", tab: "jobs" };
+      const defaults = {
+        q: "", category: "all", seniority: "all", region: "all",
+        source: "all", tracker: "all", sort: "posted", tab: "jobs"
+      };
       const values = {
         tab: activeTab,
         q: document.getElementById("search").value.trim(),
         category: document.getElementById("category-filter").value,
+        seniority: document.getElementById("seniority-filter").value,
         region: document.getElementById("region-filter").value,
         source: document.getElementById("source-filter").value,
         tracker: document.getElementById("tracker-filter").value,
@@ -477,8 +552,29 @@
       for (const [k, v] of Object.entries(values)) {
         if (v && v !== defaults[k]) params.set(k, v);
       }
+      if (salaryOnly) params.set("salary", "1");
+      if (newOnly) params.set("new", "1");
       const qs = params.toString();
       history.replaceState(null, "", qs ? `${window.location.pathname}?${qs}` : window.location.pathname);
+    }
+
+    function updateChips() {
+      const cat = document.getElementById("category-filter").value;
+      const sen = document.getElementById("seniority-filter").value;
+      const reg = document.getElementById("region-filter").value;
+      const src = document.getElementById("source-filter").value;
+      const trk = document.getElementById("tracker-filter").value;
+      const q = document.getElementById("search").value.trim();
+
+      const isAll = !q && cat === "all" && sen === "all" && reg === "all" && src === "all" && trk === "all" && !salaryOnly && !newOnly;
+      document.getElementById("chip-all").classList.toggle("active", isAll);
+      document.getElementById("chip-worldwide").classList.toggle("active", reg === "Global / Anywhere");
+      document.getElementById("chip-india").classList.toggle("active", reg === "India / APAC");
+      document.getElementById("chip-ai").classList.toggle("active", cat === "AI & Data");
+      document.getElementById("chip-eng").classList.toggle("active", cat === "Engineering");
+      document.getElementById("chip-entry").classList.toggle("active", sen === "entry_or_intern");
+      document.getElementById("chip-salary").classList.toggle("active", salaryOnly);
+      document.getElementById("chip-new").classList.toggle("active", newOnly);
     }
 
     function switchTab(tab, updateHistory = true) {
@@ -491,10 +587,26 @@
       if (updateHistory) syncUrl();
     }
 
+    function resetAllFilters() {
+      document.getElementById("search").value = "";
+      document.getElementById("category-filter").value = "all";
+      document.getElementById("seniority-filter").value = "all";
+      document.getElementById("region-filter").value = "all";
+      document.getElementById("source-filter").value = "all";
+      document.getElementById("tracker-filter").value = "all";
+      document.getElementById("sort-by").value = "posted";
+      salaryOnly = false;
+      newOnly = false;
+      visibleLimit = PAGE_SIZE;
+    }
+
     function renderJobs() {
       syncUrl();
+      updateChips();
+
       const q = document.getElementById("search").value.trim().toLowerCase();
       const cat = document.getElementById("category-filter").value;
+      const sen = document.getElementById("seniority-filter").value;
       const reg = document.getElementById("region-filter").value;
       const src = document.getElementById("source-filter").value;
       const trk = document.getElementById("tracker-filter").value;
@@ -502,14 +614,24 @@
 
       const filtered = allJobs.filter(j => {
         if (cat !== "all" && j["Category"] !== cat) return false;
+        const jobLevel = j["Seniority"] || "Mid-Level";
+        if (sen === "entry_or_intern") {
+          if (jobLevel !== "Intern" && jobLevel !== "Entry / Junior") return false;
+        } else if (sen !== "all" && jobLevel !== sen) {
+          return false;
+        }
         if (reg !== "all" && j["Region"] !== reg) return false;
         if (src !== "all" && j["Source"] !== src) return false;
+        if (salaryOnly && !(j["Salary"] || "").trim()) return false;
+        if (newOnly && !isRecentPost(j["Posted Date"])) return false;
+
         const st = trackerState[jobKey(j)] || {};
         if (trk === "saved" && !st.saved) return false;
         if (trk === "applied" && !st.applied) return false;
         if (trk === "todo" && st.applied) return false;
+
         if (q) {
-          const hay = `${j["Company"]} ${j["Role/Title"]} ${j["Category"]} ${j["Location"]} ${j["Region"]}`.toLowerCase();
+          const hay = `${j["Company"]} ${j["Role/Title"]} ${j["Category"]} ${jobLevel} ${j["Salary"] || ""} ${j["Location"]} ${j["Region"]}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
@@ -520,12 +642,22 @@
         return (b["Posted Date"] || "").localeCompare(a["Posted Date"] || "") || a["Company"].localeCompare(b["Company"]);
       });
 
+      const pageRows = filtered.slice(0, visibleLimit);
       const tbody = document.getElementById("jobs-body");
       tbody.innerHTML = "";
       document.getElementById("jobs-empty").hidden = filtered.length > 0;
-      document.getElementById("result-count").textContent = `Showing ${filtered.length} of ${allJobs.length} live remote jobs`;
+      document.getElementById("result-count").textContent =
+        `Showing ${pageRows.length} of ${filtered.length} matching jobs (${allJobs.length} total)`;
 
-      for (const j of filtered) {
+      const pagBar = document.getElementById("pagination-bar");
+      const remaining = filtered.length - pageRows.length;
+      pagBar.hidden = remaining <= 0;
+      if (remaining > 0) {
+        document.getElementById("pagination-info").textContent = `${remaining} more matching job(s) available`;
+        document.getElementById("load-more-btn").textContent = `Load ${Math.min(PAGE_SIZE, remaining)} More`;
+      }
+
+      for (const j of pageRows) {
         const tr = document.createElement("tr");
         const id = jobKey(j);
         const st = trackerState[id] || { saved: false, applied: false };
@@ -534,7 +666,10 @@
         const compDiv = document.createElement("div");
         compDiv.className = "org-name";
         compDiv.textContent = j["Company"];
-        tdComp.appendChild(compDiv);
+        const srcSub = document.createElement("div");
+        srcSub.className = "sub-text";
+        srcSub.textContent = (j["Source"] || "").replace("Live: ", "");
+        tdComp.append(compDiv, srcSub);
 
         const tdRole = document.createElement("td");
         const wrap = document.createElement("div");
@@ -549,6 +684,21 @@
           wrap.appendChild(nb);
         }
         tdRole.appendChild(wrap);
+
+        const tdMeta = document.createElement("td");
+        const metaWrap = document.createElement("div");
+        metaWrap.className = "role-wrap";
+        const lvlBadge = document.createElement("span");
+        lvlBadge.className = "badge badge-level";
+        lvlBadge.textContent = j["Seniority"] || "Mid-Level";
+        metaWrap.appendChild(lvlBadge);
+        if ((j["Salary"] || "").trim()) {
+          const salBadge = document.createElement("span");
+          salBadge.className = "badge badge-salary";
+          salBadge.textContent = j["Salary"];
+          metaWrap.appendChild(salBadge);
+        }
+        tdMeta.appendChild(metaWrap);
 
         const tdCat = document.createElement("td");
         const catSpan = document.createElement("span");
@@ -566,12 +716,6 @@
 
         const tdPosted = document.createElement("td");
         tdPosted.textContent = j["Posted Date"] || "—";
-
-        const tdSrc = document.createElement("td");
-        const srcSpan = document.createElement("span");
-        srcSpan.className = "badge badge-live";
-        srcSpan.textContent = (j["Source"] || "").replace("Live: ", "");
-        tdSrc.appendChild(srcSpan);
 
         const tdTrack = document.createElement("td");
         const grp = document.createElement("div");
@@ -617,7 +761,7 @@
           tdApply.textContent = "—";
         }
 
-        tr.append(tdComp, tdRole, tdCat, tdLoc, tdPosted, tdSrc, tdTrack, tdApply);
+        tr.append(tdComp, tdRole, tdMeta, tdCat, tdLoc, tdPosted, tdTrack, tdApply);
         tbody.appendChild(tr);
       }
     }
@@ -668,6 +812,7 @@
           btn.className = "btn btn-sm";
           btn.textContent = `View ${count} job(s)`;
           btn.addEventListener("click", () => {
+            resetAllFilters();
             document.getElementById("search").value = c["Company"];
             switchTab("jobs");
             renderJobs();
@@ -711,9 +856,61 @@
         btn.addEventListener("click", () => switchTab(btn.dataset.tab));
       });
 
-      ["search", "category-filter", "region-filter", "source-filter", "tracker-filter", "sort-by"].forEach(id => {
-        document.getElementById(id).addEventListener("input", renderJobs);
-        document.getElementById(id).addEventListener("change", renderJobs);
+      ["search", "category-filter", "seniority-filter", "region-filter", "source-filter", "tracker-filter", "sort-by"].forEach(id => {
+        const handler = () => { visibleLimit = PAGE_SIZE; renderJobs(); };
+        document.getElementById(id).addEventListener("input", handler);
+        document.getElementById(id).addEventListener("change", handler);
+      });
+
+      document.getElementById("chip-all").addEventListener("click", () => { resetAllFilters(); renderJobs(); });
+      document.getElementById("chip-worldwide").addEventListener("click", () => {
+        const el = document.getElementById("region-filter");
+        el.value = el.value === "Global / Anywhere" ? "all" : "Global / Anywhere";
+        visibleLimit = PAGE_SIZE;
+        renderJobs();
+      });
+      document.getElementById("chip-india").addEventListener("click", () => {
+        const el = document.getElementById("region-filter");
+        el.value = el.value === "India / APAC" ? "all" : "India / APAC";
+        visibleLimit = PAGE_SIZE;
+        renderJobs();
+      });
+      document.getElementById("chip-ai").addEventListener("click", () => {
+        const el = document.getElementById("category-filter");
+        el.value = el.value === "AI & Data" ? "all" : "AI & Data";
+        visibleLimit = PAGE_SIZE;
+        renderJobs();
+      });
+      document.getElementById("chip-eng").addEventListener("click", () => {
+        const el = document.getElementById("category-filter");
+        el.value = el.value === "Engineering" ? "all" : "Engineering";
+        visibleLimit = PAGE_SIZE;
+        renderJobs();
+      });
+      document.getElementById("chip-entry").addEventListener("click", () => {
+        const el = document.getElementById("seniority-filter");
+        el.value = el.value === "entry_or_intern" ? "all" : "entry_or_intern";
+        visibleLimit = PAGE_SIZE;
+        renderJobs();
+      });
+      document.getElementById("chip-salary").addEventListener("click", () => {
+        salaryOnly = !salaryOnly;
+        visibleLimit = PAGE_SIZE;
+        renderJobs();
+      });
+      document.getElementById("chip-new").addEventListener("click", () => {
+        newOnly = !newOnly;
+        visibleLimit = PAGE_SIZE;
+        renderJobs();
+      });
+
+      document.getElementById("load-more-btn").addEventListener("click", () => {
+        visibleLimit += PAGE_SIZE;
+        renderJobs();
+      });
+      document.getElementById("show-all-btn").addEventListener("click", () => {
+        visibleLimit = allJobs.length || 10000;
+        renderJobs();
       });
 
       ["company-search", "ats-filter"].forEach(id => {
@@ -733,12 +930,7 @@
       });
 
       document.getElementById("reset-filters-btn").addEventListener("click", () => {
-        document.getElementById("search").value = "";
-        document.getElementById("category-filter").value = "all";
-        document.getElementById("region-filter").value = "all";
-        document.getElementById("source-filter").value = "all";
-        document.getElementById("tracker-filter").value = "all";
-        document.getElementById("sort-by").value = "posted";
+        resetAllFilters();
         renderJobs();
       });
     }

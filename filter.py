@@ -20,8 +20,10 @@ def filter_jobs(
     *,
     keyword: str | None = None,
     category: str | None = None,
+    seniority: str | None = None,
     region: str | None = None,
     company: str | None = None,
+    has_salary: bool = False,
 ) -> list[dict[str, str]]:
     out = rows
     if keyword:
@@ -30,12 +32,17 @@ def filter_jobs(
     if category:
         cat = category.strip().lower()
         out = [r for r in out if cat in r.get("Category", "").lower()]
+    if seniority:
+        sen = seniority.strip().lower()
+        out = [r for r in out if sen in r.get("Seniority", "").lower()]
     if region:
         reg = region.strip().lower()
         out = [r for r in out if reg in r.get("Region", "").lower() or reg in r.get("Location", "").lower()]
     if company:
         comp = company.strip().lower()
         out = [r for r in out if comp in r.get("Company", "").lower()]
+    if has_salary:
+        out = [r for r in out if bool(r.get("Salary", "").strip())]
     return out
 
 
@@ -44,8 +51,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--csv", type=Path, default=DEFAULT_CSV)
     parser.add_argument("-k", "--keyword", help="Search keyword across all fields")
     parser.add_argument("-c", "--category", help="Filter by category (e.g. Engineering, AI & Data, Security)")
+    parser.add_argument("-l", "--seniority", help="Filter by level (e.g. Intern, Entry, Mid, Senior, Staff)")
     parser.add_argument("-r", "--region", help="Filter by region (e.g. Global, Americas, EMEA, India)")
     parser.add_argument("--company", help="Filter by company name")
+    parser.add_argument("--has-salary", action="store_true", help="Only show jobs with salary info")
     parser.add_argument("--limit", type=int, default=20)
     parser.add_argument("--json", action="store_true", dest="json_output")
     args = parser.parse_args(argv)
@@ -54,8 +63,10 @@ def main(argv: list[str] | None = None) -> int:
         load_jobs(args.csv),
         keyword=args.keyword,
         category=args.category,
+        seniority=args.seniority,
         region=args.region,
         company=args.company,
+        has_salary=args.has_salary,
     )
     if args.limit > 0:
         results = results[: args.limit]
@@ -66,7 +77,8 @@ def main(argv: list[str] | None = None) -> int:
 
     print(f"\nShowing {len(results)} remote job(s):\n")
     for idx, r in enumerate(results, start=1):
-        print(f"{idx:>2}. {r['Company']} — {r['Role/Title']} [{r['Category']} | {r['Region']}]")
+        sal = f" | {r['Salary']}" if r.get("Salary") else ""
+        print(f"{idx:>2}. {r['Company']} — {r['Role/Title']} [{r.get('Seniority', 'Mid-Level')} | {r['Category']} | {r['Region']}{sal}]")
         print(f"    Posted: {r['Posted Date']} | Apply: {r['Application Link']}")
     print()
     return 0

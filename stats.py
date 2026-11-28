@@ -20,6 +20,8 @@ def compute_stats(jobs_csv: Path = ROOT / "Remote_Jobs.csv", companies_csv: Path
     return {
         "total_jobs": len(jobs),
         "total_companies": len(companies),
+        "salary_disclosed": sum(1 for j in jobs if j.get("Salary")),
+        "by_seniority": dict(Counter(j.get("Seniority", "Mid-Level") for j in jobs).most_common()),
         "by_category": dict(Counter(j["Category"] for j in jobs).most_common()),
         "by_region": dict(Counter(j["Region"] for j in jobs).most_common()),
         "by_source": dict(Counter(j["Source"] for j in jobs).most_common()),
@@ -38,8 +40,18 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     print("\n=== Remote Jobs 2026 Stats ===")
-    print(f"Live Remote Jobs: {summary['total_jobs']} | Directory Companies: {summary['total_companies']}\n")
-    for title, key in (("Categories", "by_category"), ("Regions", "by_region"), ("Sources", "by_source"), ("Top Hiring Companies", "top_companies")):
+    print(
+        f"Live Remote Jobs: {summary['total_jobs']} "
+        f"(With Salary: {summary['salary_disclosed']}) | "
+        f"Directory Companies: {summary['total_companies']}\n"
+    )
+    for title, key in (
+        ("Seniority", "by_seniority"),
+        ("Categories", "by_category"),
+        ("Regions", "by_region"),
+        ("Sources", "by_source"),
+        ("Top Hiring Companies", "top_companies"),
+    ):
         print(f"{title}:")
         for k, v in summary[key].items():  # type: ignore[union-attr]
             print(f"  {k:<28} {v}")
