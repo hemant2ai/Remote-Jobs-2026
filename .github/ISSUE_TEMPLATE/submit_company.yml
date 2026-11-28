@@ -1,0 +1,26 @@
+name: Suggest a Remote Company
+description: Add a remote-friendly company to the Remote Jobs Hub 2026 directory.
+title: "[Company]: <Company Name>"
+labels: ["company-submission"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company Name
+      placeholder: e.g. Automattic, GitLab, Linear
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Industry / Category
+      placeholder: e.g. Cloud & DevTools, AI, Fintech
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official Careers URL
+      placeholder: https://...
+    validations:
+      required: true

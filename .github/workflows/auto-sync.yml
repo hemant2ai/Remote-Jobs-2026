@@ -1,0 +1,44 @@
+name: Auto-Sync Remote Jobs
+
+on:
+  schedule:
+    # Auto-sync every 6 hours
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "sources.json"
+      - "companies.csv"
+      - "sync_remote.py"
+      - "updater.py"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync live remote jobs, company counts, JSON, and README
+        run: python updater.py
+
+      - name: Commit and push updates if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Remote_Jobs.csv companies.csv data/remote_jobs.json README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-sync live remote jobs"
+            git push
+          else
+            echo "No changes to commit."
+          fi

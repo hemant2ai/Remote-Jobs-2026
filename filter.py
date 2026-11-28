@@ -1,0 +1,76 @@
+"""CLI tool to search and filter live remote jobs."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+from pathlib import Path
+
+DEFAULT_CSV = Path(__file__).resolve().parent / "Remote_Jobs.csv"
+
+
+def load_jobs(csv_path: Path = DEFAULT_CSV) -> list[dict[str, str]]:
+    with csv_path.open("r", newline="", encoding="utf-8") as fh:
+        return [dict(r) for r in csv.DictReader(fh)]
+
+
+def filter_jobs(
+    rows: list[dict[str, str]],
+    *,
+    keyword: str | None = None,
+    category: str | None = None,
+    region: str | None = None,
+    company: str | None = None,
+) -> list[dict[str, str]]:
+    out = rows
+    if keyword:
+        needle = keyword.strip().lower()
+        out = [r for r in out if any(needle in str(v).lower() for v in r.values())]
+    if category:
+        cat = category.strip().lower()
+        out = [r for r in out if cat in r.get("Category", "").lower()]
+    if region:
+        reg = region.strip().lower()
+        out = [r for r in out if reg in r.get("Region", "").lower() or reg in r.get("Location", "").lower()]
+    if company:
+        comp = company.strip().lower()
+        out = [r for r in out if comp in r.get("Company", "").lower()]
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Search & filter Remote_Jobs.csv")
+    parser.add_argument("--csv", type=Path, default=DEFAULT_CSV)
+    parser.add_argument("-k", "--keyword", help="Search keyword across all fields")
+    parser.add_argument("-c", "--category", help="Filter by category (e.g. Engineering, AI & Data, Security)")
+    parser.add_argument("-r", "--region", help="Filter by region (e.g. Global, Americas, EMEA, India)")
+    parser.add_argument("--company", help="Filter by company name")
+    parser.add_argument("--limit", type=int, default=20)
+    parser.add_argument("--json", action="store_true", dest="json_output")
+    args = parser.parse_args(argv)
+
+    results = filter_jobs(
+        load_jobs(args.csv),
+        keyword=args.keyword,
+        category=args.category,
+        region=args.region,
+        company=args.company,
+    )
+    if args.limit > 0:
+        results = results[: args.limit]
+
+    if args.json_output:
+        print(json.dumps(results, indent=2, ensure_ascii=False))
+        return 0
+
+    print(f"\nShowing {len(results)} remote job(s):\n")
+    for idx, r in enumerate(results, start=1):
+        print(f"{idx:>2}. {r['Company']} — {r['Role/Title']} [{r['Category']} | {r['Region']}]")
+        print(f"    Posted: {r['Posted Date']} | Apply: {r['Application Link']}")
+    print()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

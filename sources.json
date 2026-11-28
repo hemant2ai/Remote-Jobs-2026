@@ -1,0 +1,35 @@
+{
+  "greenhouse_boards": [
+    { "slug": "gitlab", "organization": "GitLab", "category": "DevSecOps", "remote_first": true },
+    { "slug": "canonical", "organization": "Canonical", "category": "Open Source / Cloud", "remote_first": true },
+    { "slug": "cloudflare", "organization": "Cloudflare", "category": "Cloud & Security", "remote_first": false },
+    { "slug": "upwork", "organization": "Upwork", "category": "Marketplace", "remote_first": true },
+    { "slug": "cloudbeds", "organization": "Cloudbeds", "category": "Hospitality SaaS", "remote_first": true },
+    { "slug": "faire", "organization": "Faire", "category": "E-Commerce", "remote_first": false },
+    { "slug": "abnormalsecurity", "organization": "Abnormal Security", "category": "AI Security", "remote_first": false },
+    { "slug": "upstart", "organization": "Upstart", "category": "AI Fintech", "remote_first": false },
+    { "slug": "workera", "organization": "Workera", "category": "AI EdTech", "remote_first": true },
+    { "slug": "logicgate", "organization": "LogicGate", "category": "Risk & Compliance SaaS", "remote_first": false },
+    { "slug": "usergems", "organization": "UserGems", "category": "GTM / SaaS", "remote_first": true },
+    { "slug": "bold", "organization": "Bold", "category": "Career Tech", "remote_first": true }
+  ],
+  "ashby_boards": [
+    { "slug": "docker", "organization": "Docker", "category": "Containers & DevTools", "remote_first": false },
+    { "slug": "buffer", "organization": "Buffer", "category": "Social SaaS", "remote_first": true },
+    { "slug": "patreon", "organization": "Patreon", "category": "Creator Economy", "remote_first": false },
+    { "slug": "appcues", "organization": "Appcues", "category": "Product SaaS", "remote_first": true },
+    { "slug": "constructor", "organization": "Constructor", "category": "AI Search", "remote_first": true },
+    { "slug": "contra", "organization": "Contra", "category": "Future of Work", "remote_first": true },
+    { "slug": "quantum", "organization": "Quantum", "category": "Data Infrastructure", "remote_first": false }
+  ],
+  "remotive": {
+    "enabled": true,
+    "url": "https://remotive.com/api/remote-jobs?limit=60",
+    "max_items": 60
+  },
+  "arbeitnow": {
+    "enabled": true,
+    "url": "https://www.arbeitnow.com/api/job-board-api",
+    "max_items": 40
+  }
+}

@@ -1,0 +1,153 @@
+"""Unit tests and dataset integrity checks for Remote-Jobs-2026."""
+
+from __future__ import annotations
+
+import csv
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from filter import filter_jobs
+from stats import compute_stats
+from sync_remote import infer_region, infer_role_category, is_remote_match, sync_all_remote_jobs
+from updater import COMPANY_FIELDS, JOB_FIELDS
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class TestRemoteHubIntegrity(unittest.TestCase):
+    def test_companies_csv_has_52_valid_entries(self) -> None:
+        path = ROOT / "companies.csv"
+        with path.open("r", newline="", encoding="utf-8") as fh:
+            reader = csv.DictReader(fh)
+            self.assertEqual(reader.fieldnames, COMPANY_FIELDS)
+            rows = list(reader)
+        self.assertEqual(len(rows), 52)
+        for row in rows:
+            self.assertTrue(row["Company"])
+            self.assertTrue(row["Career Link"].startswith(("http://", "https://")))
+
+    def test_remote_jobs_csv_schema_when_present(self) -> None:
+        path = ROOT / "Remote_Jobs.csv"
+        if not path.exists():
+            return
+        with path.open("r", newline="", encoding="utf-8") as fh:
+            reader = csv.DictReader(fh)
+            self.assertEqual(reader.fieldnames, JOB_FIELDS)
+            rows = list(reader)
+        self.assertGreater(len(rows), 0)
+        for row in rows[:50]:
+            self.assertTrue(row["Application Link"].startswith(("http://", "https://")))
+
+
+class TestSyncAndFilters(unittest.TestCase):
+    def test_remote_matching_and_region_inference(self) -> None:
+        self.assertTrue(is_remote_match("Home Based - APAC", remote_first=True))
+        self.assertTrue(is_remote_match("Remote Mexico"))
+        self.assertFalse(is_remote_match("Chicago, IL", title="Account Executive", remote_first=False))
+        self.assertFalse(is_remote_match("Office Based - Beijing", remote_first=True))
+        self.assertEqual(infer_region("Home Based - EMEA"), "EMEA / Europe")
+        self.assertEqual(infer_region("Remote, India"), "India / APAC")
+        self.assertEqual(infer_role_category("Senior ML Engineer"), "AI & Data")
+
+    def test_sync_all_remote_jobs_dedupes_and_handles_feeds(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            sources_path = Path(tmp) / "sources.json"
+            sources_path.write_text(
+                json.dumps(
+                    {
+                        "greenhouse_boards": [
+                            {"slug": "gitlab", "organization": "GitLab", "category": "DevSecOps", "remote_first": True}
+                        ],
+                        "ashby_boards": [
+                            {"slug": "docker", "organization": "Docker", "category": "Containers", "remote_first": False}
+                        ],
+                        "remotive": {"enabled": True, "url": "https://remotive.test/api", "max_items": 10},
+                        "arbeitnow": {"enabled": True, "url": "https://arbeitnow.test/api", "max_items": 10},
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            def fake_fetch(url: str) -> dict[str, object]:
+                if "greenhouse" in url:
+                    return {
+                        "jobs": [
+                            {
+                                "title": "Backend Engineer",
+                                "absolute_url": "https://gitlab.example/1",
+                                "location": {"name": "Remote, India"},
+                                "updated_at": "2026-11-26T10:00:00Z",
+                            }
+                        ]
+                    }
+                if "ashby" in url:
+                    return {
+                        "jobs": [
+                            {
+                                "title": "Staff Cloud Engineer",
+                                "jobUrl": "https://docker.example/2",
+                                "location": "San Francisco",
+                                "workplaceType": "Remote",
+                                "isRemote": True,
+                                "isListed": True,
+                                "publishedAt": "2026-11-27T10:00:00Z",
+                            },
+                            {
+                                "title": "Onsite Office Manager",
+                                "jobUrl": "https://docker.example/3",
+                                "location": "San Francisco",
+                                "workplaceType": "Onsite",
+                                "isRemote": False,
+                            },
+                        ]
+                    }
+                if "remotive" in url:
+                    return {
+                        "jobs": [
+                            {
+                                "title": "AI Engineer",
+                                "company_name": "RemoteCo",
+                                "candidate_required_location": "Worldwide",
+                                "url": "https://remotive.test/jobs/1",
+                                "publication_date": "2026-11-25",
+                            }
+                        ]
+                    }
+                return {
+                    "data": [
+                        {
+                            "title": "Python Developer",
+                            "company_name": "EuroRemote",
+                            "location": "Berlin, Germany",
+                            "remote": True,
+                            "url": "https://arbeitnow.test/jobs/1",
+                            "created_at": 1795800000,
+                        },
+                        {
+                            "title": "Onsite Role",
+                            "company_name": "EuroOnsite",
+                            "location": "Berlin, Germany",
+                            "remote": False,
+                            "url": "https://arbeitnow.test/jobs/2",
+                        },
+                    ]
+                }
+
+            jobs, warnings = sync_all_remote_jobs(sources_path, fetch_fn=fake_fetch)
+            self.assertEqual(warnings, [])
+            self.assertEqual(len(jobs), 4)
+            filtered = filter_jobs(jobs, region="India")
+            self.assertEqual(len(filtered), 1)
+            self.assertEqual(filtered[0]["Company"], "GitLab")
+
+    def test_stats_runs_on_generated_files(self) -> None:
+        if (ROOT / "Remote_Jobs.csv").exists():
+            stats = compute_stats()
+            self.assertGreater(stats["total_jobs"], 0)
+            self.assertEqual(stats["total_companies"], 52)
+
+
+if __name__ == "__main__":
+    unittest.main()

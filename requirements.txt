@@ -1,0 +1,2 @@
+# Core pipeline (sync_remote.py, updater.py, filter.py, stats.py) uses Python's standard library.
+# No third-party packages are required.
