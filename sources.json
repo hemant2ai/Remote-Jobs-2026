@@ -11,7 +11,30 @@
     { "slug": "workera", "organization": "Workera", "category": "AI EdTech", "remote_first": true },
     { "slug": "logicgate", "organization": "LogicGate", "category": "Risk & Compliance SaaS", "remote_first": false },
     { "slug": "usergems", "organization": "UserGems", "category": "GTM / SaaS", "remote_first": true },
-    { "slug": "bold", "organization": "Bold", "category": "Career Tech", "remote_first": true }
+    { "slug": "bold", "organization": "Bold", "category": "Career Tech", "remote_first": true },
+    { "slug": "elastic", "organization": "Elastic", "category": "Search & Observability", "remote_first": true },
+    { "slug": "netlify", "organization": "Netlify", "category": "Web Cloud Platform", "remote_first": true },
+    { "slug": "tailscale", "organization": "Tailscale", "category": "Networking & Security", "remote_first": true },
+    { "slug": "mozilla", "organization": "Mozilla", "category": "Open Web & AI", "remote_first": true },
+    { "slug": "wikimedia", "organization": "Wikimedia Foundation", "category": "Open Knowledge", "remote_first": true },
+    { "slug": "fivetran", "organization": "Fivetran", "category": "Data Pipelines", "remote_first": false },
+    { "slug": "mongodb", "organization": "MongoDB", "category": "Databases / Cloud", "remote_first": false },
+    { "slug": "datadog", "organization": "Datadog", "category": "Cloud Monitoring", "remote_first": false },
+    { "slug": "block", "organization": "Block", "category": "Fintech / Payments", "remote_first": false },
+    { "slug": "stripe", "organization": "Stripe", "category": "Fintech / Software", "remote_first": false },
+    { "slug": "databricks", "organization": "Databricks", "category": "Data & AI", "remote_first": false },
+    { "slug": "figma", "organization": "Figma", "category": "Design / Software", "remote_first": false },
+    { "slug": "duolingo", "organization": "Duolingo", "category": "EdTech / AI", "remote_first": false },
+    { "slug": "scaleai", "organization": "Scale AI", "category": "AI / Machine Learning", "remote_first": false },
+    { "slug": "anthropic", "organization": "Anthropic", "category": "AI Research", "remote_first": false },
+    { "slug": "airbnb", "organization": "Airbnb", "category": "Travel Tech", "remote_first": false },
+    { "slug": "lyft", "organization": "Lyft", "category": "Mobility / Software", "remote_first": false }
+  ],
+  "lever_boards": [
+    { "slug": "palantir", "organization": "Palantir", "category": "Enterprise Data & AI", "remote_first": false },
+    { "slug": "spotify", "organization": "Spotify", "category": "Consumer Tech / Audio", "remote_first": false },
+    { "slug": "zoox", "organization": "Zoox", "category": "Autonomous Vehicles", "remote_first": false },
+    { "slug": "wealthfront", "organization": "Wealthfront", "category": "Fintech", "remote_first": false }
   ],
   "ashby_boards": [
     { "slug": "docker", "organization": "Docker", "category": "Containers & DevTools", "remote_first": false },
@@ -20,16 +43,53 @@
     { "slug": "appcues", "organization": "Appcues", "category": "Product SaaS", "remote_first": true },
     { "slug": "constructor", "organization": "Constructor", "category": "AI Search", "remote_first": true },
     { "slug": "contra", "organization": "Contra", "category": "Future of Work", "remote_first": true },
-    { "slug": "quantum", "organization": "Quantum", "category": "Data Infrastructure", "remote_first": false }
+    { "slug": "quantum", "organization": "Quantum", "category": "Data Infrastructure", "remote_first": false },
+    { "slug": "posthog", "organization": "PostHog", "category": "Open Source Analytics", "remote_first": true },
+    { "slug": "supabase", "organization": "Supabase", "category": "Open Source Backend", "remote_first": true },
+    { "slug": "linear", "organization": "Linear", "category": "Developer Tools", "remote_first": true },
+    { "slug": "ashby", "organization": "Ashby", "category": "Recruiting SaaS", "remote_first": true },
+    { "slug": "render", "organization": "Render", "category": "Cloud Hosting", "remote_first": true },
+    { "slug": "vanta", "organization": "Vanta", "category": "Security Compliance", "remote_first": false },
+    { "slug": "cursor", "organization": "Cursor", "category": "AI Developer Tools", "remote_first": false },
+    { "slug": "modal", "organization": "Modal", "category": "AI Cloud Infrastructure", "remote_first": false },
+    { "slug": "elevenlabs", "organization": "ElevenLabs", "category": "Voice & Audio AI", "remote_first": false },
+    { "slug": "perplexity", "organization": "Perplexity", "category": "AI Search", "remote_first": false },
+    { "slug": "notion", "organization": "Notion", "category": "Productivity / Software", "remote_first": false },
+    { "slug": "ramp", "organization": "Ramp", "category": "Fintech / Automation", "remote_first": false },
+    { "slug": "cohere", "organization": "Cohere", "category": "Enterprise AI", "remote_first": false },
+    { "slug": "openai", "organization": "OpenAI", "category": "AI Research", "remote_first": false },
+    { "slug": "replit", "organization": "Replit", "category": "AI Developer Tools", "remote_first": false },
+    { "slug": "suno", "organization": "Suno", "category": "Generative Audio AI", "remote_first": false },
+    { "slug": "harvey", "organization": "Harvey", "category": "Legal AI", "remote_first": false }
   ],
   "remotive": {
     "enabled": true,
-    "url": "https://remotive.com/api/remote-jobs?limit=60",
-    "max_items": 60
+    "url": "https://remotive.com/api/remote-jobs",
+    "max_items": 100
   },
   "arbeitnow": {
     "enabled": true,
     "url": "https://www.arbeitnow.com/api/job-board-api",
-    "max_items": 40
+    "max_items": 60
+  },
+  "jobicy": {
+    "enabled": true,
+    "url": "https://jobicy.com/api/v2/remote-jobs?count=50",
+    "max_items": 50
+  },
+  "himalayas": {
+    "enabled": true,
+    "url": "https://himalayas.app/jobs/api?limit=50",
+    "max_items": 50
+  },
+  "remoteok": {
+    "enabled": true,
+    "url": "https://remoteok.com/api",
+    "max_items": 100
+  },
+  "workingnomads": {
+    "enabled": true,
+    "url": "https://www.workingnomads.com/api/exposed_jobs/",
+    "max_items": 50
   }
 }

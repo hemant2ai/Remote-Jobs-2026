@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import urllib.error
@@ -11,7 +12,7 @@ from pathlib import Path
 from typing import Any
 
 DEFAULT_TIMEOUT_SEC = 10
-USER_AGENT = "Remote-Jobs-2026-Bot/1.0 (+https://github.com/hemant2ai)"
+USER_AGENT = "Remote-Jobs-2026-Bot/1.0 (+https://github.com/hemant2ai/Remote-Jobs-2026)"
 
 REMOTE_KEYWORDS = (
     "remote",
@@ -58,9 +59,9 @@ def infer_region(location: str) -> str:
         return "India / APAC"
     if "apac" in lower or "asia" in lower or "singapore" in lower or "australia" in lower or "japan" in lower:
         return "APAC"
-    if any(k in lower for k in ("united states", "usa", "us ", ", us", "americas", "canada", "north america")) or re.search(r",\s*(ca|ny|tx|wa|ma|il|pa|co|ga|va|nc)\b", lower):
+    if any(k in lower for k in ("united states", "usa", "us ", ", us", "us only", "americas", "canada", "north america")) or re.search(r",\s*(ca|ny|tx|wa|ma|il|pa|co|ga|va|nc)\b", lower):
         return "Americas"
-    if any(k in lower for k in ("emea", "europe", "uk", "united kingdom", "germany", "ireland", "france", "spain", "netherlands", "poland")):
+    if any(k in lower for k in ("emea", "europe", "eu,", "uk", "united kingdom", "germany", "ireland", "france", "spain", "netherlands", "poland")):
         return "EMEA / Europe"
     if "latam" in lower or "brazil" in lower or "mexico" in lower or "argentina" in lower:
         return "LATAM"
@@ -69,9 +70,13 @@ def infer_region(location: str) -> str:
 
 def is_remote_match(location: str, title: str = "", workplace_type: str = "", is_remote: bool = False, remote_first: bool = False) -> bool:
     wp = workplace_type.strip().lower()
-    if wp == "remote" or is_remote:
-        return True
     combined = f"{location} {title}".lower()
+    if wp == "remote":
+        return True
+    if wp in {"hybrid", "onsite", "on-site"}:
+        return "remote" in combined
+    if is_remote:
+        return True
     if any(tok in combined for tok in REMOTE_KEYWORDS):
         return True
     if remote_first and "office based" not in combined and "in-office" not in combined:
@@ -92,6 +97,10 @@ def _parse_date(value: str | int | float | None) -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 
+def _clean_text(value: Any) -> str:
+    return html.unescape(str(value or "")).strip()
+
+
 def fetch_greenhouse_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
     slug = board["slug"]
     org = board.get("organization") or slug.title()
@@ -102,12 +111,13 @@ def fetch_greenhouse_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) 
 
     results: list[dict[str, str]] = []
     for job in jobs:
-        title = str(job.get("title") or "").strip()
+        title = _clean_text(job.get("title"))
         apply_url = str(job.get("absolute_url") or "").strip()
         if not title or not apply_url.startswith(("http://", "https://")):
             continue
         loc_obj = job.get("location") or {}
-        location = str(loc_obj.get("name") or "Remote").strip() if isinstance(loc_obj, dict) else "Remote"
+        location = _clean_text(loc_obj.get("name")) if isinstance(loc_obj, dict) else "Remote"
+        location = location or "Remote"
         if not is_remote_match(location, title=title, remote_first=remote_first):
             continue
         results.append(
@@ -126,6 +136,44 @@ def fetch_greenhouse_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) 
     return results
 
 
+def fetch_lever_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    slug = board["slug"]
+    org = board.get("organization") or slug.title()
+    remote_first = bool(board.get("remote_first", False))
+    url = f"https://api.lever.co/v0/postings/{slug}?mode=json"
+    data = fetch_fn(url)
+    jobs = data if isinstance(data, list) else []
+
+    results: list[dict[str, str]] = []
+    for job in jobs:
+        if not isinstance(job, dict):
+            continue
+        title = _clean_text(job.get("text"))
+        apply_url = str(job.get("hostedUrl") or job.get("applyUrl") or "").strip()
+        if not title or not apply_url.startswith(("http://", "https://")):
+            continue
+        categories = job.get("categories") or {}
+        location = _clean_text(categories.get("location")) if isinstance(categories, dict) else "Remote"
+        location = location or "Remote"
+        workplace_type = str(job.get("workplaceType") or "")
+        if not is_remote_match(location, title=title, workplace_type=workplace_type, remote_first=remote_first):
+            continue
+        results.append(
+            {
+                "Company": org,
+                "Role/Title": title,
+                "Category": infer_role_category(title, fallback=board.get("category", "Engineering")),
+                "Location": location,
+                "Region": infer_region(location),
+                "Work Type": "Remote",
+                "Posted Date": _parse_date(job.get("createdAt")),
+                "Application Link": apply_url,
+                "Source": "Live: Lever",
+            }
+        )
+    return results
+
+
 def fetch_ashby_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
     slug = board["slug"]
     org = board.get("organization") or slug.title()
@@ -138,11 +186,11 @@ def fetch_ashby_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
     for job in jobs:
         if not isinstance(job, dict) or job.get("isListed") is False:
             continue
-        title = str(job.get("title") or "").strip()
+        title = _clean_text(job.get("title"))
         apply_url = str(job.get("jobUrl") or job.get("applyUrl") or "").strip()
         if not title or not apply_url.startswith(("http://", "https://")):
             continue
-        location = str(job.get("location") or "Remote").strip()
+        location = _clean_text(job.get("location")) or "Remote"
         workplace_type = str(job.get("workplaceType") or "")
         is_remote = bool(job.get("isRemote", False))
         if not is_remote_match(location, title=title, workplace_type=workplace_type, is_remote=is_remote, remote_first=remote_first):
@@ -166,19 +214,19 @@ def fetch_ashby_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
 def fetch_remotive_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
     if not config.get("enabled", True):
         return []
-    url = str(config.get("url") or "https://remotive.com/api/remote-jobs?limit=60")
-    max_items = int(config.get("max_items", 60))
+    url = str(config.get("url") or "https://remotive.com/api/remote-jobs")
+    max_items = int(config.get("max_items", 100))
     data = fetch_fn(url)
     jobs = data.get("jobs", []) if isinstance(data, dict) else []
 
     results: list[dict[str, str]] = []
     for job in jobs[:max_items]:
-        title = str(job.get("title") or "").strip()
-        org = str(job.get("company_name") or "").strip()
+        title = _clean_text(job.get("title"))
+        org = _clean_text(job.get("company_name"))
         apply_url = str(job.get("url") or "").strip()
         if not title or not org or not apply_url.startswith(("http://", "https://")):
             continue
-        location = str(job.get("candidate_required_location") or "Anywhere").strip()
+        location = _clean_text(job.get("candidate_required_location")) or "Anywhere"
         results.append(
             {
                 "Company": org,
@@ -199,7 +247,7 @@ def fetch_arbeitnow_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) 
     if not config.get("enabled", True):
         return []
     url = str(config.get("url") or "https://www.arbeitnow.com/api/job-board-api")
-    max_items = int(config.get("max_items", 40))
+    max_items = int(config.get("max_items", 50))
     data = fetch_fn(url)
     jobs = data.get("data", []) if isinstance(data, dict) else []
 
@@ -207,12 +255,12 @@ def fetch_arbeitnow_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) 
     for job in jobs:
         if not job.get("remote"):
             continue
-        title = str(job.get("title") or "").strip()
-        org = str(job.get("company_name") or "").strip()
+        title = _clean_text(job.get("title"))
+        org = _clean_text(job.get("company_name"))
         apply_url = str(job.get("url") or "").strip()
         if not title or not org or not apply_url.startswith(("http://", "https://")):
             continue
-        location = str(job.get("location") or "Remote").strip()
+        location = _clean_text(job.get("location")) or "Remote"
         results.append(
             {
                 "Company": org,
@@ -231,6 +279,139 @@ def fetch_arbeitnow_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) 
     return results
 
 
+def fetch_jobicy_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    if not config.get("enabled", True):
+        return []
+    url = str(config.get("url") or "https://jobicy.com/api/v2/remote-jobs?count=50")
+    max_items = int(config.get("max_items", 50))
+    data = fetch_fn(url)
+    jobs = data.get("jobs", []) if isinstance(data, dict) else []
+
+    results: list[dict[str, str]] = []
+    for job in jobs[:max_items]:
+        title = _clean_text(job.get("jobTitle"))
+        org = _clean_text(job.get("companyName"))
+        apply_url = str(job.get("url") or "").strip()
+        if not title or not org or not apply_url.startswith(("http://", "https://")):
+            continue
+        location = _clean_text(job.get("jobGeo")) or "Anywhere"
+        ind = job.get("jobIndustry")
+        fallback = _clean_text(ind[0]) if isinstance(ind, list) and ind else "Engineering"
+        results.append(
+            {
+                "Company": org,
+                "Role/Title": title,
+                "Category": infer_role_category(title, fallback=fallback),
+                "Location": location,
+                "Region": infer_region(location),
+                "Work Type": "Remote",
+                "Posted Date": _parse_date(job.get("pubDate")),
+                "Application Link": apply_url,
+                "Source": "Live: Jobicy",
+            }
+        )
+    return results
+
+
+def fetch_himalayas_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    if not config.get("enabled", True):
+        return []
+    url = str(config.get("url") or "https://himalayas.app/jobs/api?limit=50")
+    max_items = int(config.get("max_items", 50))
+    data = fetch_fn(url)
+    jobs = data.get("jobs", []) if isinstance(data, dict) else []
+
+    results: list[dict[str, str]] = []
+    for job in jobs[:max_items]:
+        title = _clean_text(job.get("title"))
+        org = _clean_text(job.get("companyName"))
+        apply_url = str(job.get("applicationLink") or job.get("guid") or "").strip()
+        if not title or not org or not apply_url.startswith(("http://", "https://")):
+            continue
+        locs = job.get("locationRestrictions") or []
+        location = ", ".join(str(x) for x in locs[:3]) if isinstance(locs, list) and locs else "Worldwide"
+        results.append(
+            {
+                "Company": org,
+                "Role/Title": title,
+                "Category": infer_role_category(title),
+                "Location": location,
+                "Region": infer_region(location),
+                "Work Type": "Remote",
+                "Posted Date": _parse_date(job.get("pubDate")),
+                "Application Link": apply_url,
+                "Source": "Live: Himalayas",
+            }
+        )
+    return results
+
+
+def fetch_remoteok_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    if not config.get("enabled", True):
+        return []
+    url = str(config.get("url") or "https://remoteok.com/api")
+    max_items = int(config.get("max_items", 100))
+    data = fetch_fn(url)
+    jobs = [j for j in data if isinstance(j, dict) and j.get("position")] if isinstance(data, list) else []
+
+    results: list[dict[str, str]] = []
+    for job in jobs[:max_items]:
+        title = _clean_text(job.get("position"))
+        org = _clean_text(job.get("company"))
+        apply_url = str(job.get("url") or job.get("apply_url") or "").strip()
+        if not title or not org or not apply_url.startswith(("http://", "https://")):
+            continue
+        location = _clean_text(job.get("location")) or "Worldwide"
+        results.append(
+            {
+                "Company": org,
+                "Role/Title": title,
+                "Category": infer_role_category(title),
+                "Location": location,
+                "Region": infer_region(location),
+                "Work Type": "Remote",
+                "Posted Date": _parse_date(job.get("date") or job.get("epoch")),
+                "Application Link": apply_url,
+                "Source": "Live: RemoteOK",
+            }
+        )
+    return results
+
+
+def fetch_workingnomads_remote(config: dict[str, Any], fetch_fn: Any = _fetch_json) -> list[dict[str, str]]:
+    if not config.get("enabled", True):
+        return []
+    url = str(config.get("url") or "https://www.workingnomads.com/api/exposed_jobs/")
+    max_items = int(config.get("max_items", 50))
+    data = fetch_fn(url)
+    jobs = data if isinstance(data, list) else []
+
+    results: list[dict[str, str]] = []
+    for job in jobs[:max_items]:
+        if not isinstance(job, dict):
+            continue
+        title = _clean_text(job.get("title"))
+        org = _clean_text(job.get("company_name"))
+        apply_url = str(job.get("url") or "").strip()
+        if not title or not org or not apply_url.startswith(("http://", "https://")):
+            continue
+        location = _clean_text(job.get("location")) or "Anywhere"
+        results.append(
+            {
+                "Company": org,
+                "Role/Title": title,
+                "Category": infer_role_category(title, fallback=_clean_text(job.get("category_name")) or "Engineering"),
+                "Location": location,
+                "Region": infer_region(location),
+                "Work Type": "Remote",
+                "Posted Date": _parse_date(job.get("pub_date")),
+                "Application Link": apply_url,
+                "Source": "Live: WorkingNomads",
+            }
+        )
+    return results
+
+
 def sync_all_remote_jobs(sources_path: Path, fetch_fn: Any = _fetch_json) -> tuple[list[dict[str, str]], list[str]]:
     """Fetch fresh live remote postings from all configured public sources."""
     config = json.loads(sources_path.read_text(encoding="utf-8"))
@@ -239,6 +420,7 @@ def sync_all_remote_jobs(sources_path: Path, fetch_fn: Any = _fetch_json) -> tup
 
     for key, label, fn in (
         ("greenhouse_boards", "Greenhouse", fetch_greenhouse_remote),
+        ("lever_boards", "Lever", fetch_lever_remote),
         ("ashby_boards", "Ashby", fetch_ashby_remote),
     ):
         for board in config.get(key, []):
@@ -250,6 +432,10 @@ def sync_all_remote_jobs(sources_path: Path, fetch_fn: Any = _fetch_json) -> tup
     for key, label, fn in (
         ("remotive", "Remotive", fetch_remotive_remote),
         ("arbeitnow", "Arbeitnow", fetch_arbeitnow_remote),
+        ("jobicy", "Jobicy", fetch_jobicy_remote),
+        ("himalayas", "Himalayas", fetch_himalayas_remote),
+        ("remoteok", "RemoteOK", fetch_remoteok_remote),
+        ("workingnomads", "WorkingNomads", fetch_workingnomads_remote),
     ):
         if key in config:
             try:

@@ -45,6 +45,7 @@ class TestSyncAndFilters(unittest.TestCase):
     def test_remote_matching_and_region_inference(self) -> None:
         self.assertTrue(is_remote_match("Home Based - APAC", remote_first=True))
         self.assertTrue(is_remote_match("Remote Mexico"))
+        self.assertFalse(is_remote_match("San Francisco", workplace_type="Hybrid", is_remote=True))
         self.assertFalse(is_remote_match("Chicago, IL", title="Account Executive", remote_first=False))
         self.assertFalse(is_remote_match("Office Based - Beijing", remote_first=True))
         self.assertEqual(infer_region("Home Based - EMEA"), "EMEA / Europe")
@@ -60,17 +61,24 @@ class TestSyncAndFilters(unittest.TestCase):
                         "greenhouse_boards": [
                             {"slug": "gitlab", "organization": "GitLab", "category": "DevSecOps", "remote_first": True}
                         ],
+                        "lever_boards": [
+                            {"slug": "spotify", "organization": "Spotify", "category": "Audio", "remote_first": True}
+                        ],
                         "ashby_boards": [
                             {"slug": "docker", "organization": "Docker", "category": "Containers", "remote_first": False}
                         ],
                         "remotive": {"enabled": True, "url": "https://remotive.test/api", "max_items": 10},
                         "arbeitnow": {"enabled": True, "url": "https://arbeitnow.test/api", "max_items": 10},
+                        "jobicy": {"enabled": True, "url": "https://jobicy.test/api", "max_items": 10},
+                        "himalayas": {"enabled": True, "url": "https://himalayas.test/api", "max_items": 10},
+                        "remoteok": {"enabled": True, "url": "https://remoteok.test/api", "max_items": 10},
+                        "workingnomads": {"enabled": True, "url": "https://workingnomads.test/api", "max_items": 10},
                     }
                 ),
                 encoding="utf-8",
             )
 
-            def fake_fetch(url: str) -> dict[str, object]:
+            def fake_fetch(url: str) -> object:
                 if "greenhouse" in url:
                     return {
                         "jobs": [
@@ -82,6 +90,16 @@ class TestSyncAndFilters(unittest.TestCase):
                             }
                         ]
                     }
+                if "lever" in url:
+                    return [
+                        {
+                            "text": "Data Engineer",
+                            "hostedUrl": "https://jobs.lever.co/spotify/1",
+                            "categories": {"location": "Remote, Europe"},
+                            "workplaceType": "remote",
+                            "createdAt": 1795800000000,
+                        }
+                    ]
                 if "ashby" in url:
                     return {
                         "jobs": [
@@ -115,6 +133,51 @@ class TestSyncAndFilters(unittest.TestCase):
                             }
                         ]
                     }
+                if "jobicy" in url:
+                    return {
+                        "jobs": [
+                            {
+                                "jobTitle": "Security Engineer",
+                                "companyName": "SecCo",
+                                "jobGeo": "USA",
+                                "url": "https://jobicy.test/jobs/1",
+                                "pubDate": "2026-11-26",
+                            }
+                        ]
+                    }
+                if "himalayas" in url:
+                    return {
+                        "jobs": [
+                            {
+                                "title": "Product Designer",
+                                "companyName": "DesignCo",
+                                "locationRestrictions": [],
+                                "applicationLink": "https://himalayas.test/jobs/1",
+                                "pubDate": 1795800000,
+                            }
+                        ]
+                    }
+                if "remoteok" in url:
+                    return [
+                        {"legal": "meta"},
+                        {
+                            "position": "Rust Engineer",
+                            "company": "SystemsCo",
+                            "location": "Worldwide",
+                            "url": "https://remoteok.test/jobs/1",
+                            "date": "2026-11-27T09:00:00Z",
+                        },
+                    ]
+                if "workingnomads" in url:
+                    return [
+                        {
+                            "title": "DevOps Engineer",
+                            "company_name": "CloudCo",
+                            "location": "Anywhere",
+                            "url": "https://workingnomads.test/jobs/1",
+                            "pub_date": "2026-11-27T11:00:00Z",
+                        }
+                    ]
                 return {
                     "data": [
                         {
@@ -137,7 +200,7 @@ class TestSyncAndFilters(unittest.TestCase):
 
             jobs, warnings = sync_all_remote_jobs(sources_path, fetch_fn=fake_fetch)
             self.assertEqual(warnings, [])
-            self.assertEqual(len(jobs), 4)
+            self.assertEqual(len(jobs), 9)
             filtered = filter_jobs(jobs, region="India")
             self.assertEqual(len(filtered), 1)
             self.assertEqual(filtered[0]["Company"], "GitLab")
