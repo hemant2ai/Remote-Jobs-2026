@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-29 (UTC)
-- **Live Remote Openings:** 2491 active remote jobs (556 with salary disclosed • 497 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (54 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1053`), Mid-Level (`981`), Staff / Principal (`414`), Entry / Junior (`39`), Intern (`4`)
-- **Top Categories:** Engineering (`720`), Sales & Marketing (`494`), AI & Data (`283`), Cloud & DevOps (`170`), Product & Design (`137`)
-- **Feed Sources:** Live: Greenhouse (`1565`), Live: Ashby (`656`), Live: RemoteOK (`92`), Live: Jobicy (`49`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Himalayas (`20`), Live: Arbeitnow (`18`), Live: Remotive (`15`)
+- **Live Remote Openings:** 2524 active remote jobs (557 with salary disclosed • 528 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (55 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`1071`), Mid-Level (`978`), Staff / Principal (`432`), Entry / Junior (`39`), Intern (`4`)
+- **Top Categories:** Engineering (`733`), Sales & Marketing (`499`), AI & Data (`277`), Cloud & DevOps (`171`), Product & Design (`139`)
+- **Feed Sources:** Live: Greenhouse (`1621`), Live: Ashby (`656`), Live: RemoteOK (`93`), Live: Jobicy (`47`), Live: WorkingNomads (`33`), Live: Lever (`21`), Live: Himalayas (`20`), Live: Arbeitnow (`18`), Live: Remotive (`15`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -80,7 +80,7 @@ flowchart LR
 | Nebius | Senior ML Engineer (Agentic Search) | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164780-senior-ml-engineer-agentic-search-2) |
 | Nebius | Senior Machine Learning Engineer, LLM Inference Optimization | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164775-senior-machine-learning-engineer-llm-inference-optimization-2) |
 
-*Showing 25 of 2491 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2524 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-29T11:50:26.402140+00:00",
+  "generated_at": "2026-11-29T11:51:20.012318+00:00",
   "as_of_date": "2026-11-29",
-  "total_jobs": 2491,
+  "total_jobs": 2524,
   "total_companies": 93,
-  "salary_count": 556,
-  "anywhere_count": 497,
+  "salary_count": 557,
+  "anywhere_count": 528,
   "link_health": {
-    "checked_at": "2026-11-29T11:50:26Z",
+    "checked_at": "2026-11-29T11:51:19Z",
     "total_urls": 93,
     "summary": {
-      "ok": 80,
-      "protected": 5,
-      "broken": 0,
-      "unreachable": 8
+      "ok": 84,
+      "protected": 6,
+      "broken": 1,
+      "unreachable": 2
     }
   },
   "jobs": [
@@ -463,36 +463,6 @@
       "Work Type": "Remote",
       "Posted Date": "2026-11-29",
       "Application Link": "https://jobicy.com/jobs/164807-bioinformatics-scientist-oncology-product-development",
-      "Source": "Live: Jobicy",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Mozilla",
-      "Role/Title": "Contract Staff Software Engineer, Firefox",
-      "Category": "Engineering",
-      "Seniority": "Staff / Principal",
-      "Salary": "",
-      "Location": "UK",
-      "Region": "EMEA / Europe",
-      "Geo Eligibility": "EMEA / Europe Only",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-29",
-      "Application Link": "https://jobicy.com/jobs/164763-contract-staff-software-engineer-firefox",
-      "Source": "Live: Jobicy",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Mozilla",
-      "Role/Title": "Contract Senior Data Analyst, Firefox",
-      "Category": "Data Science & Analytics",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "UK",
-      "Region": "EMEA / Europe",
-      "Geo Eligibility": "EMEA / Europe Only",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-29",
-      "Application Link": "https://jobicy.com/jobs/164754-contract-senior-data-analyst-firefox",
       "Source": "Live: Jobicy",
       "salary_min_k": 0
     },
@@ -1757,6 +1727,21 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Staff Site Reliability Engineer",
+      "Category": "Cloud & DevOps",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-27",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8405468",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Vultr",
       "Role/Title": "Subsidiary General Ledger Accountant",
       "Category": "Engineering",
@@ -2025,19 +2010,6 @@
       "Application Link": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
       "Source": "Live: RemoteOK",
       "salary_min_k": 0
-    },
-    {
-      "Company": "HighLevel",
-      "Role/Title": "Demo Specialist I",
-      "Category": "Engineering",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "US Only",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-27",
-      "Application Link": "https://remoteOK.com/remote-jobs/remote-demo-specialist-i-highlevel-1138228",
-      "Source": "Live: RemoteOK"
     },
     {
       "Company": "HighLevel",
@@ -2640,6 +2612,21 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Spotify",
+      "Role/Title": "Senior Engineering Manager - Agentic Products",
+      "Category": "Engineering",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "US Only",
+      "Region": "Americas",
+      "Geo Eligibility": "US Work Auth Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-26",
+      "Application Link": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-agentic-products-spotify-1138174",
+      "Source": "Live: RemoteOK",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Socket",
       "Role/Title": "Account Executive, Japan",
       "Category": "Sales & Marketing",
@@ -2832,6 +2819,21 @@
       "Posted Date": "2026-11-26",
       "Application Link": "https://remoteOK.com/remote-jobs/remote-partner-director-federal-netomi-1138167",
       "Source": "Live: RemoteOK",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Security GRC Engineer",
+      "Category": "Security",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote France",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-26",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8419399",
+      "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
     {
@@ -3523,6 +3525,36 @@
       "Application Link": "https://job-boards.greenhouse.io/netlify/jobs/8922485002",
       "Source": "Live: Greenhouse",
       "salary_min_k": 150
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Certificate Authority Program Steward",
+      "Category": "Open Web & AI",
+      "Seniority": "Mid-Level",
+      "Salary": "",
+      "Location": "Remote Belgium",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-25",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Marketing Data Scientist",
+      "Category": "AI & Data",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-25",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8265662",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Lyra Health",
@@ -4530,6 +4562,21 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Program Delivery Coordinator (Contract)",
+      "Category": "Open Knowledge",
+      "Seniority": "Mid-Level",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-24",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8367429",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Upstart",
       "Role/Title": "Senior Dealer Relationship Manager, West",
       "Category": "AI Fintech",
@@ -4725,21 +4772,6 @@
       "salary_min_k": 57
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Demand Generation & Campaign Operations Manager",
-      "Category": "AI & Data",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-24",
-      "Application Link": "https://jobs.lever.co/spotify/419c2f72-1e1f-4832-a375-7d19fba8cd6a",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Render",
       "Role/Title": "Software Engineer, Platform Security (All Levels)",
       "Category": "Security",
@@ -4812,6 +4844,51 @@
       "Posted Date": "2026-11-24",
       "Application Link": "https://jobs.ashbyhq.com/openai/c233b365-dcda-4104-b6c1-793cf20c2b1b",
       "Source": "Live: Ashby",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Contract Senior Data Analyst, Firefox",
+      "Category": "Open Web & AI",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote UK",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-24",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Contract Senior Software Engineer, Firefox",
+      "Category": "Engineering",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote France",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-24",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8287979",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Contract Staff Software Engineer, Firefox",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-24",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8247430",
+      "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
     {
@@ -5712,6 +5789,51 @@
       "Posted Date": "2026-11-23",
       "Application Link": "https://www.workingnomads.com/job/go/2043539/",
       "Source": "Live: WorkingNomads",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Associate, Strategic Finance",
+      "Category": "Operations & People",
+      "Seniority": "Entry / Junior",
+      "Salary": "",
+      "Location": "Remote Canada",
+      "Region": "Americas",
+      "Geo Eligibility": "Americas / Canada",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-23",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8386459",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Solutions Engineer (DACH), Firefox Enterprise",
+      "Category": "Engineering",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-23",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/7921645",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Staff Partnerships Lead, Gaming",
+      "Category": "Open Web & AI",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Canada",
+      "Region": "Americas",
+      "Geo Eligibility": "Americas / Canada",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-23",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8400944",
+      "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
     {
@@ -6825,21 +6947,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Senior Engineering Manager - Agentic Products",
-      "Category": "Engineering",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-20",
-      "Application Link": "https://jobs.lever.co/spotify/e86c76f2-b652-4953-919c-77e56e742f29",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Render",
       "Role/Title": "Software Engineer, Application Security (all levels)",
       "Category": "Security",
@@ -6883,6 +6990,21 @@
       "Application Link": "https://jobs.ashbyhq.com/openai/5a693757-8c54-43a2-abd7-44ab598d4c6e",
       "Source": "Live: Ashby",
       "salary_min_k": 165
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "VP, Mozilla Studio",
+      "Category": "Open Web & AI",
+      "Seniority": "Staff / Principal",
+      "Salary": "$284k–$319.5k",
+      "Location": "Remote; Remote Canada; Remote Germany; Remote UK; Remote US",
+      "Region": "Americas",
+      "Geo Eligibility": "Americas / Canada",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-20",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8386192",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 284
     },
     {
       "Company": "Harvey",
@@ -9540,6 +9662,36 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Mozilla",
+      "Role/Title": "Executive Communications Lead",
+      "Category": "Open Web & AI",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote US",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-19",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8337384",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Financial Analyst, Commercial Finance",
+      "Category": "Operations & People",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Canada",
+      "Region": "Americas",
+      "Geo Eligibility": "Americas / Canada",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-19",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8384913",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Grafana Labs",
       "Role/Title": "Revenue Accounting Manager | United States | Remote",
       "Category": "Observability & Cloud",
@@ -11490,21 +11642,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Associate Director, Music Policy, Spotify for Artists",
-      "Category": "Consumer Tech / Audio",
-      "Seniority": "Entry / Junior",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-18",
-      "Application Link": "https://jobs.lever.co/spotify/436046d9-6ac2-4d0f-92ee-a36d957cb566",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Ramp",
       "Role/Title": "Research Engineer, Agentic Systems",
       "Category": "AI & Data",
@@ -11578,6 +11715,51 @@
       "Application Link": "https://job-boards.greenhouse.io/netlify/jobs/8919217002",
       "Source": "Live: Greenhouse",
       "salary_min_k": 97
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Software Engineer, OS Integration",
+      "Category": "Engineering",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Finland",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-18",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8396525",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Compensation Analyst",
+      "Category": "Open Web & AI",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-18",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8394391",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Software Engineer, OS Integration",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Belgium",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-18",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8395637",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Harvey",
@@ -12120,6 +12302,21 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Senior Site Reliability Engineer",
+      "Category": "Cloud & DevOps",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-17",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8397050",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Upstart",
       "Role/Title": "Product Quality Manager, Unsecured Lending",
       "Category": "AI Fintech",
@@ -12223,6 +12420,21 @@
       "Application Link": "https://jobs.ashbyhq.com/ramp/a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2",
       "Source": "Live: Ashby",
       "salary_min_k": 204
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Belgium",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-17",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8396595",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Modal",
@@ -12853,6 +13065,36 @@
       "Application Link": "https://jobs.ashbyhq.com/openai/be87a51f-067f-499c-a4df-97c145946ae6",
       "Source": "Live: Ashby",
       "salary_min_k": 157
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Chief of Staff to the CEO",
+      "Category": "Open Web & AI",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Canada; Remote Germany; Remote UK; Remote US",
+      "Region": "Americas",
+      "Geo Eligibility": "Americas / Canada",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-16",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8359281",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Director, Marketing Operations, Firefox Marketing",
+      "Category": "Sales & Marketing",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote US",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-16",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8325999",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Marker Video",
@@ -13800,6 +14042,21 @@
       "salary_min_k": 170
     },
     {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Senior Product Manager, Mobile Apps (Contract)",
+      "Category": "Product & Design",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-13",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8356208",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Upstart",
       "Role/Title": "Lead Legal Counsel, Capital Markets",
       "Category": "Operations & People",
@@ -14280,6 +14537,21 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Group Product Manager, Data Platforms",
+      "Category": "Cloud & DevOps",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-12",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8346045",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Vanta",
       "Role/Title": "Account Executive, LatAm (Brazil)",
       "Category": "Sales & Marketing",
@@ -14443,6 +14715,21 @@
       "Application Link": "https://jobs.ashbyhq.com/ramp/b7fd55f4-6c5a-42f5-be04-aa09a4d5b7a9",
       "Source": "Live: Ashby",
       "salary_min_k": 188
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Software Engineering Manager, Cloud Engineering",
+      "Category": "Cloud & DevOps",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-12",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8369515",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Harvey",
@@ -15015,6 +15302,66 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Mozilla",
+      "Role/Title": "Field Marketing Manager, Firefox Enterprise",
+      "Category": "Sales & Marketing",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-11",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8360089",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Software Engineer, Privacy",
+      "Category": "Engineering",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-11",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8301275",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Sr. Staff Software Engineer, Browser (New Products)",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote US",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-11",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8265116",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Software Engineer, Browser (New Products)",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote US",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-11",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8375679",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Lemon.io",
       "Role/Title": "Senior Data Engineer",
       "Category": "AI & Data",
@@ -15223,19 +15570,6 @@
       "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8346174&gh_jid=8346174",
       "Source": "Live: Greenhouse",
       "salary_min_k": 0
-    },
-    {
-      "Company": "Elastic",
-      "Role/Title": "Senior Support Engineer",
-      "Category": "Engineering",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Singapore",
-      "Region": "APAC",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-11",
-      "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8346174&gh_jid=8346174",
-      "Source": "Live: Greenhouse"
     },
     {
       "Company": "Elastic",
@@ -15523,6 +15857,21 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Senior Data Scientist, Safety & Security",
+      "Category": "AI & Data",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-10",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8210560",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Vanta",
       "Role/Title": "Solutions Engineer, Mid-Market",
       "Category": "Engineering",
@@ -15748,6 +16097,36 @@
       "salary_min_k": 347
     },
     {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Application Engineer, Salesforce",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote US",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-10",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8191511",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Product Manager, Accounts & Payments",
+      "Category": "Product & Design",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Canada",
+      "Region": "Americas",
+      "Geo Eligibility": "Americas / Canada",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-10",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8334922",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Linear",
       "Role/Title": "Field Marketing Manager, Europe",
       "Category": "Sales & Marketing",
@@ -15944,19 +16323,6 @@
     },
     {
       "Company": "Elastic",
-      "Role/Title": "Senior Developer Advocate",
-      "Category": "Engineering",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Canada",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-10",
-      "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8053891&gh_jid=8053891",
-      "Source": "Live: Greenhouse"
-    },
-    {
-      "Company": "Elastic",
       "Role/Title": "Strategic Account Executive -  Financial Services",
       "Category": "Sales & Marketing",
       "Seniority": "Mid-Level",
@@ -15984,19 +16350,6 @@
       "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8301472&gh_jid=8301472",
       "Source": "Live: Greenhouse",
       "salary_min_k": 0
-    },
-    {
-      "Company": "Elastic",
-      "Role/Title": "Strategic Account Executive - Financial Services",
-      "Category": "Sales & Marketing",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "Arizona, United States",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-10",
-      "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8301472&gh_jid=8301472",
-      "Source": "Live: Greenhouse"
     },
     {
       "Company": "Docker",
@@ -17031,21 +17384,6 @@
       "Posted Date": "2026-11-09",
       "Application Link": "https://jobs.ashbyhq.com/supabase/da036d07-6ca2-436b-8ebd-7105d1f8f5b2",
       "Source": "Live: Ashby",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Machine Learning Engineering Manager II",
-      "Category": "AI & Data",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Stockholm",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-09",
-      "Application Link": "https://jobs.lever.co/spotify/b459a23c-18bd-43f6-a8fa-2a3165c8dac7",
-      "Source": "Live: Lever",
       "salary_min_k": 0
     },
     {
@@ -18952,6 +19290,21 @@
       "Application Link": "https://jobs.ashbyhq.com/ramp/f9d015d7-d5cb-450b-9936-afd8d1c4f4cc",
       "Source": "Live: Ashby",
       "salary_min_k": 520
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Senior UX Designer",
+      "Category": "Product & Design",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-06",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8319366",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "VXI Global Solutions",
@@ -21144,21 +21497,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Backend Engineer - Data Infrastructure",
-      "Category": "Cloud & DevOps",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-05",
-      "Application Link": "https://jobs.lever.co/spotify/ced2c220-6b5c-4e74-8e06-37d50985097c",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Render",
       "Role/Title": "Senior Content Engineer",
       "Category": "Engineering",
@@ -22029,6 +22367,36 @@
       "salary_min_k": 0
     },
     {
+      "Company": "Mozilla",
+      "Role/Title": "Creative Designer (Fixed Term Contract)",
+      "Category": "Product & Design",
+      "Seniority": "Mid-Level",
+      "Salary": "",
+      "Location": "Remote UK",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-04",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/7961363",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "iOS Software Engineer",
+      "Category": "Engineering",
+      "Seniority": "Mid-Level",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-04",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Lemon.io",
       "Role/Title": "Technical Operations Lead",
       "Category": "Operations & People",
@@ -22404,6 +22772,51 @@
       "salary_min_k": 125
     },
     {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Marketing Manager - Japan (Contract)",
+      "Category": "Sales & Marketing",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Japan",
+      "Region": "APAC",
+      "Geo Eligibility": "APAC / India Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-03",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8351300",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Software Engineer, Firefox Enterprise",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote France",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-03",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8351060",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Software Engineer, Tools & Systems",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Belgium",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-03",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8315191",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
       "Company": "Linear",
       "Role/Title": "Product Support Specialist, Eastern/Central Time",
       "Category": "Operations & People",
@@ -22749,32 +23162,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Wealthfront",
-      "Role/Title": "Principal Product Designer, Investing",
-      "Category": "Product & Design",
-      "Seniority": "Staff / Principal",
-      "Salary": "",
-      "Location": "Palo Alto, CA",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-02",
-      "Application Link": "https://jobs.lever.co/wealthfront/cab92a5e-7cc5-48ea-9755-5f9f2fdcfad9",
-      "Source": "Live: Lever"
-    },
-    {
-      "Company": "Wealthfront",
-      "Role/Title": "Senior Content Designer, Wealthfront Home Lending",
-      "Category": "Product & Design",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Palo Alto, CA",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-11-02",
-      "Application Link": "https://jobs.lever.co/wealthfront/97f51038-7c78-4a7d-ae16-e80aa758bf71",
-      "Source": "Live: Lever"
-    },
-    {
       "Company": "Vanta",
       "Role/Title": "Staff Software Engineer, Vanta for Government",
       "Category": "Engineering",
@@ -22847,6 +23234,21 @@
       "Posted Date": "2026-11-02",
       "Application Link": "https://jobs.ashbyhq.com/replit/08062c98-b99a-4839-ab55-725fadc0c4da",
       "Source": "Live: Ashby",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Security Engineer - SecOps",
+      "Category": "Security",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-11-02",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8191473",
+      "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
     {
@@ -23508,6 +23910,171 @@
       "Application Link": "https://jobs.ashbyhq.com/openai/2df14230-1cb5-4727-a34e-f480303e4212",
       "Source": "Live: Ashby",
       "salary_min_k": 165
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Firefox Enterprise Partnership Lead (France)",
+      "Category": "Open Web & AI",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote France",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8304489",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Policy Communications Lead, Europe",
+      "Category": "Open Web & AI",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Belgium",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8248212",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Account Executive",
+      "Category": "Sales & Marketing",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8105952",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Software Engineer, Firefox Security",
+      "Category": "Security",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote UK",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8282243",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Senior Strategic Account Executive, Firefox Enterprise (DACH)",
+      "Category": "Sales & Marketing",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8202762",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Data Scientist, Ads",
+      "Category": "AI & Data",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote US",
+      "Region": "Global / Multi-Region",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/7137777",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Operations Engineer",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/7997152",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Solutions Engineer",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8202652",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Staff Technical Support Manager, Enterprise",
+      "Category": "Operations & People",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8220780",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Strategic Account Manager, Firefox Enterprise",
+      "Category": "Open Web & AI",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8142161",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Strategic Account Manager, Firefox Enterprise (DACH)",
+      "Category": "Open Web & AI",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote Germany",
+      "Region": "EMEA / Europe",
+      "Geo Eligibility": "EMEA / Europe Only",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-30",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8202797",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Harvey",
@@ -24830,21 +25397,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Account Executive - Enterprise, Spotify Technology",
-      "Category": "Sales & Marketing",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-23",
-      "Application Link": "https://jobs.lever.co/spotify/cf13d272-92ac-407d-89bf-7f20d20f7961",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "ElevenLabs",
       "Role/Title": "Head of Financial Services - US Enterprise",
       "Category": "Voice & Audio AI",
@@ -25416,19 +25968,6 @@
     },
     {
       "Company": "Elastic",
-      "Role/Title": "Mid Market Account Executive",
-      "Category": "Sales & Marketing",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "Germany",
-      "Region": "EMEA / Europe",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-21",
-      "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8281119&gh_jid=8281119",
-      "Source": "Live: Greenhouse"
-    },
-    {
-      "Company": "Elastic",
       "Role/Title": "Sales Specialist - security",
       "Category": "Security",
       "Seniority": "Mid-Level",
@@ -25529,6 +26068,21 @@
       "Work Type": "Remote",
       "Posted Date": "2026-10-21",
       "Application Link": "https://job-boards.greenhouse.io/anthropic/jobs/5456018008",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Wikimania Scholarships and Event Coordinator",
+      "Category": "Open Knowledge",
+      "Seniority": "Mid-Level",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-20",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8287113",
       "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
@@ -26238,21 +26792,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Security Engineer - Product Security",
-      "Category": "Security",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "Toronto",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-16",
-      "Application Link": "https://jobs.lever.co/spotify/1ee5dcb7-a5fe-465b-91da-d42ebab374c8",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Grafana Labs",
       "Role/Title": "Senior Solutions Engineer, Partner | US | Remote",
       "Category": "Engineering",
@@ -26729,6 +27268,36 @@
       "Work Type": "Remote",
       "Posted Date": "2026-10-15",
       "Application Link": "https://job-boards.greenhouse.io/anthropic/jobs/5452691008",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Senior Program Officer, Sub-Saharan Africa (SSA)",
+      "Category": "Open Knowledge",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-14",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8280142",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Senior Software Engineer, Android (Contract)",
+      "Category": "Engineering",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-14",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8268142",
       "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
@@ -27243,21 +27812,6 @@
       "salary_min_k": 180
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Senior Data Scientist, Artist-First AI Music lab",
-      "Category": "AI & Data",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-08",
-      "Application Link": "https://jobs.lever.co/spotify/babebec3-0061-4c39-a4ad-c51a54d23567",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "ElevenLabs",
       "Role/Title": "GTM Systems Architect",
       "Category": "Engineering",
@@ -27346,6 +27900,21 @@
       "Application Link": "https://jobs.ashbyhq.com/constructor/15d18cf5-acb4-4094-a029-491a6e2d042b",
       "Source": "Live: Ashby",
       "salary_min_k": 110
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Communications Lead, Wikimedia Enterprise (Contract)",
+      "Category": "Open Knowledge",
+      "Seniority": "Senior",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-10-07",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8248898",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Upstart",
@@ -27828,21 +28397,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Principal Product Manager - Format Foundations",
-      "Category": "Product & Design",
-      "Seniority": "Staff / Principal",
-      "Salary": "",
-      "Location": "London",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-05",
-      "Application Link": "https://jobs.lever.co/spotify/ef3985d1-522e-4950-ba6e-af57dd93c788",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "ElevenLabs",
       "Role/Title": "Legal Operations Lead",
       "Category": "Operations & People",
@@ -28080,36 +28634,6 @@
       "Posted Date": "2026-10-02",
       "Application Link": "https://jobs.ashbyhq.com/vanta/ee1f63bd-c72e-4e71-9011-b9b4560dbfe7",
       "Source": "Live: Ashby",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Full Stack Engineer - Music",
-      "Category": "Engineering",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-02",
-      "Application Link": "https://jobs.lever.co/spotify/9899871a-4307-4367-9f74-039569d7a650",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Senior Software Engineer",
-      "Category": "Engineering",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Toronto",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-02",
-      "Application Link": "https://jobs.lever.co/spotify/e04833c0-9cff-4b5e-b217-91a3bcb57051",
-      "Source": "Live: Lever",
       "salary_min_k": 0
     },
     {
@@ -28381,19 +28905,6 @@
       "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8035004&gh_jid=8035004",
       "Source": "Live: Greenhouse",
       "salary_min_k": 0
-    },
-    {
-      "Company": "Elastic",
-      "Role/Title": "Enterprise Account Executive",
-      "Category": "Sales & Marketing",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "United Kingdom",
-      "Region": "EMEA / Europe",
-      "Work Type": "Remote",
-      "Posted Date": "2026-10-01",
-      "Application Link": "https://jobs.elastic.co/jobs?gh_jid=8035004&gh_jid=8035004",
-      "Source": "Live: Greenhouse"
     },
     {
       "Company": "Elastic",
@@ -29401,21 +29912,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Security Engineer - Detection and Response",
-      "Category": "Security",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-24",
-      "Application Link": "https://jobs.lever.co/spotify/cb29d857-395b-401d-9749-367e666ff870",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "OpenAI",
       "Role/Title": "Security Program Manager",
       "Category": "Security",
@@ -29429,6 +29925,21 @@
       "Application Link": "https://jobs.ashbyhq.com/openai/6fd50ace-941b-4559-992f-e53f9b76c9a0",
       "Source": "Live: Ashby",
       "salary_min_k": 130
+    },
+    {
+      "Company": "Mozilla",
+      "Role/Title": "Contract Staff Software Engineer - Performance Graphics (C++,Rust, WebGL)",
+      "Category": "Engineering",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote Canada",
+      "Region": "Americas",
+      "Geo Eligibility": "Americas / Canada",
+      "Work Type": "Remote",
+      "Posted Date": "2026-09-24",
+      "Application Link": "https://job-boards.greenhouse.io/mozilla/jobs/8220545",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
     },
     {
       "Company": "Harvey",
@@ -29474,19 +29985,6 @@
       "Application Link": "https://jobs.lever.co/wealthfront/02a09f4e-7de6-4251-a5ea-674398d0a708",
       "Source": "Live: Lever",
       "salary_min_k": 0
-    },
-    {
-      "Company": "Wealthfront",
-      "Role/Title": "Home Lending Lead Compliance Analyst",
-      "Category": "Fintech",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Palo Alto, CA (Open to US-based Remote)",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-23",
-      "Application Link": "https://jobs.lever.co/wealthfront/02a09f4e-7de6-4251-a5ea-674398d0a708",
-      "Source": "Live: Lever"
     },
     {
       "Company": "Vanta",
@@ -29924,36 +30422,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Senior Applied Research Scientist - Personalization",
-      "Category": "AI & Data",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-21",
-      "Application Link": "https://jobs.lever.co/spotify/6eb9ce0e-5372-4a4f-b2fa-d005f9426750",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Staff Machine Learning Engineer, Home Surfaces",
-      "Category": "AI & Data",
-      "Seniority": "Staff / Principal",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-21",
-      "Application Link": "https://jobs.lever.co/spotify/6af8894a-752f-4485-be70-a6685e5fd696",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Ramp",
       "Role/Title": "Procurement Solutions Architect",
       "Category": "Engineering",
@@ -30194,19 +30662,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Wealthfront",
-      "Role/Title": "Market Commentary Writer + Social Editor",
-      "Category": "Fintech",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "San Francisco, CA",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-16",
-      "Application Link": "https://jobs.lever.co/wealthfront/4d469c84-f50e-479f-bc29-80b573cd6336",
-      "Source": "Live: Lever"
-    },
-    {
       "Company": "Supabase",
       "Role/Title": "FinOps Engineer",
       "Category": "Engineering",
@@ -30432,19 +30887,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Wealthfront",
-      "Role/Title": "Mortgage Operations - Senior Loan Closer/Funder",
-      "Category": "Operations & People",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Palo Alto, CA (Open to US-based Remote)",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-11",
-      "Application Link": "https://jobs.lever.co/wealthfront/01d4c688-ca68-4c03-bc36-05d3bd4b32db",
-      "Source": "Live: Lever"
-    },
-    {
       "Company": "Cohere",
       "Role/Title": "Product Security Engineer, North Security",
       "Category": "Security",
@@ -30502,21 +30944,6 @@
       "Posted Date": "2026-09-11",
       "Application Link": "https://job-boards.greenhouse.io/anthropic/jobs/5418421008",
       "Source": "Live: Greenhouse",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Data Scientist - Music Promotion",
-      "Category": "AI & Data",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-10",
-      "Application Link": "https://jobs.lever.co/spotify/56ea6f2e-f20b-4e46-ab94-d3eb0a89482d",
-      "Source": "Live: Lever",
       "salary_min_k": 0
     },
     {
@@ -30595,21 +31022,6 @@
       "salary_min_k": 80
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Director of Engineering - Content Platform (Catalog)",
-      "Category": "Cloud & DevOps",
-      "Seniority": "Staff / Principal",
-      "Salary": "",
-      "Location": "London",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-09",
-      "Application Link": "https://jobs.lever.co/spotify/5861816e-7ac4-4921-8e90-8e093707e27d",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Constructor",
       "Role/Title": "Staff Product Manager: Product Discovery Engine",
       "Category": "Product & Design",
@@ -30667,21 +31079,6 @@
       "Posted Date": "2026-09-07",
       "Application Link": "https://job-boards.greenhouse.io/canonical/jobs/2969042",
       "Source": "Live: Greenhouse",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Senior Product Manager - Audiobooks Format Foundations",
-      "Category": "Product & Design",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "London",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-09-04",
-      "Application Link": "https://jobs.lever.co/spotify/e7b01c1e-4246-4f31-83ea-9219c8b22c83",
-      "Source": "Live: Lever",
       "salary_min_k": 0
     },
     {
@@ -30805,19 +31202,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Wealthfront",
-      "Role/Title": "Senior Marketing Manager - Affiliate & Strategic Partnerships",
-      "Category": "Sales & Marketing",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Palo Alto, CA",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-08-31",
-      "Application Link": "https://jobs.lever.co/wealthfront/b533ad17-4c0e-4a5e-aa2c-c7f0dd93f5e6",
-      "Source": "Live: Lever"
-    },
-    {
       "Company": "ElevenLabs",
       "Role/Title": "Research Engineer - Web Crawlers",
       "Category": "AI & Data",
@@ -30876,19 +31260,6 @@
       "Application Link": "https://jobs.lever.co/wealthfront/35cbe2ef-d92b-40cf-84c2-c51d8647782c",
       "Source": "Live: Lever",
       "salary_min_k": 0
-    },
-    {
-      "Company": "Wealthfront",
-      "Role/Title": "Client Services Representative",
-      "Category": "Fintech",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "Palo Alto, CA (Open to US-based Remote)",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-08-27",
-      "Application Link": "https://jobs.lever.co/wealthfront/35cbe2ef-d92b-40cf-84c2-c51d8647782c",
-      "Source": "Live: Lever"
     },
     {
       "Company": "Vanta",
@@ -31172,6 +31543,21 @@
       "Work Type": "Remote",
       "Posted Date": "2026-08-25",
       "Application Link": "https://job-boards.greenhouse.io/anthropic/jobs/5399225008",
+      "Source": "Live: Greenhouse",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Head of Marketing",
+      "Category": "Sales & Marketing",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-08-24",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8127761",
       "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
@@ -31533,6 +31919,21 @@
       "Posted Date": "2026-08-19",
       "Application Link": "https://jobs.ashbyhq.com/cohere/c21c76f0-4a2f-4666-a256-01f454d1d479",
       "Source": "Live: Ashby",
+      "salary_min_k": 0
+    },
+    {
+      "Company": "Wikimedia Foundation",
+      "Role/Title": "Principal, Executive Communications",
+      "Category": "Open Knowledge",
+      "Seniority": "Staff / Principal",
+      "Salary": "",
+      "Location": "Remote",
+      "Region": "Global / Anywhere",
+      "Geo Eligibility": "Worldwide / Anywhere",
+      "Work Type": "Remote",
+      "Posted Date": "2026-08-18",
+      "Application Link": "https://job-boards.greenhouse.io/wikimedia/jobs/8138079",
+      "Source": "Live: Greenhouse",
       "salary_min_k": 0
     },
     {
@@ -35166,21 +35567,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Senior Fullstack Engineer",
-      "Category": "Engineering",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "London",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-07-31",
-      "Application Link": "https://jobs.lever.co/spotify/1692fccc-29f4-4525-a683-b004c2ec62b9",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Cohere",
       "Role/Title": "Business Development Representative",
       "Category": "Enterprise AI",
@@ -35511,19 +35897,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Wealthfront",
-      "Role/Title": "Mortgage Operations - Licensed Loan Partner",
-      "Category": "Operations & People",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "Palo Alto, CA (Open to US-based Remote)",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2026-07-15",
-      "Application Link": "https://jobs.lever.co/wealthfront/709a061c-01bb-4f1e-a900-d2361930020c",
-      "Source": "Live: Lever"
-    },
-    {
       "Company": "Supabase",
       "Role/Title": "Member of Technical Staff",
       "Category": "Open Source Backend",
@@ -35597,21 +35970,6 @@
       "Application Link": "https://jobs.ashbyhq.com/vanta/91c73485-5d0c-4272-9643-401ebcfff9d1",
       "Source": "Live: Ashby",
       "salary_min_k": 195
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Research Scientist - Generative Audio",
-      "Category": "AI & Data",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-07-10",
-      "Application Link": "https://jobs.lever.co/spotify/0eebb462-b5a2-4e3a-b830-d8ef7505b014",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
     },
     {
       "Company": "Grafana Labs",
@@ -35702,21 +36060,6 @@
       "Application Link": "https://jobs.ashbyhq.com/vanta/19837d21-971e-4b9d-b078-320895fae28a",
       "Source": "Live: Ashby",
       "salary_min_k": 365
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Senior C++/iOS Engineer - User Platform",
-      "Category": "Cloud & DevOps",
-      "Seniority": "Senior",
-      "Salary": "",
-      "Location": "Stockholm",
-      "Region": "Global / Multi-Region",
-      "Geo Eligibility": "Multi-Region Remote",
-      "Work Type": "Remote",
-      "Posted Date": "2026-07-06",
-      "Application Link": "https://jobs.lever.co/spotify/813b4b62-429c-42e9-a8f7-59e9412fb287",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
     },
     {
       "Company": "Cursor",
@@ -35911,21 +36254,6 @@
       "Posted Date": "2026-06-22",
       "Application Link": "https://jobs.ashbyhq.com/supabase/99a80436-89ec-412b-b782-1dd462bd16dc",
       "Source": "Live: Ashby",
-      "salary_min_k": 0
-    },
-    {
-      "Company": "Spotify",
-      "Role/Title": "Data Scientist - Music Mission",
-      "Category": "AI & Data",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-06-22",
-      "Application Link": "https://jobs.lever.co/spotify/1bbaf909-5ff3-4ed6-87ca-f7ff007a169c",
-      "Source": "Live: Lever",
       "salary_min_k": 0
     },
     {
@@ -36544,21 +36872,6 @@
       "salary_min_k": 256
     },
     {
-      "Company": "Spotify",
-      "Role/Title": "Senior Staff Machine Learning Engineer - Content Platform",
-      "Category": "AI & Data",
-      "Seniority": "Staff / Principal",
-      "Salary": "",
-      "Location": "New York, NY",
-      "Region": "Americas",
-      "Geo Eligibility": "Americas / Canada",
-      "Work Type": "Remote",
-      "Posted Date": "2026-04-29",
-      "Application Link": "https://jobs.lever.co/spotify/47d4eabf-8d5a-4dab-ac72-de7b5b56841c",
-      "Source": "Live: Lever",
-      "salary_min_k": 0
-    },
-    {
       "Company": "Docker",
       "Role/Title": "Senior Embedded Product Security Engineer, Docker Desktop",
       "Category": "Security",
@@ -37114,19 +37427,6 @@
       "salary_min_k": 0
     },
     {
-      "Company": "Wealthfront",
-      "Role/Title": "Mortgage Operations - Licensed Loan Officer Assistant",
-      "Category": "Operations & People",
-      "Seniority": "Mid-Level",
-      "Salary": "",
-      "Location": "Palo Alto, CA (Open to US-based Remote)",
-      "Region": "Americas",
-      "Work Type": "Remote",
-      "Posted Date": "2025-11-04",
-      "Application Link": "https://jobs.lever.co/wealthfront/bc9ef3ab-00da-47a9-a7f8-fbdcbd9d8c28",
-      "Source": "Live: Lever"
-    },
-    {
       "Company": "OpenAI",
       "Role/Title": "Security Engineer, Infrastructure Security",
       "Category": "Security",
@@ -37624,7 +37924,7 @@
       "ATS Source": "Greenhouse",
       "Open Remote Roles": "4",
       "Career Link": "https://www.upwork.com/careers/jobs/explore",
-      "link_status": "ok"
+      "link_status": "protected"
     },
     {
       "Company": "Automattic",
@@ -37632,7 +37932,7 @@
       "ATS Source": "Manual",
       "Open Remote Roles": "0",
       "Career Link": "https://automattic.com/work-with-us/",
-      "link_status": "unreachable"
+      "link_status": "ok"
     },
     {
       "Company": "Canonical",
@@ -37712,7 +38012,7 @@
       "ATS Source": "Manual",
       "Open Remote Roles": "0",
       "Career Link": "https://cash.app/careers?location=remote",
-      "link_status": "protected"
+      "link_status": "ok"
     },
     {
       "Company": "Buffer",
@@ -37752,7 +38052,7 @@
       "ATS Source": "Greenhouse",
       "Open Remote Roles": "1",
       "Career Link": "https://www.faire.com/careers/openings",
-      "link_status": "unreachable"
+      "link_status": "protected"
     },
     {
       "Company": "Patreon",
@@ -37800,7 +38100,7 @@
       "ATS Source": "Manual",
       "Open Remote Roles": "0",
       "Career Link": "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers",
-      "link_status": "unreachable"
+      "link_status": "ok"
     },
     {
       "Company": "McGraw Hill",
@@ -37856,7 +38156,7 @@
       "ATS Source": "Ashby",
       "Open Remote Roles": "2",
       "Career Link": "https://contra.com/careers",
-      "link_status": "unreachable"
+      "link_status": "ok"
     },
     {
       "Company": "Doist",
@@ -37872,7 +38172,7 @@
       "ATS Source": "Manual",
       "Open Remote Roles": "0",
       "Career Link": "https://funded.club/startupjobs",
-      "link_status": "unreachable"
+      "link_status": "ok"
     },
     {
       "Company": "MissionWired",
@@ -37992,7 +38292,7 @@
       "ATS Source": "Manual",
       "Open Remote Roles": "0",
       "Career Link": "https://www.ivisa.com/careers",
-      "link_status": "unreachable"
+      "link_status": "broken"
     },
     {
       "Company": "Symetra",
@@ -38046,7 +38346,7 @@
       "Company": "Mozilla",
       "Category": "Open Web & AI",
       "ATS Source": "Greenhouse",
-      "Open Remote Roles": "2",
+      "Open Remote Roles": "43",
       "Career Link": "https://boards.greenhouse.io/mozilla",
       "link_status": "ok"
     },
@@ -38054,7 +38354,7 @@
       "Company": "Wikimedia Foundation",
       "Category": "Open Knowledge",
       "ATS Source": "Greenhouse",
-      "Open Remote Roles": "0",
+      "Open Remote Roles": "13",
       "Career Link": "https://boards.greenhouse.io/wikimedia",
       "link_status": "ok"
     },
@@ -38166,7 +38466,7 @@
       "Company": "Spotify",
       "Category": "Consumer Tech / Audio",
       "ATS Source": "Lever",
-      "Open Remote Roles": "22",
+      "Open Remote Roles": "1",
       "Career Link": "https://jobs.lever.co/spotify",
       "link_status": "ok"
     },
