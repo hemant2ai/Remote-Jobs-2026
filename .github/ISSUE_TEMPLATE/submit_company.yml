@@ -3,6 +3,18 @@ description: Add a remote-friendly company to the Remote Jobs Hub 2026 directory
 title: "[Company]: <Company Name>"
 labels: ["company-submission"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        > **READ BEFORE SUBMITTING:** This form is **ONLY** to add a remote-friendly company and its official `https://` careers page to `companies.csv`.
+        > - **Looking or applying for a remote job?** Do **NOT** submit an issue—search and apply directly via the **[Live Remote Jobs Portal](https://hemant2ai.github.io/Remote-Jobs-2026/)**.
+  - type: checkboxes
+    id: confirm_submission
+    attributes:
+      label: Submission Confirmation
+      options:
+        - label: I confirm I am submitting an official company careers URL (`https://...`), NOT a personal job request.
+          required: true
   - type: input
     id: company
     attributes:
