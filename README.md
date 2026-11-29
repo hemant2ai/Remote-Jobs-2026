@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-29 (UTC)
-- **Live Remote Openings:** 2524 active remote jobs (557 with salary disclosed • 528 Worldwide / Anywhere)
+- **Live Remote Openings:** 2549 active remote jobs (563 with salary disclosed • 531 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (55 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1071`), Mid-Level (`978`), Staff / Principal (`432`), Entry / Junior (`39`), Intern (`4`)
-- **Top Categories:** Engineering (`733`), Sales & Marketing (`499`), AI & Data (`277`), Cloud & DevOps (`171`), Product & Design (`139`)
-- **Feed Sources:** Live: Greenhouse (`1621`), Live: Ashby (`656`), Live: RemoteOK (`93`), Live: Jobicy (`47`), Live: WorkingNomads (`33`), Live: Lever (`21`), Live: Himalayas (`20`), Live: Arbeitnow (`18`), Live: Remotive (`15`)
+- **Seniority Breakdown:** Senior (`1079`), Mid-Level (`990`), Staff / Principal (`437`), Entry / Junior (`40`), Intern (`3`)
+- **Top Categories:** Engineering (`744`), Sales & Marketing (`494`), AI & Data (`288`), Cloud & DevOps (`175`), Product & Design (`141`)
+- **Feed Sources:** Live: Greenhouse (`1621`), Live: Ashby (`656`), Live: RemoteOK (`93`), Live: Jobicy (`50`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Himalayas (`20`), Live: Arbeitnow (`18`), Live: Remotive (`15`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Zscaler | Staff DevOps Engineer, AI Security | Staff / Principal | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164781-staff-devops-engineer-ai-security) |
-| Zscaler | Sales Account Executive | Staff / Principal | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164776-sales-account-executive-3) |
-| Zscaler | Principal Speciality Sales Engineer - UK | Staff / Principal | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164771-principal-speciality-sales-engineer-uk) |
-| Viseven | Product Manager (with pharma/life sciences background) | Senior | — | APAC / India Only | 2026-11-29 | [Apply](https://himalayas.app/companies/viseven/jobs/product-manager-with-pharma-life-sciences-background-3105633404?utm_source=api) |
-| Veremark | Account Manager | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://himalayas.app/companies/veremark/jobs/account-manager?utm_source=api) |
+| Welo Global | Sterrennacht Catalan - Audio Transcription Generalist | Mid-Level | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist) |
+| Welo Global | Sterrennacht Catalan - Audio Transcription Adjudicator | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator) |
+| Welo Global | Senior German Patent Linguist | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164875-senior-german-patent-linguist) |
+| Welo Global | Romanian Linguist | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164874-romanian-linguist) |
+| Welo Global | Partner Lead Experience | Senior | — | LATAM Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164873-partner-lead-experience) |
+| Welo Global | MSR Project - Chinese Culture Expert | Mid-Level | — | APAC / India Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164872-msr-project-chinese-culture-expert) |
+| Welo Global | English to Spanish Latin America Automotive Linguist | Mid-Level | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164871-english-to-spanish-latin-america-automotive-linguist) |
+| Welo Global | English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content | Senior | — | APAC / India Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2) |
+| Welo Global | Ads Quality Rater - Bulgarian (Bulgaria) | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164869-ads-quality-rater-bulgarian-bulgaria-3) |
+| virtual7 GmbH | AI Solution Architect (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927) |
+| virtual7 GmbH | Senior Oracle Data Engineer (m/w/d) | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239) |
+| virtual7 GmbH | Detection & Security Automation Engineer (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409) |
+| Veracyte | Medical Science Liaison | Mid-Level | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164867-medical-science-liaison-2) |
+| Veracyte | Manager Software Test Automation | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164860-manager-software-test-automation-2) |
 | veeamsoftware | Senior Counsel, EMEA Employment | Senior | — | Worldwide / Anywhere | 2026-11-29 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831) |
-| Vantage | Account Manager | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164811-account-manager-20) |
-| Vantage | Customer Success Manager | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164805-customer-success-manager-68) |
-| Sunbit | Manager, Credit Card Risk | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/sunbit/jobs/manager-credit-card-risk?utm_source=api) |
-| StackAdapt | Programmatic Sales Manager, SEA | Senior | — | APAC / India Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164756-programmatic-sales-manager-sea) |
-| Solace | Senior Associate Product Manager | Entry / Junior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164810-senior-associate-product-manager) |
-| Solace | Product Manager | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164804-product-manager-16) |
-| RTX | Associate Director Digital Architect – Operations and Supply Chain Applications | Entry / Junior | $157.2k–$298.8k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/rtx/jobs/associate-director-digital-architect-operations-and-supply-chain-applications?utm_source=api) |
+| Tala | Manager, CCR Analytics | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164880-manager-ccr-analytics) |
+| Standard Bots | Accounts Payable/Receivable Associate | Entry / Junior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164864-accounts-payable-receivable-associate) |
+| Scopely | Senior Producer | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164881-senior-producer) |
+| Runware | Senior Security Engineer | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://himalayas.app/companies/runware/jobs/senior-security-engineer-1140687587?utm_source=api) |
+| RTX | .NET_Middleware Support Analyst | Mid-Level | $86.8k–$165.2k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/rtx/jobs/net_middleware-support-analyst?utm_source=api) |
 | QuBit Consulting & Solutions AG | Senior AI Engineer Kunden-Service | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704) |
 | purestorage | Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based) | Mid-Level | — | Worldwide / Anywhere | 2026-11-29 | [Apply](https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246) |
-| Provectus | Senior AI/ML Engineer (GenAI, AWS) | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://himalayas.app/companies/provectus/jobs/senior-ai-ml-engineer-genai-aws-5990565264?utm_source=api) |
-| Precision Medicine Group | Senior Medical Writer/Principal Medical Writer | Staff / Principal | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164768-senior-medical-writer-principal-medical-writer) |
-| Precision Medicine Group | Regulatory and Start Up Specialist (Portuguese speaker) | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164761-regulatory-and-start-up-specialist-portuguese-speaker-2) |
-| Pleo | Digital Onboarding Specialist I - Lisbon / Madrid | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164793-digital-onboarding-specialist-i-lisbon-madrid-2) |
-| PeakMetrics | Enterprise Sales Development Representative | Staff / Principal | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164814-enterprise-sales-development-representative-3) |
-| PeakMetrics | Account Executive (Enterprise) | Staff / Principal | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164808-account-executive-enterprise-6) |
-| NVIDIA | Senior Machine Learning Engineer, User Simulation and Advanced Synthetic Data Ge | Senior | $187.5k–$442k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/nvidia/jobs/senior-machine-learning-engineer-user-simulation-and-advanced-synthetic-data-ge?utm_source=api) |
-| Nebius | Senior Site Reliability Engineer (DevTools) | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164785-senior-site-reliability-engineer-devtools-2) |
-| Nebius | Senior ML Engineer (Agentic Search) | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164780-senior-ml-engineer-agentic-search-2) |
-| Nebius | Senior Machine Learning Engineer, LLM Inference Optimization | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164775-senior-machine-learning-engineer-llm-inference-optimization-2) |
+| Playson | Senior People Business Partner | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164888-senior-people-business-partner-4) |
+| Playson | Manual QA Engineer (Game Client) | Mid-Level | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3) |
+| Northrop Grumman | Manager Innovation Engineering 3 | Senior | $166.7k–$276.5k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/northrop-grumman/jobs/manager-innovation-engineering-3?utm_source=api) |
 
-*Showing 25 of 2524 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2549 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
