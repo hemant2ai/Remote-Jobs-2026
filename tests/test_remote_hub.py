@@ -8,17 +8,21 @@ import tempfile
 import unittest
 from pathlib import Path
 
+import issue_ingest
+import link_checker
 from filter import filter_jobs
 from stats import compute_stats
 from sync_remote import (
+    extract_salary_from_text,
     format_salary,
+    infer_geo_eligibility,
     infer_region,
     infer_role_category,
     infer_seniority,
     is_remote_match,
     sync_all_remote_jobs,
 )
-from updater import COMPANY_FIELDS, JOB_FIELDS
+from updater import COMPANY_FIELDS, JOB_FIELDS, generate_rss_feed, parse_min_salary_k
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -34,6 +38,7 @@ class TestRemoteHubIntegrity(unittest.TestCase):
         for row in rows:
             self.assertTrue(row["Company"])
             self.assertTrue(row["Career Link"].startswith(("http://", "https://")))
+            self.assertNotIn("lnkd.in", row["Career Link"])
 
     def test_remote_jobs_csv_schema_when_present(self) -> None:
         path = ROOT / "Remote_Jobs.csv"
@@ -71,6 +76,74 @@ class TestSyncAndFilters(unittest.TestCase):
         self.assertEqual(format_salary(85000, 100000, "USD"), "$85k–$100k")
         self.assertEqual(format_salary(120000, None, "EUR"), "From €120k")
         self.assertEqual(format_salary(0, 0, "USD"), "")
+        self.assertEqual(extract_salary_from_text("Base salary range: $140,000 - $180,000 USD."), "$140k–$180k")
+        self.assertEqual(extract_salary_from_text("We also give a $1,500 home office stipend."), "")
+        self.assertEqual(parse_min_salary_k("$140k–$180k"), 140)
+        self.assertEqual(infer_geo_eligibility("Anywhere", "Global / Anywhere"), "Worldwide / Anywhere")
+        self.assertEqual(
+            infer_geo_eligibility("Remote", "Global / Anywhere", "Applicants must be authorized to work in the United States."),
+            "US Work Auth Only",
+        )
+
+    def test_filters_rss_link_health_and_issue_ingest(self) -> None:
+        sample_jobs = [
+            {
+                "Company": "GitLab",
+                "Role/Title": "Senior Backend Engineer",
+                "Category": "Engineering",
+                "Seniority": "Senior",
+                "Salary": "$130k–$170k",
+                "Location": "Anywhere",
+                "Region": "Global / Anywhere",
+                "Geo Eligibility": "Worldwide / Anywhere",
+                "Work Type": "Remote",
+                "Posted Date": "2026-11-28",
+                "Application Link": "https://example.org/gitlab/1",
+                "Source": "Live: Greenhouse",
+            },
+            {
+                "Company": "USCo",
+                "Role/Title": "Staff Security Engineer",
+                "Category": "Security",
+                "Seniority": "Staff / Principal",
+                "Salary": "$90k–$110k",
+                "Location": "Remote US",
+                "Region": "Americas",
+                "Geo Eligibility": "US Work Auth Only",
+                "Work Type": "Remote",
+                "Posted Date": "2026-11-27",
+                "Application Link": "https://example.org/usco/2",
+                "Source": "Live: Ashby",
+            },
+        ]
+        self.assertEqual(len(filter_jobs(sample_jobs, anywhere_only=True)), 1)
+        self.assertEqual(len(filter_jobs(sample_jobs, min_salary_k=120)), 1)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tdir = Path(tmp)
+            rss_p = tdir / "feed.xml"
+            generate_rss_feed(sample_jobs, rss_path=rss_p)
+            self.assertIn("GitLab", rss_p.read_text(encoding="utf-8"))
+
+            lh = link_checker.check_links_health(
+                ["https://example.org/ok", "https://example.org/bad"],
+                tdir / "link_health.json",
+                probe_fn=lambda u, t: {"status": "ok" if u.endswith("/ok") else "broken", "code": 200 if u.endswith("/ok") else 404},
+            )
+            self.assertEqual(lh["summary"]["ok"], 1)
+            self.assertEqual(lh["summary"]["broken"], 1)
+
+            comp_p = tdir / "companies.csv"
+            added = issue_ingest.ingest_company_submission(
+                "### Company Name\nAcme Remote\n\n### Industry / Category\nAI Tools\n\n### Official Careers URL\nhttps://acme.example/careers\n",
+                companies_path=comp_p,
+            )
+            self.assertEqual(added["Company"], "Acme Remote")
+            with self.assertRaises(ValueError):
+                issue_ingest.ingest_company_submission(
+                    "### Company Name\nAcme Remote\n\n### Official Careers URL\nhttps://acme.example/careers\n",
+                    companies_path=comp_p,
+                )
 
     def test_sync_all_remote_jobs_dedupes_and_handles_feeds(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

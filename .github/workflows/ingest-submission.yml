@@ -1,0 +1,40 @@
+name: Auto-Ingest Company Submission
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  ingest:
+    if: contains(github.event.issue.labels.*.name, 'company-submission')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Parse issue into companies.csv & rebuild outputs
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          python issue_ingest.py
+          python updater.py --no-sync
+          python -m unittest discover -s tests -v
+
+      - name: Commit submission & close issue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add companies.csv data/remote_jobs.json README.md
+          git diff --cached --quiet || (git commit -m "feat: add community submitted company from #${{ github.event.issue.number }}" && git push)
+          gh issue close "${{ github.event.issue.number }}" --comment "Added to Remote-Jobs-2026 directory! Synced into companies.csv and the interactive portal."
+        env:
+          GH_TOKEN: ${{ github.token }}

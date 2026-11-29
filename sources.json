@@ -3,6 +3,9 @@
     { "slug": "gitlab", "organization": "GitLab", "category": "DevSecOps", "remote_first": true },
     { "slug": "canonical", "organization": "Canonical", "category": "Open Source / Cloud", "remote_first": true },
     { "slug": "cloudflare", "organization": "Cloudflare", "category": "Cloud & Security", "remote_first": false },
+    { "slug": "digitalocean98", "organization": "DigitalOcean", "category": "Cloud & DevOps", "remote_first": true },
+    { "slug": "grafanalabs", "organization": "Grafana Labs", "category": "Observability & Cloud", "remote_first": true },
+    { "slug": "vercel", "organization": "Vercel", "category": "Frontend Cloud & AI", "remote_first": false },
     { "slug": "upwork", "organization": "Upwork", "category": "Marketplace", "remote_first": true },
     { "slug": "cloudbeds", "organization": "Cloudbeds", "category": "Hospitality SaaS", "remote_first": true },
     { "slug": "faire", "organization": "Faire", "category": "E-Commerce", "remote_first": false },
@@ -34,10 +37,13 @@
     { "slug": "palantir", "organization": "Palantir", "category": "Enterprise Data & AI", "remote_first": false },
     { "slug": "spotify", "organization": "Spotify", "category": "Consumer Tech / Audio", "remote_first": false },
     { "slug": "zoox", "organization": "Zoox", "category": "Autonomous Vehicles", "remote_first": false },
-    { "slug": "wealthfront", "organization": "Wealthfront", "category": "Fintech", "remote_first": false }
+    { "slug": "wealthfront", "organization": "Wealthfront", "category": "Fintech", "remote_first": false },
+    { "slug": "MissionWired", "organization": "MissionWired", "category": "Digital Strategy", "remote_first": false }
   ],
   "ashby_boards": [
     { "slug": "docker", "organization": "Docker", "category": "Containers & DevTools", "remote_first": false },
+    { "slug": "zapier", "organization": "Zapier", "category": "Workflow Automation (Remote-First)", "remote_first": true },
+    { "slug": "sentry", "organization": "Sentry", "category": "Developer Observability", "remote_first": false },
     { "slug": "buffer", "organization": "Buffer", "category": "Social SaaS", "remote_first": true },
     { "slug": "patreon", "organization": "Patreon", "category": "Creator Economy", "remote_first": false },
     { "slug": "appcues", "organization": "Appcues", "category": "Product SaaS", "remote_first": true },

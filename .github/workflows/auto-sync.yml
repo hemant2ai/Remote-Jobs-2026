@@ -12,6 +12,7 @@ on:
       - "companies.csv"
       - "sync_remote.py"
       - "updater.py"
+      - "link_checker.py"
 
 permissions:
   contents: write
@@ -28,16 +29,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync live remote jobs, company counts, JSON, and README
-        run: python updater.py
+      - name: Sync live remote jobs, verify company links, rebuild JSON/RSS/README & run tests
+        run: |
+          python updater.py --check-links
+          python -m unittest discover -s tests -v
 
       - name: Commit and push updates if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Remote_Jobs.csv companies.csv data/remote_jobs.json README.md
+          git add Remote_Jobs.csv companies.csv data/remote_jobs.json data/link_health.json assets/feed.xml README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: auto-sync live remote jobs"
+            git commit -m "chore: auto-sync live remote jobs, RSS & link health"
             git push
           else
             echo "No changes to commit."

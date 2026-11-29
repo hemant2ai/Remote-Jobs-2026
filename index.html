@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Remote Jobs Hub 2026 — Live Remote Jobs &amp; Companies Directory</title>
+  <title>Remote Jobs Hub 2026 — Live Remote Jobs &amp; Companies Portal</title>
   <style>
     :root {
       --bg: #090e1c;
@@ -14,12 +14,12 @@
       --muted: #98a8cc;
       --accent: #38bdf8;
       --accent-strong: #0284c7;
+      --purple: #a855f7;
       --green: #22c55e;
       --amber: #f59e0b;
+      --red: #f87171;
     }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
@@ -28,238 +28,103 @@
       line-height: 1.5;
       min-height: 100vh;
     }
-
-    .container { max-width: 1280px; margin: 0 auto; padding: 28px 20px 64px; }
-
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      margin-bottom: 22px;
+    .container { max-width: 1360px; margin: 0 auto; padding: 26px 20px 84px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 18px; }
+    h1 {
+      margin: 0 0 6px; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #38bdf8, #ffffff, #4ade80);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     }
-
-    h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; }
-    .subtitle { margin: 0; color: var(--muted); font-size: 0.97rem; max-width: 700px; }
-
-    .header-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 0.94rem; max-width: 720px; }
+    .header-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 9px 14px;
-      border-radius: 10px;
-      font-size: 0.88rem;
-      font-weight: 600;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: var(--surface);
-      cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: 10px;
+      font-size: 0.84rem; font-weight: 600; text-decoration: none; border: 1px solid var(--border);
+      color: var(--text); background: var(--surface); cursor: pointer; font-family: inherit;
     }
-
     .btn:hover { background: var(--surface-2); border-color: var(--accent); }
     .btn-primary { background: var(--accent-strong); border-color: var(--accent-strong); color: #fff; }
-    .btn-primary:hover { background: #0369a1; }
-    .btn-sm { padding: 5px 10px; font-size: 0.8rem; border-radius: 8px; }
+    .btn-sm { padding: 5px 9px; font-size: 0.77rem; border-radius: 8px; }
+    .btn-compare { background: rgba(168,85,247,.2); border-color: var(--purple); color: #e9d5ff; }
 
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 14px;
-      margin-bottom: 18px;
-    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .kpi-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+    .kpi-label { color: var(--muted); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; }
 
-    .kpi-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 16px;
-    }
-
-    .kpi-label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
-    .kpi-value { font-size: 1.55rem; font-weight: 700; margin-top: 4px; }
-
-    .tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 14px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
-    }
-
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; border-bottom: 1px solid var(--border); padding-bottom: 10px; }
     .tab-btn {
-      padding: 8px 16px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      font-weight: 600;
-      font-size: 0.92rem;
-      cursor: pointer;
+      padding: 8px 15px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--muted); font-weight: 600; font-size: 0.88rem; cursor: pointer; font-family: inherit;
     }
+    .tab-btn.active { background: rgba(56,189,248,.16); border-color: var(--accent); color: #fff; }
 
-    .tab-btn.active {
-      background: rgba(56, 189, 248, 0.16);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
-    .chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
     .chip {
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s, border-color 0.15s, color 0.15s;
+      padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--muted); font-size: 0.79rem; font-weight: 600; cursor: pointer;
     }
-
     .chip:hover { border-color: var(--accent); color: var(--text); }
-    .chip.active {
-      background: rgba(56, 189, 248, 0.18);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
+    .chip.active { background: rgba(56,189,248,.18); border-color: var(--accent); color: #fff; }
 
     .controls {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
-      display: grid;
-      grid-template-columns: 2fr repeat(6, minmax(120px, 1fr));
-      gap: 10px;
-      margin-bottom: 12px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 13px;
+      display: grid; grid-template-columns: 1.8fr repeat(8, minmax(105px, 1fr)); gap: 9px; margin-bottom: 12px;
     }
+    @media (max-width: 1240px) { .controls { grid-template-columns: repeat(4, 1fr); } .controls input { grid-column: 1 / -1; } }
+    @media (max-width: 640px) { .controls { grid-template-columns: 1fr 1fr; } }
 
-    @media (max-width: 1120px) {
-      .controls { grid-template-columns: repeat(3, 1fr); }
-      .controls input { grid-column: 1 / -1; }
+    input, select, textarea {
+      width: 100%; padding: 8px 10px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 0.83rem; outline: none; font-family: inherit;
     }
+    input:focus, select:focus, textarea:focus { border-color: var(--accent); }
 
-    @media (max-width: 640px) {
-      .controls { grid-template-columns: 1fr 1fr; }
-    }
+    .meta-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; color: var(--muted); font-size: 0.85rem; margin-bottom: 10px; }
+    .meta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 
-    .controls input, .controls select {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.89rem;
-      outline: none;
-    }
-
-    .controls input:focus, .controls select:focus { border-color: var(--accent); }
-
-    .meta-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      color: var(--muted);
-      font-size: 0.88rem;
-      margin-bottom: 10px;
-    }
-
-    .meta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-
-    .table-wrap {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow-x: auto;
-    }
-
-    table { width: 100%; border-collapse: collapse; min-width: 980px; }
-    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.9rem; vertical-align: middle; }
-    th {
-      background: var(--surface-2);
-      color: var(--muted);
-      font-weight: 600;
-      font-size: 0.79rem;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    tbody tr:hover { background: rgba(56, 189, 248, 0.05); }
-    tbody tr:last-child td { border-bottom: none; }
+    .table-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; min-width: 1120px; }
+    th, td { padding: 11px 12px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.84rem; vertical-align: middle; }
+    th { background: var(--surface-2); color: var(--muted); font-weight: 600; font-size: 0.73rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    tbody tr:hover { background: rgba(56,189,248,.05); }
 
     .org-name { font-weight: 600; color: #fff; }
-    .sub-text { color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
-    .role-wrap { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .sub-text { color: var(--muted); font-size: 0.76rem; margin-top: 2px; }
+    .role-wrap { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
 
-    .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 0.74rem;
-      font-weight: 600;
-      white-space: nowrap;
-    }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.7rem; font-weight: 600; white-space: nowrap; }
+    .badge-new { background: rgba(16,185,129,.22); color: #34d399; border: 1px solid rgba(52,211,153,.35); }
+    .badge-salary { background: rgba(34,197,94,.16); color: #4ade80; border: 1px solid rgba(74,222,128,.28); }
+    .badge-level { background: rgba(245,158,11,.14); color: #fcd34d; }
+    .badge-live { background: rgba(56,189,248,.16); color: #7dd3fc; }
+    .badge-warn { background: rgba(248,113,113,.16); color: var(--red); }
+    .badge-manual { background: rgba(148,163,184,.15); color: #cbd5e1; }
+    .badge-cat { background: rgba(167,139,250,.16); color: #c4b5fd; }
+    .badge-geo { background: rgba(34,197,94,.14); color: #86efac; }
 
-    .badge-new { background: rgba(16, 185, 129, 0.22); color: #34d399; border: 1px solid rgba(52, 211, 153, 0.35); }
-    .badge-salary { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.25); }
-    .badge-level { background: rgba(245, 158, 11, 0.14); color: #fcd34d; }
-    .badge-live { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; }
-    .badge-manual { background: rgba(148, 163, 184, 0.15); color: #cbd5e1; }
-    .badge-cat { background: rgba(167, 139, 250, 0.16); color: #c4b5fd; }
-
-    .track-group { display: inline-flex; gap: 6px; white-space: nowrap; }
-    .track-btn {
-      padding: 4px 8px;
-      border-radius: 7px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--muted);
-      font-size: 0.77rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
+    .track-btn { padding: 4px 8px; border-radius: 7px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font-size: 0.75rem; font-weight: 600; cursor: pointer; }
     .track-btn:hover { border-color: var(--accent); color: var(--text); }
-    .track-btn.saved { background: rgba(245, 158, 11, 0.18); border-color: rgba(245, 158, 11, 0.45); color: #fbbf24; }
-    .track-btn.applied { background: rgba(34, 197, 94, 0.18); border-color: rgba(34, 197, 94, 0.45); color: #4ade80; }
+    .track-btn.saved { background: rgba(245,158,11,.18); border-color: rgba(245,158,11,.45); color: #fbbf24; }
+    .track-btn.applied { background: rgba(34,197,94,.18); border-color: rgba(34,197,94,.45); color: #4ade80; }
 
-    .apply-link {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 8px;
-      background: rgba(56, 189, 248, 0.15);
-      color: #7dd3fc;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.83rem;
-      white-space: nowrap;
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+    .pagination-bar { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 12px; padding: 14px; border-top: 1px solid var(--border); background: var(--surface-2); }
+    .empty-state { text-align: center; padding: 36px 20px; color: var(--muted); }
+
+    .compare-tray {
+      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+      background: var(--surface-2); border: 1px solid var(--purple); border-radius: 14px;
+      padding: 10px 14px; display: none; align-items: center; flex-wrap: wrap; gap: 10px;
+      box-shadow: 0 12px 35px rgba(0,0,0,.6); z-index: 50; max-width: 94vw;
     }
-    .apply-link:hover { background: var(--accent-strong); color: #fff; }
+    .compare-tray.show { display: flex; }
 
-    .pagination-bar {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      padding: 16px;
-      border-top: 1px solid var(--border);
-      background: var(--surface-2);
-    }
-
-    .empty-state { text-align: center; padding: 38px 20px; color: var(--muted); }
+    .modal-bg { position: fixed; inset: 0; background: rgba(2,6,18,.84); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 60; }
+    .modal-bg.open { display: flex; }
+    .modal { background: var(--surface); border: 1px solid var(--accent); border-radius: 16px; max-width: 980px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 20px; }
   </style>
 </head>
 <body>
@@ -268,59 +133,50 @@
       <div>
         <h1>Remote Jobs Hub 2026</h1>
         <p class="subtitle">
-          Live, auto-synced remote job openings paired with a curated directory of remote-friendly tech and AI companies worldwide.
+          Auto-synced remote jobs across 9 live ATS &amp; global feeds + curated directory of remote-first tech &amp; AI companies with true geo-eligibility, extracted pay transparency, compare view &amp; timezone/PPP tools.
         </p>
       </div>
       <div class="header-actions">
-        <a class="btn" href="Remote_Jobs.csv" download>Download Jobs CSV</a>
-        <a class="btn" href="companies.csv" download>Download Companies CSV</a>
+        <a class="btn" href="assets/feed.xml" target="_blank" rel="noopener noreferrer">RSS Alerts</a>
+        <a class="btn" href="Remote_Jobs.csv" download>Jobs CSV</a>
+        <a class="btn" href="companies.csv" download>Companies CSV</a>
         <a class="btn" href="https://github.com/hemant2ai/Remote-Jobs-2026" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
-        <a class="btn btn-primary" href="https://github.com/hemant2ai/Remote-Jobs-2026/issues/new/choose" target="_blank" rel="noopener noreferrer">+ Suggest Company</a>
+        <a class="btn btn-primary" href="https://github.com/hemant2ai/Remote-Jobs-2026/issues/new?template=submit_company.yml" target="_blank" rel="noopener noreferrer">+ Suggest Company</a>
       </div>
     </header>
 
     <section class="kpi-grid">
-      <div class="kpi-card">
-        <div class="kpi-label">Live Remote Openings</div>
-        <div class="kpi-value" id="kpi-jobs">—</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">With Salary Disclosed</div>
-        <div class="kpi-value" id="kpi-salary">—</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">Remote Companies</div>
-        <div class="kpi-value" id="kpi-companies">—</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">My Tracker (Saved / Applied)</div>
-        <div class="kpi-value" id="kpi-tracker">0 / 0</div>
-      </div>
+      <div class="kpi-card"><div class="kpi-label">Live Remote Openings</div><div class="kpi-value" id="kpi-jobs">—</div></div>
+      <div class="kpi-card"><div class="kpi-label">True Worldwide / Anywhere</div><div class="kpi-value" style="color:var(--accent)" id="kpi-anywhere">—</div></div>
+      <div class="kpi-card"><div class="kpi-label">Salary Disclosed</div><div class="kpi-value" style="color:var(--green)" id="kpi-salary">—</div></div>
+      <div class="kpi-card"><div class="kpi-label">Curated Companies</div><div class="kpi-value" style="color:var(--amber)" id="kpi-companies">—</div></div>
+      <div class="kpi-card"><div class="kpi-label">My Pipeline (Saved / Active)</div><div class="kpi-value" id="kpi-tracker">0 / 0</div></div>
     </section>
 
     <nav class="tabs" aria-label="Views">
       <button type="button" class="tab-btn active" data-tab="jobs">Live Remote Jobs</button>
       <button type="button" class="tab-btn" id="companies-tab-btn" data-tab="companies">Companies Directory</button>
+      <button type="button" class="tab-btn" data-tab="tools">My Pipeline, Timezone Overlap &amp; PPP</button>
     </nav>
 
+    <!-- TAB 1: LIVE JOBS -->
     <section id="jobs-panel">
       <div class="chips" aria-label="Quick filters">
         <button type="button" class="chip active" id="chip-all">All Remote</button>
-        <button type="button" class="chip" id="chip-worldwide">🌍 Global / Anywhere</button>
-        <button type="button" class="chip" id="chip-india">🇮🇳 India / APAC</button>
-        <button type="button" class="chip" id="chip-ai">🤖 AI &amp; Data</button>
-        <button type="button" class="chip" id="chip-eng">💻 Engineering</button>
-        <button type="button" class="chip" id="chip-entry">🔰 Entry &amp; Interns</button>
-        <button type="button" class="chip" id="chip-salary">💰 Salary Listed</button>
-        <button type="button" class="chip" id="chip-new">✨ New This Week</button>
+        <button type="button" class="chip" id="chip-anywhere">True Anywhere (Global)</button>
+        <button type="button" class="chip" id="chip-india">India / APAC</button>
+        <button type="button" class="chip" id="chip-ai">AI &amp; Data</button>
+        <button type="button" class="chip" id="chip-eng">Engineering</button>
+        <button type="button" class="chip" id="chip-entry">Entry &amp; Interns</button>
+        <button type="button" class="chip" id="chip-salary">Salary Disclosed</button>
+        <button type="button" class="chip" id="chip-120k">$120k+ Annual</button>
+        <button type="button" class="chip" id="chip-new">New This Week</button>
       </div>
 
       <div class="controls">
-        <input type="search" id="search" placeholder="Search role, company, tech stack, location..." />
-        <select id="category-filter" aria-label="Filter by category">
-          <option value="all">All Categories</option>
-        </select>
-        <select id="seniority-filter" aria-label="Filter by seniority">
+        <input type="search" id="search" placeholder="Search role, company, stack, country..." />
+        <select id="category-filter"><option value="all">All Categories</option></select>
+        <select id="seniority-filter">
           <option value="all">All Levels</option>
           <option value="entry_or_intern">Entry + Intern</option>
           <option value="Intern">Intern</option>
@@ -329,10 +185,23 @@
           <option value="Senior">Senior</option>
           <option value="Staff / Principal">Staff / Principal</option>
         </select>
-        <select id="region-filter" aria-label="Filter by region">
-          <option value="all">All Regions</option>
+        <select id="geo-filter">
+          <option value="all">All Geo Scopes</option>
+          <option value="Worldwide / Anywhere">Worldwide / Anywhere</option>
+          <option value="US Work Auth Only">US Work Auth Only</option>
+          <option value="EMEA / Europe Only">EMEA / Europe Only</option>
+          <option value="APAC / India Only">APAC / India Only</option>
+          <option value="LATAM Only">LATAM Only</option>
+          <option value="Americas / Canada">Americas / Canada</option>
         </select>
-        <select id="source-filter" aria-label="Filter by feed source">
+        <select id="minsal-filter">
+          <option value="0">Any Salary</option>
+          <option value="80">$80k+ Annual</option>
+          <option value="120">$120k+ Annual</option>
+          <option value="160">$160k+ Annual</option>
+        </select>
+        <select id="region-filter"><option value="all">All Regions</option></select>
+        <select id="source-filter">
           <option value="all">All Sources</option>
           <option value="Live: Greenhouse">Greenhouse</option>
           <option value="Live: Ashby">Ashby</option>
@@ -344,14 +213,17 @@
           <option value="Live: Remotive">Remotive</option>
           <option value="Live: Arbeitnow">Arbeitnow</option>
         </select>
-        <select id="tracker-filter" aria-label="Filter by tracker">
-          <option value="all">Tracker: All</option>
+        <select id="tracker-filter">
+          <option value="all">Pipeline: All</option>
           <option value="saved">Saved Only</option>
-          <option value="applied">Applied Only</option>
+          <option value="Applied">Applied</option>
+          <option value="Screening">Screening</option>
+          <option value="Technical">Technical / Offer</option>
           <option value="todo">Not Applied Yet</option>
         </select>
-        <select id="sort-by" aria-label="Sort jobs">
+        <select id="sort-by">
           <option value="posted">Sort: Newest Posted</option>
+          <option value="salary">Sort: Highest Salary</option>
           <option value="company">Sort: Company A–Z</option>
         </select>
       </div>
@@ -359,7 +231,9 @@
       <div class="meta-bar">
         <span id="result-count">Loading remote jobs...</span>
         <div class="meta-actions">
+          <span id="link-health-pill" class="badge badge-live" hidden></span>
           <span id="last-updated"></span>
+          <button type="button" class="btn btn-sm" id="export-filtered-btn">Export Filtered CSV</button>
           <button type="button" class="btn btn-sm" id="copy-link-btn">Copy Share Link</button>
           <button type="button" class="btn btn-sm" id="reset-filters-btn">Reset Filters</button>
         </div>
@@ -373,55 +247,119 @@
               <th>Role / Title</th>
               <th>Level &amp; Salary</th>
               <th>Category</th>
-              <th>Region / Location</th>
+              <th>Geo Scope &amp; Location</th>
               <th>Posted</th>
-              <th>Tracker</th>
+              <th>Pipeline / Compare</th>
               <th>Apply</th>
             </tr>
           </thead>
           <tbody id="jobs-body"></tbody>
         </table>
-        <div id="jobs-empty" class="empty-state" hidden>
-          No remote jobs matched your filters. Try clicking "Reset Filters" or switching to the Companies Directory tab.
-        </div>
+        <div id="jobs-empty" class="empty-state" hidden>No remote jobs matched your filters.</div>
         <div id="pagination-bar" class="pagination-bar" hidden>
-          <span id="pagination-info" class="sub-text" style="font-size: 0.88rem;"></span>
+          <span id="pagination-info" class="sub-text" style="font-size:0.86rem"></span>
           <button type="button" class="btn btn-sm" id="load-more-btn">Load 50 More</button>
           <button type="button" class="btn btn-sm" id="show-all-btn">Show All Matching</button>
         </div>
       </div>
     </section>
 
+    <!-- TAB 2: COMPANIES DIRECTORY -->
     <section id="companies-panel" hidden>
       <div class="controls" style="grid-template-columns: 2fr 1fr;">
         <input type="search" id="company-search" placeholder="Search remote companies by name or industry..." />
-        <select id="ats-filter" aria-label="Filter companies by feed status">
+        <select id="ats-filter">
           <option value="all">All Tracked Companies</option>
           <option value="live">With Live Auto-Synced Jobs</option>
           <option value="manual">Direct Career Page</option>
         </select>
       </div>
-
-      <div class="meta-bar">
-        <span id="company-count">Loading companies...</span>
-      </div>
-
+      <div class="meta-bar"><span id="company-count">Loading companies...</span></div>
       <div class="table-wrap">
         <table>
           <thead>
-            <tr>
-              <th>#</th>
-              <th>Company</th>
-              <th>Industry / Focus</th>
-              <th>Feed Type</th>
-              <th>Live Remote Roles</th>
-              <th>Careers Page</th>
-            </tr>
+            <tr><th>#</th><th>Company</th><th>Industry / Focus</th><th>Feed Type</th><th>Link Health</th><th>Live Remote Roles</th><th>Careers Page</th></tr>
           </thead>
           <tbody id="companies-body"></tbody>
         </table>
       </div>
     </section>
+
+    <!-- TAB 3: PIPELINE BACKUP, TIMEZONE OVERLAP & PPP CALCULATOR -->
+    <section id="tools-panel" hidden>
+      <div class="cards-grid">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+            <h2 style="margin:0;font-size:1.1rem">My Application Pipeline (<span id="pipeline-count">0</span>)</h2>
+            <div style="display:flex;gap:6px;flex-wrap:wrap">
+              <button type="button" class="btn btn-sm" id="btn-export-tracker-csv">Export CSV</button>
+              <button type="button" class="btn btn-sm" id="btn-backup-json">Backup JSON</button>
+              <label class="btn btn-sm" style="margin:0">Restore JSON<input type="file" id="inp-restore-json" accept=".json" style="display:none"></label>
+            </div>
+          </div>
+          <div id="pipeline-list"></div>
+        </div>
+
+        <div style="display:grid;gap:14px">
+          <div class="card">
+            <h2 style="margin:0 0 8px;font-size:1.1rem">Async Timezone Overlap Calculator</h2>
+            <p class="sub-text" style="margin-bottom:10px">Check daily working-hour overlap between your location and US/EU headquarters (9am–5pm team window).</p>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+              <select id="tz-me">
+                <option value="5.5">India / IST (UTC+5:30)</option>
+                <option value="1">Central Europe / CET (UTC+1)</option>
+                <option value="0">UK / GMT (UTC+0)</option>
+                <option value="8">Singapore / SGT (UTC+8)</option>
+                <option value="-5">US East / EST (UTC-5)</option>
+                <option value="-8">US West / PST (UTC-8)</option>
+              </select>
+              <select id="tz-team">
+                <option value="-5">US East Coast HQ (EST / UTC-5)</option>
+                <option value="-8">US West Coast / SF (PST / UTC-8)</option>
+                <option value="0">London / UTC (UTC+0)</option>
+                <option value="1">Berlin / Paris (CET / UTC+1)</option>
+                <option value="8">APAC / Singapore (UTC+8)</option>
+              </select>
+            </div>
+            <div id="tz-result" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:10px;font-size:0.83rem"></div>
+          </div>
+
+          <div class="card">
+            <h2 style="margin:0 0 8px;font-size:1.1rem">Remote Salary Purchasing Power (PPP) Estimator</h2>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px">
+              <input type="number" id="ppp-usd" value="120000" min="10000" step="5000" />
+              <select id="ppp-hub">
+                <option value="India (Bengaluru/Remote)|0.28">Living in India (Local PPP ~0.28x SF)</option>
+                <option value="Eastern Europe (Warsaw/Sofia)|0.48">Eastern Europe (PPP ~0.48x SF)</option>
+                <option value="LATAM (Mexico City/Bogota)|0.45">LATAM (PPP ~0.45x SF)</option>
+                <option value="Western Europe (Berlin/Madrid)|0.68">Western Europe (PPP ~0.68x SF)</option>
+                <option value="Southeast Asia (Bali/Bangkok)|0.36">Southeast Asia (PPP ~0.36x SF)</option>
+              </select>
+            </div>
+            <div id="ppp-out" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:10px;font-size:0.83rem"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- COMPARE TRAY -->
+  <div class="compare-tray" id="compare-tray">
+    <span style="font-size:0.82rem;font-weight:700;color:#e9d5ff">Compare (<span id="cmp-count">0</span>/4):</span>
+    <div id="cmp-pills" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+    <button type="button" class="btn btn-primary btn-sm" id="btn-open-compare">Compare Side-by-Side</button>
+    <button type="button" class="btn btn-sm" id="btn-clear-compare">Clear</button>
+  </div>
+
+  <!-- COMPARE MODAL -->
+  <div class="modal-bg" id="compare-modal">
+    <div class="modal">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+        <h2 style="margin:0">Side-by-Side Remote Role Comparison</h2>
+        <button type="button" class="btn btn-sm" onclick="document.getElementById('compare-modal').classList.remove('open')">Close</button>
+      </div>
+      <div class="table-wrap" id="compare-body"></div>
+    </div>
   </div>
 
   <script>
@@ -430,36 +368,39 @@
     const PAGE_SIZE = 50;
 
     let allJobs = [];
+    let filteredJobs = [];
     let allCompanies = [];
     let asOfDateStr = new Date().toISOString().slice(0, 10);
     let activeTab = "jobs";
     let salaryOnly = false;
     let newOnly = false;
     let visibleLimit = PAGE_SIZE;
+    let compareIds = [];
     let trackerState = loadTracker();
+
+    const esc = s => String(s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
 
     function loadTracker() {
       try {
         const raw = localStorage.getItem(TRACKER_KEY);
         const parsed = raw ? JSON.parse(raw) : {};
         return parsed && typeof parsed === "object" ? parsed : {};
-      } catch (_) {
-        return {};
-      }
+      } catch (_) { return {}; }
     }
 
     function saveTracker() {
       try { localStorage.setItem(TRACKER_KEY, JSON.stringify(trackerState)); } catch (_) {}
       updateTrackerKPI();
+      renderPipelineTab();
     }
 
     function updateTrackerKPI() {
-      let saved = 0, applied = 0;
+      let saved = 0, active = 0;
       for (const v of Object.values(trackerState)) {
-        if (v && v.saved) saved++;
-        if (v && v.applied) applied++;
+        if (v && (v.saved || v.stage)) saved++;
+        if (v && (v.applied || ["Applied","Screening","Technical","Offer"].includes(v.stage))) active++;
       }
-      document.getElementById("kpi-tracker").textContent = `${saved} / ${applied}`;
+      document.getElementById("kpi-tracker").textContent = `${saved} / ${active}`;
     }
 
     function jobKey(j) {
@@ -481,29 +422,28 @@
         asOfDateStr = payload.as_of_date;
         document.getElementById("last-updated").textContent = `Last synced: ${payload.as_of_date}`;
       }
+      const lh = payload.link_health || {};
+      if (lh.total_urls) {
+        const okCnt = (lh.summary?.ok || 0) + (lh.summary?.protected || 0);
+        const pill = document.getElementById("link-health-pill");
+        pill.hidden = false;
+        pill.textContent = `Company Links Verified: ${okCnt}/${lh.total_urls}`;
+      }
     }
 
     function populateFilters() {
       const cats = [...new Set(allJobs.map(j => j["Category"]).filter(Boolean))].sort();
       const catSel = document.getElementById("category-filter");
-      cats.forEach(c => {
-        const o = document.createElement("option");
-        o.value = c;
-        o.textContent = c;
-        catSel.appendChild(o);
-      });
+      cats.forEach(c => { const o = document.createElement("option"); o.value = c; o.textContent = c; catSel.appendChild(o); });
 
       const regs = [...new Set(allJobs.map(j => j["Region"]).filter(Boolean))].sort();
       const regSel = document.getElementById("region-filter");
-      regs.forEach(r => {
-        const o = document.createElement("option");
-        o.value = r;
-        o.textContent = r;
-        regSel.appendChild(o);
-      });
+      regs.forEach(r => { const o = document.createElement("option"); o.value = r; o.textContent = r; regSel.appendChild(o); });
 
       const salaryCount = allJobs.filter(j => Boolean((j["Salary"] || "").trim())).length;
+      const anywhereCount = allJobs.filter(j => j["Geo Eligibility"] === "Worldwide / Anywhere").length;
       document.getElementById("kpi-jobs").textContent = String(allJobs.length);
+      document.getElementById("kpi-anywhere").textContent = String(anywhereCount);
       document.getElementById("kpi-salary").textContent = String(salaryCount);
       document.getElementById("kpi-companies").textContent = String(allCompanies.length);
       document.getElementById("companies-tab-btn").textContent = `Companies Directory (${allCompanies.length})`;
@@ -512,47 +452,38 @@
 
     function applyQueryParams() {
       const params = new URLSearchParams(window.location.search);
-      if (params.get("tab") === "companies") switchTab("companies", false);
+      if (["companies","tools"].includes(params.get("tab"))) switchTab(params.get("tab"), false);
       if (params.get("salary") === "1") salaryOnly = true;
       if (params.get("new") === "1") newOnly = true;
+      if (params.get("anywhere") === "1") document.getElementById("geo-filter").value = "Worldwide / Anywhere";
       const map = {
-        q: "search",
-        category: "category-filter",
-        seniority: "seniority-filter",
-        region: "region-filter",
-        source: "source-filter",
-        tracker: "tracker-filter",
-        sort: "sort-by"
+        q: "search", category: "category-filter", seniority: "seniority-filter",
+        geo: "geo-filter", minsal: "minsal-filter", region: "region-filter",
+        source: "source-filter", tracker: "tracker-filter", sort: "sort-by"
       };
       for (const [k, id] of Object.entries(map)) {
         const val = params.get(k);
         if (!val) continue;
         const el = document.getElementById(id);
-        if (el.tagName === "INPUT" || [...el.options].some(o => o.value === val)) {
-          el.value = val;
-        }
+        if (el.tagName === "INPUT" || [...el.options].some(o => o.value === val)) el.value = val;
       }
     }
 
     function syncUrl() {
-      const defaults = {
-        q: "", category: "all", seniority: "all", region: "all",
-        source: "all", tracker: "all", sort: "posted", tab: "jobs"
-      };
+      const defaults = { q:"", category:"all", seniority:"all", geo:"all", minsal:"0", region:"all", source:"all", tracker:"all", sort:"posted", tab:"jobs" };
       const values = {
-        tab: activeTab,
-        q: document.getElementById("search").value.trim(),
+        tab: activeTab, q: document.getElementById("search").value.trim(),
         category: document.getElementById("category-filter").value,
         seniority: document.getElementById("seniority-filter").value,
+        geo: document.getElementById("geo-filter").value,
+        minsal: document.getElementById("minsal-filter").value,
         region: document.getElementById("region-filter").value,
         source: document.getElementById("source-filter").value,
         tracker: document.getElementById("tracker-filter").value,
         sort: document.getElementById("sort-by").value
       };
       const params = new URLSearchParams();
-      for (const [k, v] of Object.entries(values)) {
-        if (v && v !== defaults[k]) params.set(k, v);
-      }
+      for (const [k, v] of Object.entries(values)) if (v && v !== defaults[k]) params.set(k, v);
       if (salaryOnly) params.set("salary", "1");
       if (newOnly) params.set("new", "1");
       const qs = params.toString();
@@ -562,43 +493,82 @@
     function updateChips() {
       const cat = document.getElementById("category-filter").value;
       const sen = document.getElementById("seniority-filter").value;
+      const geo = document.getElementById("geo-filter").value;
+      const minsal = document.getElementById("minsal-filter").value;
       const reg = document.getElementById("region-filter").value;
       const src = document.getElementById("source-filter").value;
       const trk = document.getElementById("tracker-filter").value;
       const q = document.getElementById("search").value.trim();
 
-      const isAll = !q && cat === "all" && sen === "all" && reg === "all" && src === "all" && trk === "all" && !salaryOnly && !newOnly;
+      const isAll = !q && cat === "all" && sen === "all" && geo === "all" && minsal === "0" && reg === "all" && src === "all" && trk === "all" && !salaryOnly && !newOnly;
       document.getElementById("chip-all").classList.toggle("active", isAll);
-      document.getElementById("chip-worldwide").classList.toggle("active", reg === "Global / Anywhere");
+      document.getElementById("chip-anywhere").classList.toggle("active", geo === "Worldwide / Anywhere");
       document.getElementById("chip-india").classList.toggle("active", reg === "India / APAC");
       document.getElementById("chip-ai").classList.toggle("active", cat === "AI & Data");
       document.getElementById("chip-eng").classList.toggle("active", cat === "Engineering");
       document.getElementById("chip-entry").classList.toggle("active", sen === "entry_or_intern");
       document.getElementById("chip-salary").classList.toggle("active", salaryOnly);
+      document.getElementById("chip-120k").classList.toggle("active", minsal === "120");
       document.getElementById("chip-new").classList.toggle("active", newOnly);
     }
 
     function switchTab(tab, updateHistory = true) {
       activeTab = tab;
-      document.querySelectorAll(".tab-btn").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.tab === tab);
-      });
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.toggle("active", btn.dataset.tab === tab));
       document.getElementById("jobs-panel").hidden = tab !== "jobs";
       document.getElementById("companies-panel").hidden = tab !== "companies";
+      document.getElementById("tools-panel").hidden = tab !== "tools";
+      if (tab === "tools") renderPipelineTab();
       if (updateHistory) syncUrl();
     }
 
     function resetAllFilters() {
-      document.getElementById("search").value = "";
-      document.getElementById("category-filter").value = "all";
-      document.getElementById("seniority-filter").value = "all";
-      document.getElementById("region-filter").value = "all";
-      document.getElementById("source-filter").value = "all";
-      document.getElementById("tracker-filter").value = "all";
+      ["search"].forEach(id => document.getElementById(id).value = "");
+      ["category-filter","seniority-filter","geo-filter","region-filter","source-filter","tracker-filter"].forEach(id => document.getElementById(id).value = "all");
+      document.getElementById("minsal-filter").value = "0";
       document.getElementById("sort-by").value = "posted";
       salaryOnly = false;
       newOnly = false;
       visibleLimit = PAGE_SIZE;
+    }
+
+    window.toggleCompareId = (id) => {
+      const idx = compareIds.indexOf(id);
+      if (idx >= 0) compareIds.splice(idx, 1);
+      else if (compareIds.length < 4) compareIds.push(id);
+      else alert("Compare up to 4 remote jobs side-by-side at once.");
+      renderCompareTray();
+      renderJobs();
+    };
+
+    function renderCompareTray() {
+      const tray = document.getElementById("compare-tray");
+      document.getElementById("cmp-count").textContent = compareIds.length;
+      document.getElementById("cmp-pills").innerHTML = compareIds.map(id => {
+        const j = allJobs.find(x => jobKey(x) === id);
+        return `<span class="badge badge-live" style="cursor:pointer" onclick="toggleCompareId('${esc(id)}')">${esc(j ? j["Company"] : "Role")} ×</span>`;
+      }).join("");
+      tray.classList.toggle("show", compareIds.length > 0);
+    }
+
+    function openCompareModal() {
+      const items = compareIds.map(id => allJobs.find(x => jobKey(x) === id)).filter(Boolean);
+      if (!items.length) return;
+      const rows = [
+        ["Role Title", j => `<strong>${esc(j["Role/Title"])}</strong>`],
+        ["Category & Seniority", j => `${esc(j["Category"])} • ${esc(j["Seniority"] || "Mid-Level")}`],
+        ["Disclosed Salary", j => j["Salary"] ? `<strong style="color:#4ade80">${esc(j["Salary"])}</strong>` : `<span style="color:var(--muted)">Not Listed</span>`],
+        ["Geo Eligibility", j => `<span class="badge badge-geo">${esc(j["Geo Eligibility"] || j["Region"])}</span>`],
+        ["Location", j => esc(j["Location"])],
+        ["Feed Source & Posted", j => `${esc(j["Source"])} (${esc(j["Posted Date"])})`],
+        ["Apply", j => `<a class="btn btn-primary btn-sm" href="${esc(j["Application Link"])}" target="_blank" rel="noopener noreferrer">Apply ↗</a>`]
+      ];
+      document.getElementById("compare-body").innerHTML = `
+        <table style="min-width:650px">
+          <thead><tr><th>Field</th>${items.map(j => `<th>${esc(j["Company"])}</th>`).join("")}</tr></thead>
+          <tbody>${rows.map(([lbl, fn]) => `<tr><td><strong>${lbl}</strong></td>${items.map(j => `<td>${fn(j)}</td>`).join("")}</tr>`).join("")}</tbody>
+        </table>`;
+      document.getElementById("compare-modal").classList.add("open");
     }
 
     function renderJobs() {
@@ -608,238 +578,188 @@
       const q = document.getElementById("search").value.trim().toLowerCase();
       const cat = document.getElementById("category-filter").value;
       const sen = document.getElementById("seniority-filter").value;
+      const geo = document.getElementById("geo-filter").value;
+      const minsal = Number(document.getElementById("minsal-filter").value || 0);
       const reg = document.getElementById("region-filter").value;
       const src = document.getElementById("source-filter").value;
       const trk = document.getElementById("tracker-filter").value;
       const sort = document.getElementById("sort-by").value;
 
-      const filtered = allJobs.filter(j => {
+      filteredJobs = allJobs.filter(j => {
         if (cat !== "all" && j["Category"] !== cat) return false;
         const jobLevel = j["Seniority"] || "Mid-Level";
         if (sen === "entry_or_intern") {
           if (jobLevel !== "Intern" && jobLevel !== "Entry / Junior") return false;
-        } else if (sen !== "all" && jobLevel !== sen) {
-          return false;
-        }
+        } else if (sen !== "all" && jobLevel !== sen) return false;
+        if (geo !== "all" && j["Geo Eligibility"] !== geo) return false;
+        if (minsal > 0 && Number(j["salary_min_k"] || 0) < minsal) return false;
         if (reg !== "all" && j["Region"] !== reg) return false;
         if (src !== "all" && j["Source"] !== src) return false;
         if (salaryOnly && !(j["Salary"] || "").trim()) return false;
         if (newOnly && !isRecentPost(j["Posted Date"])) return false;
 
         const st = trackerState[jobKey(j)] || {};
-        if (trk === "saved" && !st.saved) return false;
-        if (trk === "applied" && !st.applied) return false;
-        if (trk === "todo" && st.applied) return false;
+        const stage = st.stage || (st.applied ? "Applied" : (st.saved ? "Saved" : ""));
+        if (trk === "saved" && !st.saved && !stage) return false;
+        if (trk === "Applied" && stage !== "Applied") return false;
+        if (trk === "Screening" && stage !== "Screening") return false;
+        if (trk === "Technical" && !["Technical","Offer"].includes(stage)) return false;
+        if (trk === "todo" && ["Applied","Screening","Technical","Offer"].includes(stage)) return false;
 
         if (q) {
-          const hay = `${j["Company"]} ${j["Role/Title"]} ${j["Category"]} ${jobLevel} ${j["Salary"] || ""} ${j["Location"]} ${j["Region"]}`.toLowerCase();
+          const hay = `${j["Company"]} ${j["Role/Title"]} ${j["Category"]} ${jobLevel} ${j["Salary"] || ""} ${j["Geo Eligibility"] || ""} ${j["Location"]} ${j["Region"]}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       });
 
-      filtered.sort((a, b) => {
+      filteredJobs.sort((a, b) => {
         if (sort === "company") return a["Company"].localeCompare(b["Company"]);
+        if (sort === "salary") return (Number(b["salary_min_k"] || 0) - Number(a["salary_min_k"] || 0)) || (b["Posted Date"] || "").localeCompare(a["Posted Date"] || "");
         return (b["Posted Date"] || "").localeCompare(a["Posted Date"] || "") || a["Company"].localeCompare(b["Company"]);
       });
 
-      const pageRows = filtered.slice(0, visibleLimit);
+      const pageRows = filteredJobs.slice(0, visibleLimit);
       const tbody = document.getElementById("jobs-body");
       tbody.innerHTML = "";
-      document.getElementById("jobs-empty").hidden = filtered.length > 0;
-      document.getElementById("result-count").textContent =
-        `Showing ${pageRows.length} of ${filtered.length} matching jobs (${allJobs.length} total)`;
+      document.getElementById("jobs-empty").hidden = filteredJobs.length > 0;
+      document.getElementById("result-count").textContent = `Showing ${pageRows.length} of ${filteredJobs.length} matching jobs (${allJobs.length} total)`;
 
       const pagBar = document.getElementById("pagination-bar");
-      const remaining = filtered.length - pageRows.length;
+      const remaining = filteredJobs.length - pageRows.length;
       pagBar.hidden = remaining <= 0;
       if (remaining > 0) {
         document.getElementById("pagination-info").textContent = `${remaining} more matching job(s) available`;
         document.getElementById("load-more-btn").textContent = `Load ${Math.min(PAGE_SIZE, remaining)} More`;
       }
 
-      for (const j of pageRows) {
-        const tr = document.createElement("tr");
+      tbody.innerHTML = pageRows.map(j => {
         const id = jobKey(j);
-        const st = trackerState[id] || { saved: false, applied: false };
+        const st = trackerState[id] || {};
+        const stage = st.stage || (st.applied ? "Applied" : (st.saved ? "Saved" : ""));
+        const isCmp = compareIds.includes(id);
+        return `
+          <tr>
+            <td><div class="org-name">${esc(j["Company"])}</div><div class="sub-text">${esc((j["Source"] || "").replace("Live: ", ""))}</div></td>
+            <td><div class="role-wrap"><span>${esc(j["Role/Title"])}</span>${isRecentPost(j["Posted Date"]) ? `<span class="badge badge-new">NEW</span>` : ""}</div></td>
+            <td><div class="role-wrap"><span class="badge badge-level">${esc(j["Seniority"] || "Mid-Level")}</span>${j["Salary"] ? `<span class="badge badge-salary">${esc(j["Salary"])}</span>` : ""}</div></td>
+            <td><span class="badge badge-cat">${esc(j["Category"])}</span></td>
+            <td><span class="badge badge-geo">${esc(j["Geo Eligibility"] || j["Region"])}</span><div class="sub-text">${esc(j["Location"])}</div></td>
+            <td>${esc(j["Posted Date"] || "—")}</td>
+            <td style="white-space:nowrap">
+              <button type="button" class="track-btn ${st.saved || stage ? "saved" : ""}" onclick="toggleSave('${esc(id)}')">${st.saved || stage ? "★ Saved" : "☆ Save"}</button>
+              <button type="button" class="track-btn ${["Applied","Screening","Technical","Offer"].includes(stage) ? "applied" : ""}" onclick="cycleStage('${esc(id)}')">${esc(stage && stage !== "Saved" ? stage : "Track Stage")}</button>
+              <button type="button" class="track-btn ${isCmp ? "btn-compare" : ""}" onclick="toggleCompareId('${esc(id)}')">${isCmp ? "Comparing" : "+ Cmp"}</button>
+            </td>
+            <td><a class="btn btn-primary btn-sm" href="${esc(j["Application Link"])}" target="_blank" rel="noopener noreferrer">Apply ↗</a></td>
+          </tr>`;
+      }).join("");
+    }
 
-        const tdComp = document.createElement("td");
-        const compDiv = document.createElement("div");
-        compDiv.className = "org-name";
-        compDiv.textContent = j["Company"];
-        const srcSub = document.createElement("div");
-        srcSub.className = "sub-text";
-        srcSub.textContent = (j["Source"] || "").replace("Live: ", "");
-        tdComp.append(compDiv, srcSub);
+    window.toggleSave = (id) => {
+      const cur = trackerState[id] || { saved: false, applied: false, stage: "", company: "", role: "", link: "" };
+      const j = allJobs.find(x => jobKey(x) === id);
+      if (j) { cur.company = j["Company"]; cur.role = j["Role/Title"]; cur.link = j["Application Link"]; }
+      cur.saved = !cur.saved;
+      cur.stage = cur.saved ? (cur.stage || "Saved") : "";
+      if (!cur.saved && !cur.stage) delete trackerState[id]; else trackerState[id] = cur;
+      saveTracker();
+      renderJobs();
+    };
 
-        const tdRole = document.createElement("td");
-        const wrap = document.createElement("div");
-        wrap.className = "role-wrap";
-        const roleSpan = document.createElement("span");
-        roleSpan.textContent = j["Role/Title"];
-        wrap.appendChild(roleSpan);
-        if (isRecentPost(j["Posted Date"])) {
-          const nb = document.createElement("span");
-          nb.className = "badge badge-new";
-          nb.textContent = "NEW";
-          wrap.appendChild(nb);
-        }
-        tdRole.appendChild(wrap);
+    window.cycleStage = (id) => {
+      const stages = ["Applied", "Screening", "Technical", "Offer"];
+      const cur = trackerState[id] || { saved: true, applied: false, stage: "", company: "", role: "", link: "" };
+      const j = allJobs.find(x => jobKey(x) === id);
+      if (j) { cur.company = j["Company"]; cur.role = j["Role/Title"]; cur.link = j["Application Link"]; }
+      const idx = stages.indexOf(cur.stage);
+      cur.stage = stages[(idx + 1) % stages.length];
+      cur.saved = true;
+      cur.applied = true;
+      trackerState[id] = cur;
+      saveTracker();
+      renderJobs();
+    };
 
-        const tdMeta = document.createElement("td");
-        const metaWrap = document.createElement("div");
-        metaWrap.className = "role-wrap";
-        const lvlBadge = document.createElement("span");
-        lvlBadge.className = "badge badge-level";
-        lvlBadge.textContent = j["Seniority"] || "Mid-Level";
-        metaWrap.appendChild(lvlBadge);
-        if ((j["Salary"] || "").trim()) {
-          const salBadge = document.createElement("span");
-          salBadge.className = "badge badge-salary";
-          salBadge.textContent = j["Salary"];
-          metaWrap.appendChild(salBadge);
-        }
-        tdMeta.appendChild(metaWrap);
+    function renderPipelineTab() {
+      const entries = Object.entries(trackerState);
+      document.getElementById("pipeline-count").textContent = entries.length;
+      document.getElementById("pipeline-list").innerHTML = entries.length
+        ? entries.map(([id, val]) => {
+            const j = allJobs.find(x => jobKey(x) === id);
+            const comp = val.company || (j ? j["Company"] : "Remote Role");
+            const role = val.role || (j ? j["Role/Title"] : id);
+            const link = val.link || (j ? j["Application Link"] : "#");
+            return `<div style="padding:10px;background:var(--bg);border:1px solid var(--border);border-radius:10px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+              <div><strong>${esc(comp)}</strong> — ${esc(role)} <span class="badge badge-geo">${esc(val.stage || "Saved")}</span></div>
+              <a class="btn btn-sm" href="${esc(link)}" target="_blank" rel="noopener noreferrer">Open</a>
+            </div>`;
+          }).join("")
+        : `<p class="sub-text">Save or click <strong>Track Stage</strong> on any listing in Tab 1 to build your pipeline.</p>`;
+    }
 
-        const tdCat = document.createElement("td");
-        const catSpan = document.createElement("span");
-        catSpan.className = "badge badge-cat";
-        catSpan.textContent = j["Category"];
-        tdCat.appendChild(catSpan);
-
-        const tdLoc = document.createElement("td");
-        const regDiv = document.createElement("div");
-        regDiv.textContent = j["Region"];
-        const locSub = document.createElement("div");
-        locSub.className = "sub-text";
-        locSub.textContent = j["Location"];
-        tdLoc.append(regDiv, locSub);
-
-        const tdPosted = document.createElement("td");
-        tdPosted.textContent = j["Posted Date"] || "—";
-
-        const tdTrack = document.createElement("td");
-        const grp = document.createElement("div");
-        grp.className = "track-group";
-
-        const saveBtn = document.createElement("button");
-        saveBtn.type = "button";
-        saveBtn.className = `track-btn${st.saved ? " saved" : ""}`;
-        saveBtn.textContent = st.saved ? "★ Saved" : "☆ Save";
-        saveBtn.addEventListener("click", () => {
-          const cur = trackerState[id] || { saved: false, applied: false };
-          cur.saved = !cur.saved;
-          trackerState[id] = cur;
-          saveTracker();
-          renderJobs();
-        });
-
-        const applyBtn = document.createElement("button");
-        applyBtn.type = "button";
-        applyBtn.className = `track-btn${st.applied ? " applied" : ""}`;
-        applyBtn.textContent = st.applied ? "✓ Applied" : "Applied?";
-        applyBtn.addEventListener("click", () => {
-          const cur = trackerState[id] || { saved: false, applied: false };
-          cur.applied = !cur.applied;
-          trackerState[id] = cur;
-          saveTracker();
-          renderJobs();
-        });
-
-        grp.append(saveBtn, applyBtn);
-        tdTrack.appendChild(grp);
-
-        const tdApply = document.createElement("td");
-        if (/^https?:\/\//i.test(j["Application Link"] || "")) {
-          const a = document.createElement("a");
-          a.className = "apply-link";
-          a.href = j["Application Link"];
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-          a.textContent = "Apply ↗";
-          tdApply.appendChild(a);
-        } else {
-          tdApply.textContent = "—";
-        }
-
-        tr.append(tdComp, tdRole, tdMeta, tdCat, tdLoc, tdPosted, tdTrack, tdApply);
-        tbody.appendChild(tr);
+    function updateTzCalc() {
+      const me = parseFloat(document.getElementById("tz-me").value);
+      const tm = parseFloat(document.getElementById("tz-team").value);
+      const diff = tm - me;
+      let overlap = 0;
+      for (let h = 9; h < 23; h++) {
+        const teamHour = (h + diff + 24) % 24;
+        if (teamHour >= 9 && teamHour < 17) overlap++;
       }
+      const myStart = ((9 - diff + 24) % 24).toFixed(1).replace(".0", ":00").replace(".5", ":30");
+      document.getElementById("tz-result").innerHTML = `
+        <div><strong>Time Offset:</strong> ${diff >= 0 ? "+" : ""}${diff} hours vs team HQ</div>
+        <div><strong>Core Overlap (9am–5pm Team Window, Your 9am–11pm):</strong> <span style="color:#4ade80">${overlap} hrs/day</span></div>
+        <div class="sub-text">Team's 9:00 AM starts around your ${myStart} local time.</div>`;
+    }
+
+    function updatePppCalc() {
+      const usd = parseFloat(document.getElementById("ppp-usd").value || 0);
+      const [label, factorStr] = document.getElementById("ppp-hub").value.split("|");
+      const factor = parseFloat(factorStr);
+      const eq = Math.round(usd / factor);
+      document.getElementById("ppp-out").innerHTML = `
+        <div><strong>Remote Base:</strong> $${usd.toLocaleString()} / yr (~$${Math.round(usd / 12).toLocaleString()}/mo)</div>
+        <div><strong>SF Purchasing Power Equivalent in ${esc(label)}:</strong> <strong style="color:#4ade80">~$${eq.toLocaleString()} / yr</strong></div>`;
     }
 
     function renderCompanies() {
       const q = document.getElementById("company-search").value.trim().toLowerCase();
       const ats = document.getElementById("ats-filter").value;
-
       const filtered = allCompanies.filter(c => {
         const count = Number(c["Open Remote Roles"] || 0);
         if (ats === "live" && count === 0) return false;
         if (ats === "manual" && c["ATS Source"] !== "Manual") return false;
-        if (q) {
-          const hay = `${c["Company"]} ${c["Category"]}`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
+        if (q && !`${c["Company"]} ${c["Category"]}`.toLowerCase().includes(q)) return false;
         return true;
       });
-
-      const tbody = document.getElementById("companies-body");
-      tbody.innerHTML = "";
       document.getElementById("company-count").textContent = `Showing ${filtered.length} of ${allCompanies.length} remote companies`;
-
-      filtered.forEach((c, idx) => {
-        const tr = document.createElement("tr");
+      document.getElementById("companies-body").innerHTML = filtered.map((c, idx) => {
         const count = Number(c["Open Remote Roles"] || 0);
-
-        const tdIdx = document.createElement("td");
-        tdIdx.textContent = String(idx + 1);
-
-        const tdName = document.createElement("td");
-        tdName.className = "org-name";
-        tdName.textContent = c["Company"];
-
-        const tdCat = document.createElement("td");
-        tdCat.textContent = c["Category"];
-
-        const tdAts = document.createElement("td");
-        const atsBadge = document.createElement("span");
-        atsBadge.className = c["ATS Source"] === "Manual" ? "badge badge-manual" : "badge badge-live";
-        atsBadge.textContent = c["ATS Source"] === "Manual" ? "Career Page" : `Auto (${c["ATS Source"]})`;
-        tdAts.appendChild(atsBadge);
-
-        const tdRoles = document.createElement("td");
-        if (count > 0) {
-          const btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "btn btn-sm";
-          btn.textContent = `View ${count} job(s)`;
-          btn.addEventListener("click", () => {
-            resetAllFilters();
-            document.getElementById("search").value = c["Company"];
-            switchTab("jobs");
-            renderJobs();
-          });
-          tdRoles.appendChild(btn);
-        } else {
-          tdRoles.textContent = "Check Career Page";
-        }
-
-        const tdLink = document.createElement("td");
-        if (/^https?:\/\//i.test(c["Career Link"] || "")) {
-          const a = document.createElement("a");
-          a.className = "apply-link";
-          a.href = c["Career Link"];
-          a.target = "_blank";
-          a.rel = "noopener noreferrer";
-          a.textContent = "Explore ↗";
-          tdLink.appendChild(a);
-        } else {
-          tdLink.textContent = "—";
-        }
-
-        tr.append(tdIdx, tdName, tdCat, tdAts, tdRoles, tdLink);
-        tbody.appendChild(tr);
-      });
+        const lstat = c["link_status"] || "unchecked";
+        const lbadge = lstat === "ok" || lstat === "protected" ? `<span class="badge badge-geo">✓ OK</span>`
+          : lstat === "broken" ? `<span class="badge badge-warn">⚠ Check</span>`
+          : `<span class="badge badge-manual">Unchecked</span>`;
+        return `
+          <tr>
+            <td>${idx + 1}</td>
+            <td class="org-name">${esc(c["Company"])}</td>
+            <td>${esc(c["Category"])}</td>
+            <td><span class="badge ${c["ATS Source"] === "Manual" ? "badge-manual" : "badge-live"}">${c["ATS Source"] === "Manual" ? "Career Page" : "Auto (" + esc(c["ATS Source"]) + ")"}</span></td>
+            <td>${lbadge}</td>
+            <td>${count > 0 ? `<button type="button" class="btn btn-sm" onclick="jumpToCompany('${esc(c["Company"])}')">View ${count} job(s)</button>` : "Check Career Page"}</td>
+            <td><a class="btn btn-primary btn-sm" href="${esc(c["Career Link"])}" target="_blank" rel="noopener noreferrer">Explore ↗</a></td>
+          </tr>`;
+      }).join("");
     }
+
+    window.jumpToCompany = (name) => {
+      resetAllFilters();
+      document.getElementById("search").value = name;
+      switchTab("jobs");
+      renderJobs();
+    };
 
     async function init() {
       try {
@@ -848,94 +768,64 @@
         applyQueryParams();
         renderJobs();
         renderCompanies();
+        updateTzCalc();
+        updatePppCalc();
       } catch (err) {
         document.getElementById("result-count").textContent = "Failed to load remote jobs dataset.";
         console.error(err);
       }
 
-      document.querySelectorAll(".tab-btn").forEach(btn => {
-        btn.addEventListener("click", () => switchTab(btn.dataset.tab));
-      });
-
-      ["search", "category-filter", "seniority-filter", "region-filter", "source-filter", "tracker-filter", "sort-by"].forEach(id => {
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
+      ["search","category-filter","seniority-filter","geo-filter","minsal-filter","region-filter","source-filter","tracker-filter","sort-by"].forEach(id => {
         const handler = () => { visibleLimit = PAGE_SIZE; renderJobs(); };
         document.getElementById(id).addEventListener("input", handler);
         document.getElementById(id).addEventListener("change", handler);
       });
 
-      document.getElementById("chip-all").addEventListener("click", () => { resetAllFilters(); renderJobs(); });
-      document.getElementById("chip-worldwide").addEventListener("click", () => {
-        const el = document.getElementById("region-filter");
-        el.value = el.value === "Global / Anywhere" ? "all" : "Global / Anywhere";
-        visibleLimit = PAGE_SIZE;
-        renderJobs();
-      });
-      document.getElementById("chip-india").addEventListener("click", () => {
-        const el = document.getElementById("region-filter");
-        el.value = el.value === "India / APAC" ? "all" : "India / APAC";
-        visibleLimit = PAGE_SIZE;
-        renderJobs();
-      });
-      document.getElementById("chip-ai").addEventListener("click", () => {
-        const el = document.getElementById("category-filter");
-        el.value = el.value === "AI & Data" ? "all" : "AI & Data";
-        visibleLimit = PAGE_SIZE;
-        renderJobs();
-      });
-      document.getElementById("chip-eng").addEventListener("click", () => {
-        const el = document.getElementById("category-filter");
-        el.value = el.value === "Engineering" ? "all" : "Engineering";
-        visibleLimit = PAGE_SIZE;
-        renderJobs();
-      });
-      document.getElementById("chip-entry").addEventListener("click", () => {
-        const el = document.getElementById("seniority-filter");
-        el.value = el.value === "entry_or_intern" ? "all" : "entry_or_intern";
-        visibleLimit = PAGE_SIZE;
-        renderJobs();
-      });
-      document.getElementById("chip-salary").addEventListener("click", () => {
-        salaryOnly = !salaryOnly;
-        visibleLimit = PAGE_SIZE;
-        renderJobs();
-      });
-      document.getElementById("chip-new").addEventListener("click", () => {
-        newOnly = !newOnly;
-        visibleLimit = PAGE_SIZE;
-        renderJobs();
-      });
+      document.getElementById("chip-all").onclick = () => { resetAllFilters(); renderJobs(); };
+      document.getElementById("chip-anywhere").onclick = () => { const el = document.getElementById("geo-filter"); el.value = el.value === "Worldwide / Anywhere" ? "all" : "Worldwide / Anywhere"; visibleLimit = PAGE_SIZE; renderJobs(); };
+      document.getElementById("chip-india").onclick = () => { const el = document.getElementById("region-filter"); el.value = el.value === "India / APAC" ? "all" : "India / APAC"; visibleLimit = PAGE_SIZE; renderJobs(); };
+      document.getElementById("chip-ai").onclick = () => { const el = document.getElementById("category-filter"); el.value = el.value === "AI & Data" ? "all" : "AI & Data"; visibleLimit = PAGE_SIZE; renderJobs(); };
+      document.getElementById("chip-eng").onclick = () => { const el = document.getElementById("category-filter"); el.value = el.value === "Engineering" ? "all" : "Engineering"; visibleLimit = PAGE_SIZE; renderJobs(); };
+      document.getElementById("chip-entry").onclick = () => { const el = document.getElementById("seniority-filter"); el.value = el.value === "entry_or_intern" ? "all" : "entry_or_intern"; visibleLimit = PAGE_SIZE; renderJobs(); };
+      document.getElementById("chip-salary").onclick = () => { salaryOnly = !salaryOnly; visibleLimit = PAGE_SIZE; renderJobs(); };
+      document.getElementById("chip-120k").onclick = () => { const el = document.getElementById("minsal-filter"); el.value = el.value === "120" ? "0" : "120"; visibleLimit = PAGE_SIZE; renderJobs(); };
+      document.getElementById("chip-new").onclick = () => { newOnly = !newOnly; visibleLimit = PAGE_SIZE; renderJobs(); };
 
-      document.getElementById("load-more-btn").addEventListener("click", () => {
-        visibleLimit += PAGE_SIZE;
-        renderJobs();
-      });
-      document.getElementById("show-all-btn").addEventListener("click", () => {
-        visibleLimit = allJobs.length || 10000;
-        renderJobs();
-      });
+      document.getElementById("load-more-btn").onclick = () => { visibleLimit += PAGE_SIZE; renderJobs(); };
+      document.getElementById("show-all-btn").onclick = () => { visibleLimit = allJobs.length || 10000; renderJobs(); };
+      document.getElementById("btn-open-compare").onclick = openCompareModal;
+      document.getElementById("btn-clear-compare").onclick = () => { compareIds = []; renderCompareTray(); renderJobs(); };
 
-      ["company-search", "ats-filter"].forEach(id => {
+      ["company-search","ats-filter"].forEach(id => {
         document.getElementById(id).addEventListener("input", renderCompanies);
         document.getElementById(id).addEventListener("change", renderCompanies);
       });
+      ["tz-me","tz-team"].forEach(id => document.getElementById(id).addEventListener("change", updateTzCalc));
+      ["ppp-usd","ppp-hub"].forEach(id => document.getElementById(id).addEventListener("input", updatePppCalc));
 
-      document.getElementById("copy-link-btn").addEventListener("click", async () => {
-        const btn = document.getElementById("copy-link-btn");
-        try {
-          await navigator.clipboard.writeText(window.location.href);
-          btn.textContent = "Copied!";
-          setTimeout(() => { btn.textContent = "Copy Share Link"; }, 1800);
-        } catch (_) {
-          btn.textContent = "Copy failed";
-        }
-      });
-
-      document.getElementById("reset-filters-btn").addEventListener("click", () => {
-        resetAllFilters();
-        renderJobs();
-      });
+      document.getElementById("export-filtered-btn").onclick = () => {
+        const cols = ["Company","Role/Title","Category","Seniority","Salary","Geo Eligibility","Location","Posted Date","Application Link"];
+        const lines = [cols.join(","), ...filteredJobs.map(j => cols.map(k => `"${String(j[k]??"").replace(/"/g,'""')}"`).join(","))];
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" })); a.download = "filtered_remote_jobs.csv"; a.click();
+      };
+      document.getElementById("btn-export-tracker-csv").onclick = () => {
+        const cols = ["Company","Role","Stage","Link"];
+        const lines = [cols.join(","), ...Object.values(trackerState).map(v => `"${String(v.company||"").replace(/"/g,'""')}","${String(v.role||"").replace(/"/g,'""')}","${String(v.stage||"Saved")}","${String(v.link||"")}"`)];
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([lines.join("\n")], { type: "text/csv" })); a.download = "my_remote_pipeline.csv"; a.click();
+      };
+      document.getElementById("btn-backup-json").onclick = () => {
+        const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(trackerState, null, 2)], { type: "application/json" })); a.download = "remote_jobs_tracker_backup.json"; a.click();
+      };
+      document.getElementById("inp-restore-json").onchange = (ev) => {
+        const f = ev.target.files[0]; if (!f) return;
+        f.text().then(t => { trackerState = JSON.parse(t); saveTracker(); renderJobs(); alert("Pipeline restored!"); }).catch(() => alert("Invalid JSON file."));
+      };
+      document.getElementById("copy-link-btn").onclick = async () => {
+        try { await navigator.clipboard.writeText(window.location.href); document.getElementById("copy-link-btn").textContent = "Copied!"; setTimeout(() => { document.getElementById("copy-link-btn").textContent = "Copy Share Link"; }, 1600); } catch (_) {}
+      };
+      document.getElementById("reset-filters-btn").onclick = () => { resetAllFilters(); renderJobs(); };
     }
-
     window.addEventListener("DOMContentLoaded", init);
   </script>
 </body>

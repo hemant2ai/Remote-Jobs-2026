@@ -1,13 +1,23 @@
 # 🌍 Remote Jobs Hub 2026 — Live Remote Jobs & Companies Portal
 
+<div align="center">
+
+[![Launch Live Web Portal](https://img.shields.io/badge/LAUNCH%20LIVE%20WEB%20PORTAL-Open%20Dashboard-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hemant2ai.github.io/Remote-Jobs-2026/)
+[![True Anywhere Roles](https://img.shields.io/badge/True%20Anywhere-Global%20Remote-22c55e?style=for-the-badge)](https://hemant2ai.github.io/Remote-Jobs-2026/?anywhere=1)
+[![Salary Disclosed](https://img.shields.io/badge/%24120k%2B%20Remote-Pay%20Disclosed-a855f7?style=for-the-badge)](https://hemant2ai.github.io/Remote-Jobs-2026/?minsal=120)
+[![RSS 2.0 Feed](https://img.shields.io/badge/RSS%202.0-Job%20Alerts-f59e0b?style=for-the-badge)](assets/feed.xml)
+
+</div>
+
 [![CI Validation & Tests](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/ci.yml)
 [![Auto-Sync Remote Jobs](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/auto-sync.yml/badge.svg)](https://github.com/hemant2ai/Remote-Jobs-2026/actions/workflows/auto-sync.yml)
 
-A **centralized, auto-updated remote jobs hub** combining a curated directory of **remote-friendly tech & AI companies** (Cloudflare, GitLab, Canonical, Elastic, Tailscale, PostHog, Supabase, Stripe, Databricks, Automattic, Doist, and more) with **live remote job openings** synced every 6 hours across **9 public ATS & remote job feeds**.
+A **centralized, auto-updated remote jobs hub** combining a curated directory of **remote-friendly tech & AI companies** (Cloudflare, GitLab, Canonical, DigitalOcean, Grafana Labs, Vercel, Zapier, Sentry, Elastic, Tailscale, PostHog, Supabase, Stripe, Databricks, Automattic, Doist, and more) with **live remote job openings** synced every 6 hours across **9 public ATS & remote job feeds** — with **True Anywhere Geo-Eligibility tagging**, **pay-transparency extraction**, **side-by-side role comparison**, **RSS alerts**, and **timezone/PPP calculators**.
 
 - **Interactive Web Portal (GitHub Pages):** [`https://hemant2ai.github.io/Remote-Jobs-2026/`](https://hemant2ai.github.io/Remote-Jobs-2026/)
+- **RSS 2.0 Live Feed:** [`assets/feed.xml`](assets/feed.xml)
 - **Live Remote Jobs CSV:** [`Remote_Jobs.csv`](Remote_Jobs.csv)
-- **Tracked Companies CSV:** [`companies.csv`](companies.csv)
+- **Tracked Companies CSV (Direct Official URLs):** [`companies.csv`](companies.csv)
 
 ---
 
@@ -15,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-29 (UTC)
-- **Live Remote Openings:** 2311 active remote jobs (55 with salary disclosed)
-- **Curated Remote Companies:** 90 companies (50 with live ATS feeds active)
-- **Seniority Breakdown:** Mid-Level (`952`), Senior (`937`), Staff / Principal (`379`), Entry / Junior (`40`), Intern (`3`)
-- **Top Categories:** Engineering (`674`), Sales & Marketing (`452`), AI & Data (`248`), Cloud & DevOps (`145`), Product & Design (`131`)
-- **Feed Sources:** Live: Greenhouse (`1412`), Live: Ashby (`647`), Live: RemoteOK (`93`), Live: Jobicy (`43`), Live: WorkingNomads (`33`), Live: Lever (`32`), Live: Himalayas (`19`), Live: Arbeitnow (`17`), Live: Remotive (`15`)
+- **Live Remote Openings:** 2491 active remote jobs (556 with salary disclosed • 497 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (54 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`1053`), Mid-Level (`981`), Staff / Principal (`414`), Entry / Junior (`39`), Intern (`4`)
+- **Top Categories:** Engineering (`720`), Sales & Marketing (`494`), AI & Data (`283`), Cloud & DevOps (`170`), Product & Design (`137`)
+- **Feed Sources:** Live: Greenhouse (`1565`), Live: Ashby (`656`), Live: RemoteOK (`92`), Live: Jobicy (`49`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Himalayas (`20`), Live: Arbeitnow (`18`), Live: Remotive (`15`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -42,35 +52,35 @@ flowchart LR
 ## 🔥 Latest Live Remote Openings (Auto-Updated)
 
 <!-- REMOTE_TABLE:START -->
-| Company | Role | Level | Salary | Region | Posted | Apply |
+| Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| WebEngage | Software Engineer- Frontend | Mid-Level | — | India / APAC | 2026-11-29 | [Apply](https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api) |
-| Sourcefit | Sourcing Specialist | Mid-Level | — | Global / Multi-Region | 2026-11-29 | [Apply](https://himalayas.app/companies/sourcefit/jobs/sourcing-specialist?utm_source=api) |
-| micro1 | Endocrinologist | Senior | $100–$150/hr | Global / Anywhere | 2026-11-29 | [Apply](https://himalayas.app/companies/micro1/jobs/endocrinologist?utm_source=api) |
-| micro1 | Physician Expert Panel | Senior | $100–$150/hr | Global / Anywhere | 2026-11-29 | [Apply](https://himalayas.app/companies/micro1/jobs/physician-expert-panel?utm_source=api) |
-| Lawelawe Defense Inc | Software Engineer - Intermediate | Senior | — | Americas | 2026-11-29 | [Apply](https://himalayas.app/companies/lawelawedefense/jobs/software-engineer-intermediate?utm_source=api) |
-| Insycle | Customer Success Engineer | Mid-Level | $80k–$100k | Americas | 2026-11-29 | [Apply](https://himalayas.app/companies/insycle/jobs/customer-success-engineer-2895585523?utm_source=api) |
-| InfraCloud | SRE - Security Engineer | Mid-Level | ₹2000k–₹3500k | India / APAC | 2026-11-29 | [Apply](https://himalayas.app/companies/infracloud/jobs/sre-security-engineer?utm_source=api) |
-| FatturaElettronica APP | Performance Marketing Specialist (PPC, SEO e AEO) | Mid-Level | — | Global / Multi-Region | 2026-11-29 | [Apply](https://himalayas.app/companies/fatturaelettronica-app/jobs/performance-marketing-specialist-ppc-seo-e-aeo?utm_source=api) |
-| Clera | Founding Forward Deployed Engineer | Senior | $130k–$215k | Americas | 2026-11-29 | [Apply](https://himalayas.app/companies/clera/jobs/founding-forward-deployed-engineer-4699993748?utm_source=api) |
-| Bjak | Full Stack Software Engineer - AI Finance Agent | Mid-Level | — | Americas | 2026-11-29 | [Apply](https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-7500205945?utm_source=api) |
-| Astrana Health | Manager - Data Engineering | Senior | $140k–$160k | Americas | 2026-11-29 | [Apply](https://himalayas.app/companies/astrana-health/jobs/manager-data-engineering-2746589544?utm_source=api) |
-| Astrana Health | Manager - Advanced Analytics | Senior | $160k–$170k | Americas | 2026-11-29 | [Apply](https://himalayas.app/companies/astrana-health/jobs/manager-advanced-analytics-6694722543?utm_source=api) |
-| AetherCore | Dutch Back Office Agent - Relocation Abroad | Mid-Level | — | Global / Multi-Region | 2026-11-29 | [Apply](https://himalayas.app/companies/aethercore/jobs/dutch-back-office-agent-relocation-abroad-9126143232?utm_source=api) |
-| AetherCore | Customer Expert (Italian-Speaking) Remote (Greece) | Mid-Level | — | Global / Multi-Region | 2026-11-29 | [Apply](https://himalayas.app/companies/aethercore/jobs/customer-expert-italian-speaking-remote-greece-7142135108?utm_source=api) |
-| AetherCore | Verander je leven: Werk in het buitenland – Nederlandstaligen gezocht | Entry / Junior | €1.5k–€2.2k | Global / Multi-Region | 2026-11-29 | [Apply](https://himalayas.app/companies/aethercore/jobs/verander-je-leven-werk-in-het-buitenland-nederlandstaligen-gezocht?utm_source=api) |
-| AetherCore | Customer Support HIRING NOW / Work REMOTELY | Mid-Level | — | Global / Multi-Region | 2026-11-29 | [Apply](https://himalayas.app/companies/aethercore/jobs/customer-support-hiring-now-work-remotely?utm_source=api) |
-| AetherCore | Service Client par Email – Freelance \| Travail 100 % à Distance | Mid-Level | — | EMEA / Europe | 2026-11-29 | [Apply](https://himalayas.app/companies/aethercore/jobs/service-client-par-email-freelance-travail-100-a-distance-1813141016?utm_source=api) |
-| AetherCore | Outbound Sales for Norwegian-Speaking Freelancer | Mid-Level | — | Global / Multi-Region | 2026-11-29 | [Apply](https://himalayas.app/companies/aethercore/jobs/outbound-sales-for-norwegian-speaking-freelancer?utm_source=api) |
-| Adhoq | Senior Media Buyer (Dating) \| Remote (Europe, ±3h CET overlap) | Senior | — | Global / Multi-Region | 2026-11-29 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/adhoq/senior-media-buyer-dating-remote-europe-3h-cet-overlap-london-294642) |
-| Accenture | SAP Product Costing / Margin Analysis Manager – Products (CG&S, Life Sciences, I | Senior | $80.4k–$293.8k | Americas | 2026-11-29 | [Apply](https://himalayas.app/companies/accenture/jobs/sap-product-costing-margin-analysis-manager-products-cg-s-life-sciences-i?utm_source=api) |
-| Vultr | Logistics Analyst | Mid-Level | — | Americas | 2026-11-28 | [Apply](https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240) |
-| Vultr | Senior Software Engineer, Cloud Networking | Senior | — | Americas | 2026-11-28 | [Apply](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239) |
-| Veeam Software | Partner Solution Architect - Data & AI Security | Senior | — | EMEA / Europe | 2026-11-28 | [Apply](https://jobicy.com/jobs/164683-partner-solution-architect-data-ai-security) |
-| Truelogic Software | Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate  - Brazil/Remote | Senior | — | Global / Multi-Region | 2026-11-28 | [Apply](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238) |
-| Truelogic Software | Senior Data Engineer - Real Estate | Senior | — | Global / Multi-Region | 2026-11-28 | [Apply](https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237) |
+| Zscaler | Staff DevOps Engineer, AI Security | Staff / Principal | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164781-staff-devops-engineer-ai-security) |
+| Zscaler | Sales Account Executive | Staff / Principal | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164776-sales-account-executive-3) |
+| Zscaler | Principal Speciality Sales Engineer - UK | Staff / Principal | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164771-principal-speciality-sales-engineer-uk) |
+| Viseven | Product Manager (with pharma/life sciences background) | Senior | — | APAC / India Only | 2026-11-29 | [Apply](https://himalayas.app/companies/viseven/jobs/product-manager-with-pharma-life-sciences-background-3105633404?utm_source=api) |
+| Veremark | Account Manager | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://himalayas.app/companies/veremark/jobs/account-manager?utm_source=api) |
+| veeamsoftware | Senior Counsel, EMEA Employment | Senior | — | Worldwide / Anywhere | 2026-11-29 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831) |
+| Vantage | Account Manager | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164811-account-manager-20) |
+| Vantage | Customer Success Manager | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164805-customer-success-manager-68) |
+| Sunbit | Manager, Credit Card Risk | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/sunbit/jobs/manager-credit-card-risk?utm_source=api) |
+| StackAdapt | Programmatic Sales Manager, SEA | Senior | — | APAC / India Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164756-programmatic-sales-manager-sea) |
+| Solace | Senior Associate Product Manager | Entry / Junior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164810-senior-associate-product-manager) |
+| Solace | Product Manager | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164804-product-manager-16) |
+| RTX | Associate Director Digital Architect – Operations and Supply Chain Applications | Entry / Junior | $157.2k–$298.8k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/rtx/jobs/associate-director-digital-architect-operations-and-supply-chain-applications?utm_source=api) |
+| QuBit Consulting & Solutions AG | Senior AI Engineer Kunden-Service | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704) |
+| purestorage | Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based) | Mid-Level | — | Worldwide / Anywhere | 2026-11-29 | [Apply](https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246) |
+| Provectus | Senior AI/ML Engineer (GenAI, AWS) | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://himalayas.app/companies/provectus/jobs/senior-ai-ml-engineer-genai-aws-5990565264?utm_source=api) |
+| Precision Medicine Group | Senior Medical Writer/Principal Medical Writer | Staff / Principal | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164768-senior-medical-writer-principal-medical-writer) |
+| Precision Medicine Group | Regulatory and Start Up Specialist (Portuguese speaker) | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164761-regulatory-and-start-up-specialist-portuguese-speaker-2) |
+| Pleo | Digital Onboarding Specialist I - Lisbon / Madrid | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164793-digital-onboarding-specialist-i-lisbon-madrid-2) |
+| PeakMetrics | Enterprise Sales Development Representative | Staff / Principal | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164814-enterprise-sales-development-representative-3) |
+| PeakMetrics | Account Executive (Enterprise) | Staff / Principal | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164808-account-executive-enterprise-6) |
+| NVIDIA | Senior Machine Learning Engineer, User Simulation and Advanced Synthetic Data Ge | Senior | $187.5k–$442k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/nvidia/jobs/senior-machine-learning-engineer-user-simulation-and-advanced-synthetic-data-ge?utm_source=api) |
+| Nebius | Senior Site Reliability Engineer (DevTools) | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164785-senior-site-reliability-engineer-devtools-2) |
+| Nebius | Senior ML Engineer (Agentic Search) | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164780-senior-ml-engineer-agentic-search-2) |
+| Nebius | Senior Machine Learning Engineer, LLM Inference Optimization | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164775-senior-machine-learning-engineer-llm-inference-optimization-2) |
 
-*Showing 25 of 2311 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2491 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---

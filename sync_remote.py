@@ -7,6 +7,7 @@ import json
 import re
 import urllib.error
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -178,6 +179,102 @@ def _clean_text(value: Any) -> str:
     return html.unescape(str(value or "")).strip()
 
 
+def _strip_html(raw: str) -> str:
+    if not raw:
+        return ""
+    return html.unescape(re.sub(r"<[^>]+>", " ", raw))
+
+
+_SALARY_RANGE_RE = re.compile(
+    r"(?P<sym>[$€£])\s*(?P<lo>\d{2,3}(?:,\d{3})+|\d{2,3}\s*[kK])\s*(?:-|–|—|to)\s*(?P<sym2>[$€£])?\s*(?P<hi>\d{2,3}(?:,\d{3})+|\d{2,3}\s*[kK])",
+)
+
+
+def _parse_sal_num(tok: str) -> float | None:
+    s = tok.replace(",", "").strip().lower()
+    mult = 1000.0 if s.endswith("k") else 1.0
+    s = s.rstrip("k").strip()
+    try:
+        val = float(s) * mult
+        return val if 30_000 <= val <= 900_000 else None
+    except ValueError:
+        return None
+
+
+def extract_salary_from_text(text: str) -> str:
+    """Extract realistic annual salary range from job description pay-transparency blocks."""
+    plain = _strip_html(text)
+    if not plain:
+        return ""
+    sym_to_cur = {"$": "USD", "€": "EUR", "£": "GBP"}
+    for m in _SALARY_RANGE_RE.finditer(plain):
+        lo = _parse_sal_num(m.group("lo"))
+        hi = _parse_sal_num(m.group("hi"))
+        if lo is None or hi is None:
+            continue
+        ctx = plain[max(0, m.start() - 35): min(len(plain), m.end() + 35)].lower()
+        if any(bad in ctx for bad in ("stipend", "home office", "budget", "learning", "wellness", "funding", "valuation", "revenue")):
+            continue
+        cur = sym_to_cur.get(m.group("sym"), "USD")
+        return format_salary(lo, hi, cur)
+    return ""
+
+
+def _extract_ashby_compensation(comp: Any, desc: str) -> str:
+    if isinstance(comp, dict):
+        for item in comp.get("summaryComponents") or []:
+            if not isinstance(item, dict):
+                continue
+            if str(item.get("compensationType") or "").lower() == "salary":
+                sal = format_salary(
+                    item.get("minValue"),
+                    item.get("maxValue"),
+                    str(item.get("currencyCode") or "USD"),
+                    str(item.get("interval") or ""),
+                )
+                if sal:
+                    return sal
+        for key in ("scrapeableCompensationSalarySummary", "compensationTierSummary"):
+            sal = extract_salary_from_text(str(comp.get(key) or ""))
+            if sal:
+                return sal
+    return extract_salary_from_text(desc)
+
+
+def infer_geo_eligibility(location: str, region: str, description: str = "", *, remote_first: bool = False) -> str:
+    """Classify true global anywhere eligibility vs country-locked remote listings."""
+    loc_low = (location or "").strip().lower()
+    desc_low = _strip_html(description).lower()
+    if any(
+        k in loc_low
+        for k in ("us only", "united states only", "usa only")
+    ) or any(
+        k in desc_low
+        for k in (
+            "authorized to work in the united states",
+            "u.s. work authorization",
+            "us work authorization",
+            "located in the united states",
+            "reside in the united states",
+            "eligible to work in the u.s",
+        )
+    ):
+        return "US Work Auth Only"
+    if region == "Global / Anywhere" and not any(k in desc_low for k in ("must reside in", "only hiring in")):
+        return "Worldwide / Anywhere"
+    if region == "EMEA / Europe":
+        return "EMEA / Europe Only"
+    if region in ("APAC", "India / APAC"):
+        return "APAC / India Only"
+    if region == "LATAM":
+        return "LATAM Only"
+    if region == "Americas":
+        return "Americas / Canada"
+    if remote_first and region == "Global / Multi-Region":
+        return "Worldwide / Anywhere"
+    return "Multi-Region Remote"
+
+
 def _build_row(
     *,
     company: str,
@@ -189,7 +286,10 @@ def _build_row(
     category_fallback: str = "Engineering",
     explicit_seniority: Any = None,
     salary: str = "",
+    description: str = "",
+    remote_first: bool = False,
 ) -> dict[str, str]:
+    region = infer_region(location)
     return {
         "Company": company,
         "Role/Title": title,
@@ -197,7 +297,8 @@ def _build_row(
         "Seniority": infer_seniority(title, explicit=explicit_seniority),
         "Salary": salary,
         "Location": location,
-        "Region": infer_region(location),
+        "Region": region,
+        "Geo Eligibility": infer_geo_eligibility(location, region, description, remote_first=remote_first),
         "Work Type": "Remote",
         "Posted Date": posted,
         "Application Link": link,
@@ -209,7 +310,7 @@ def fetch_greenhouse_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) 
     slug = board["slug"]
     org = board.get("organization") or slug.title()
     remote_first = bool(board.get("remote_first", False))
-    url = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"
+    url = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true"
     data = fetch_fn(url)
     jobs = data.get("jobs", []) if isinstance(data, dict) else []
 
@@ -223,6 +324,8 @@ def fetch_greenhouse_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) 
         location = (_clean_text(loc_obj.get("name")) if isinstance(loc_obj, dict) else "") or "Remote"
         if not is_remote_match(location, title=title, remote_first=remote_first):
             continue
+        desc = str(job.get("content") or "")
+        salary = extract_salary_from_text(desc)
         results.append(
             _build_row(
                 company=org,
@@ -232,6 +335,9 @@ def fetch_greenhouse_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) 
                 link=apply_url,
                 source="Live: Greenhouse",
                 category_fallback=board.get("category", "Engineering"),
+                salary=salary,
+                description=desc,
+                remote_first=remote_first,
             )
         )
     return results
@@ -258,6 +364,7 @@ def fetch_lever_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
         workplace_type = str(job.get("workplaceType") or "")
         if not is_remote_match(location, title=title, workplace_type=workplace_type, remote_first=remote_first):
             continue
+        desc = str(job.get("descriptionPlain") or job.get("description") or "")
         salary_range = job.get("salaryRange") or {}
         salary = ""
         if isinstance(salary_range, dict):
@@ -267,6 +374,8 @@ def fetch_lever_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
                 str(salary_range.get("currency") or "USD"),
                 str(salary_range.get("interval") or ""),
             )
+        if not salary:
+            salary = extract_salary_from_text(desc)
         results.append(
             _build_row(
                 company=org,
@@ -277,6 +386,8 @@ def fetch_lever_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
                 source="Live: Lever",
                 category_fallback=board.get("category", "Engineering"),
                 salary=salary,
+                description=desc,
+                remote_first=remote_first,
             )
         )
     return results
@@ -286,7 +397,7 @@ def fetch_ashby_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
     slug = board["slug"]
     org = board.get("organization") or slug.title()
     remote_first = bool(board.get("remote_first", False))
-    url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}"
+    url = f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true"
     data = fetch_fn(url)
     jobs = data.get("jobs", []) if isinstance(data, dict) else []
 
@@ -303,6 +414,8 @@ def fetch_ashby_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
         is_remote = bool(job.get("isRemote", False))
         if not is_remote_match(location, title=title, workplace_type=workplace_type, is_remote=is_remote, remote_first=remote_first):
             continue
+        desc = str(job.get("descriptionPlain") or job.get("descriptionHtml") or "")
+        salary = _extract_ashby_compensation(job.get("compensation"), desc)
         results.append(
             _build_row(
                 company=org,
@@ -312,6 +425,9 @@ def fetch_ashby_remote(board: dict[str, Any], fetch_fn: Any = _fetch_json) -> li
                 link=apply_url,
                 source="Live: Ashby",
                 category_fallback=board.get("category", "Engineering"),
+                salary=salary,
+                description=desc,
+                remote_first=remote_first,
             )
         )
     return results
@@ -524,21 +640,19 @@ def fetch_workingnomads_remote(config: dict[str, Any], fetch_fn: Any = _fetch_js
 
 
 def sync_all_remote_jobs(sources_path: Path, fetch_fn: Any = _fetch_json) -> tuple[list[dict[str, str]], list[str]]:
-    """Fetch fresh live remote postings from all configured public sources."""
+    """Fetch fresh live remote postings concurrently from all configured public sources."""
     config = json.loads(sources_path.read_text(encoding="utf-8"))
     candidates: list[dict[str, str]] = []
     warnings: list[str] = []
 
+    tasks: list[tuple[str, Any, Any]] = []
     for key, label, fn in (
         ("greenhouse_boards", "Greenhouse", fetch_greenhouse_remote),
         ("lever_boards", "Lever", fetch_lever_remote),
         ("ashby_boards", "Ashby", fetch_ashby_remote),
     ):
         for board in config.get(key, []):
-            try:
-                candidates.extend(fn(board, fetch_fn=fetch_fn))
-            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
-                warnings.append(f"{label} ({board.get('slug')}): {exc}")
+            tasks.append((f"{label} ({board.get('slug')})", fn, board))
 
     for key, label, fn in (
         ("remotive", "Remotive", fetch_remotive_remote),
@@ -549,10 +663,16 @@ def sync_all_remote_jobs(sources_path: Path, fetch_fn: Any = _fetch_json) -> tup
         ("workingnomads", "WorkingNomads", fetch_workingnomads_remote),
     ):
         if key in config:
+            tasks.append((label, fn, config[key]))
+
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        futs = {pool.submit(fn, arg, fetch_fn=fetch_fn): tag for tag, fn, arg in tasks}
+        for fut in as_completed(futs):
+            tag = futs[fut]
             try:
-                candidates.extend(fn(config[key], fetch_fn=fetch_fn))
-            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
-                warnings.append(f"{label}: {exc}")
+                candidates.extend(fut.result())
+            except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError, OSError) as exc:
+                warnings.append(f"{tag}: {exc}")
 
     seen_links: set[str] = set()
     seen_pairs: set[tuple[str, str]] = set()
