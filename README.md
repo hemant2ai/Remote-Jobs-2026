@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-29 (UTC)
-- **Live Remote Openings:** 2549 active remote jobs (563 with salary disclosed • 531 Worldwide / Anywhere)
+- **Live Remote Openings:** 2546 active remote jobs (559 with salary disclosed • 533 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (55 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1079`), Mid-Level (`990`), Staff / Principal (`437`), Entry / Junior (`40`), Intern (`3`)
-- **Top Categories:** Engineering (`744`), Sales & Marketing (`494`), AI & Data (`288`), Cloud & DevOps (`175`), Product & Design (`141`)
-- **Feed Sources:** Live: Greenhouse (`1621`), Live: Ashby (`656`), Live: RemoteOK (`93`), Live: Jobicy (`50`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Himalayas (`20`), Live: Arbeitnow (`18`), Live: Remotive (`15`)
+- **Seniority Breakdown:** Senior (`1070`), Mid-Level (`988`), Staff / Principal (`439`), Entry / Junior (`43`), Intern (`6`)
+- **Top Categories:** Engineering (`749`), Sales & Marketing (`493`), AI & Data (`286`), Cloud & DevOps (`176`), Product & Design (`138`)
+- **Feed Sources:** Live: Greenhouse (`1620`), Live: Ashby (`655`), Live: RemoteOK (`93`), Live: Jobicy (`50`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Himalayas (`20`), Live: Arbeitnow (`17`), Live: Remotive (`15`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,6 +54,7 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Wipro Limited | Senior ADP WorkForce Software Consultant (Austin, USA-TX, US, 78753) | Senior | $80k–$158k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/wipro-limited/jobs/senior-adp-workforce-software-consultant-austin-usa-tx-us-78753?utm_source=api) |
 | Welo Global | Sterrennacht Catalan - Audio Transcription Generalist | Mid-Level | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist) |
 | Welo Global | Sterrennacht Catalan - Audio Transcription Adjudicator | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator) |
 | Welo Global | Senior German Patent Linguist | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164875-senior-german-patent-linguist) |
@@ -63,24 +64,23 @@ flowchart LR
 | Welo Global | English to Spanish Latin America Automotive Linguist | Mid-Level | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164871-english-to-spanish-latin-america-automotive-linguist) |
 | Welo Global | English to Serbian (Cyrillic) Review Lead for UI, Marketing & Product Content | Senior | — | APAC / India Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164870-english-to-serbian-cyrillic-review-lead-for-ui-marketing-product-content-2) |
 | Welo Global | Ads Quality Rater - Bulgarian (Bulgaria) | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164869-ads-quality-rater-bulgarian-bulgaria-3) |
-| virtual7 GmbH | AI Solution Architect (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-ai-solution-architect-nurnberg-mittelfranken-435927) |
-| virtual7 GmbH | Senior Oracle Data Engineer (m/w/d) | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239) |
-| virtual7 GmbH | Detection & Security Automation Engineer (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409) |
 | Veracyte | Medical Science Liaison | Mid-Level | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164867-medical-science-liaison-2) |
 | Veracyte | Manager Software Test Automation | Senior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164860-manager-software-test-automation-2) |
-| veeamsoftware | Senior Counsel, EMEA Employment | Senior | — | Worldwide / Anywhere | 2026-11-29 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/veeamsoftware/remote-senior-counsel-emea-employment-434831) |
+| Transreport Limited | AI Agent Builder Intern (Student Project / 3- 6 Months) | Intern | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002) |
+| TEACHY Education | Praktikum CEO Assistenz / Founder's Associate (m/w/d) - 100% Remote - direkt mit dem Gründer | Entry / Junior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/teachy-education/praktikum-ceo-assistenz-founders-associate-100-remote-direkt-mit-dem-grunder-berlin-153742) |
+| Talentwelove | SAP ABAP Developer | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://himalayas.app/companies/talentwelove/jobs/sap-abap-developer?utm_source=api) |
 | Tala | Manager, CCR Analytics | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164880-manager-ccr-analytics) |
+| SyncVR Medical B.V. / GmbH / ApS / Ltd. | Talent & Recruitment Internship | Intern | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.nl/jobs/companies/syncvr-medical-bv-gmbh-aps-ltd/talent-recruitment-internship-utrecht-158027) |
+| STREET | Sales Manager Retail & Fashion (Equity Based) | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/street/sales-manager-retail-fashion-equity-based-london-194447) |
 | Standard Bots | Accounts Payable/Receivable Associate | Entry / Junior | — | Americas / Canada | 2026-11-29 | [Apply](https://jobicy.com/jobs/164864-accounts-payable-receivable-associate) |
+| St. Publius Corporate Services Limited | Telefonist/in | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/st-publius-corporate-services-limited/telefonist-in-london-407102) |
+| Sezzle | Practicante en Product Management | Entry / Junior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://himalayas.app/companies/sezzle/jobs/practicante-en-product-management?utm_source=api) |
 | Scopely | Senior Producer | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164881-senior-producer) |
-| Runware | Senior Security Engineer | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://himalayas.app/companies/runware/jobs/senior-security-engineer-1140687587?utm_source=api) |
-| RTX | .NET_Middleware Support Analyst | Mid-Level | $86.8k–$165.2k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/rtx/jobs/net_middleware-support-analyst?utm_source=api) |
-| QuBit Consulting & Solutions AG | Senior AI Engineer Kunden-Service | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704) |
-| purestorage | Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based) | Mid-Level | — | Worldwide / Anywhere | 2026-11-29 | [Apply](https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246) |
-| Playson | Senior People Business Partner | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164888-senior-people-business-partner-4) |
-| Playson | Manual QA Engineer (Game Client) | Mid-Level | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164887-manual-qa-engineer-game-client-3) |
-| Northrop Grumman | Manager Innovation Engineering 3 | Senior | $166.7k–$276.5k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/northrop-grumman/jobs/manager-innovation-engineering-3?utm_source=api) |
+| RTX | Principle Specialist, Business Systems & Transformation - SAP GTS | Senior | $86.8k–$165.2k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/rtx/jobs/principle-specialist-business-systems-transformation-sap-gts?utm_source=api) |
+| RTX | Multifactor Authentication (MFA) Engineer | Mid-Level | $86.8k–$165.2k | Americas / Canada | 2026-11-29 | [Apply](https://himalayas.app/companies/rtx/jobs/multifactor-authentication-mfa-engineer?utm_source=api) |
+| Renergo GmbH | Pflicht-Praktikum (m/w/d) Finance & Modelling – Erneuerbare Energien | Mid-Level | — | Multi-Region Remote | 2026-11-29 | [Apply](https://www.arbeitnow.com/jobs/companies/renergo-gmbh/pflicht-praktikum-finance-modelling-erneuerbare-energien-berlin-426652) |
 
-*Showing 25 of 2549 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2546 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
