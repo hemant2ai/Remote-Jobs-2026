@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-11-30 (UTC)
-- **Live Remote Openings:** 2542 active remote jobs (557 with salary disclosed • 536 Worldwide / Anywhere)
+- **Live Remote Openings:** 2537 active remote jobs (547 with salary disclosed • 537 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (55 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1068`), Mid-Level (`990`), Staff / Principal (`439`), Entry / Junior (`41`), Intern (`4`)
-- **Top Categories:** Engineering (`747`), Sales & Marketing (`491`), AI & Data (`284`), Cloud & DevOps (`179`), Product & Design (`141`)
-- **Feed Sources:** Live: Greenhouse (`1620`), Live: Ashby (`655`), Live: RemoteOK (`94`), Live: Jobicy (`50`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Himalayas (`20`), Live: Remotive (`15`), Live: Arbeitnow (`12`)
+- **Seniority Breakdown:** Senior (`1060`), Mid-Level (`990`), Staff / Principal (`447`), Entry / Junior (`36`), Intern (`4`)
+- **Top Categories:** Engineering (`753`), Sales & Marketing (`502`), AI & Data (`268`), Cloud & DevOps (`177`), Product & Design (`139`)
+- **Feed Sources:** Live: Greenhouse (`1611`), Live: Ashby (`641`), Live: RemoteOK (`95`), Live: Jobicy (`48`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Arbeitnow (`32`), Live: Himalayas (`20`), Live: Remotive (`14`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Vrinda International | Databricks Technical Platform Architect | Senior | — | APAC / India Only | 2026-11-30 | [Apply](https://himalayas.app/companies/vrinda-international/jobs/databricks-technical-platform-architect?utm_source=api) |
-| Talent Recruit | HR Admin (Work From Home) - Fresh Graduates Welcome | Entry / Junior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/talent-recruit/jobs/hr-admin-work-from-home-fresh-graduates-welcome?utm_source=api) |
-| SkyePoint Decisions | Safeguards Analyst | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/skyepoint-decisions/jobs/safeguards-analyst?utm_source=api) |
-| RTX | Principal Software Engineer - Rust/Streaming Insights | Staff / Principal | $107.5k–$204.5k | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/rtx/jobs/principal-software-engineer-rust-streaming-insights?utm_source=api) |
-| Rise Data Labs | Bengali Language AI Training Specialist | Mid-Level | — | Worldwide / Anywhere | 2026-11-30 | [Apply](https://himalayas.app/companies/rise-data-labs/jobs/bengali-language-ai-training-specialist?utm_source=api) |
-| Remote Recruitment | Senior Sales Development Representative | Senior | ZAR 25k–ZAR 30k | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/remote-recruitment/jobs/senior-sales-development-representative?utm_source=api) |
-| Morunda K.K. | 営業スペシャリスト – 整形外科 \| Anywhere in Japan! | Mid-Level | — | APAC / India Only | 2026-11-30 | [Apply](https://himalayas.app/companies/morunda-k-k/jobs/anywhere-in-japan?utm_source=api) |
-| Lowe's | Central Selling Specialist - Flooring EST | Entry / Junior | $16–$27/hr | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/lowe-s/jobs/central-selling-specialist-flooring-est?utm_source=api) |
-| Lifelancer | Senior Director, Marketing Mix Modeling & Investment Optimization | Staff / Principal | — | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/lifelancer/jobs/senior-director-marketing-mix-modeling-investment-optimization?utm_source=api) |
-| Invisible Technologies | Ganda Language Specialist - AI Trainer | Mid-Level | $8–$65/hr | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/inv/jobs/ganda-language-specialist-ai-trainer?utm_source=api) |
-| Higharc | Machine Learning Engineer | Mid-Level | — | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/higharc/jobs/machine-learning-engineer?utm_source=api) |
-| GE Vernova | Global Sales Operations Manager - Responsable mondial des opérations de vente (H | Senior | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://himalayas.app/companies/ge-vernova/jobs/global-sales-operations-manager-responsable-mondial-des-operations-de-vente-h?utm_source=api) |
-| Ema | Devops Engineer, US | Mid-Level | — | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/ema/jobs/devops-engineer-us-1833262255?utm_source=api) |
-| ElevenLabs | GTM Lead - Outbound & Prospecting | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/f82da674-f6c8-4035-86ef-ff61a7f9cf9c) |
-| Dreamlight Labs | Creative Marketing Specialist (m/w/d) \| Themen-Testing neuer Live-Formate | Mid-Level | €45k–€50k | EMEA / Europe Only | 2026-11-30 | [Apply](https://himalayas.app/companies/dreamlight-labs/jobs/creative-marketing-specialist-m-w-d-themen-testing-neuer-live-formate?utm_source=api) |
-| Clera | Senior Enterprise Account Executive | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/clera/jobs/senior-enterprise-account-executive-5514069616?utm_source=api) |
-| CI&T | [Job - 32717] AI Engineer, Brazil | Mid-Level | — | LATAM Only | 2026-11-30 | [Apply](https://himalayas.app/companies/ci-t/jobs/job-32717-ai-engineer-brazil?utm_source=api) |
-| Bjak | Applied AI Engineer - AI Finance Agent | Senior | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-ai-finance-agent-7966977820?utm_source=api) |
-| Bjak | Product Manager - AI Neobank App | Senior | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://himalayas.app/companies/bjak/jobs/product-manager-ai-neobank-app-2090298805?utm_source=api) |
-| Anyone AI | Biology Expert - AI Trainer (Czechia) | Senior | $40/hr | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/anyone-ai/jobs/biology-expert-ai-trainer-czechia?utm_source=api) |
-| 200510503Z Thermo Fisher Scientific Pte. Ltd. | Project Assistant II | Mid-Level | — | Americas / Canada | 2026-11-30 | [Apply](https://himalayas.app/companies/200510503z-thermo-fisher-scientific-pte-ltd/jobs/project-assistant-ii?utm_source=api) |
-| Welo Global | Sterrennacht Catalan - Audio Transcription Generalist | Mid-Level | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164877-sterrennacht-catalan-audio-transcription-generalist) |
-| Welo Global | Sterrennacht Catalan - Audio Transcription Adjudicator | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164876-sterrennacht-catalan-audio-transcription-adjudicator) |
-| Welo Global | Senior German Patent Linguist | Senior | — | EMEA / Europe Only | 2026-11-29 | [Apply](https://jobicy.com/jobs/164875-senior-german-patent-linguist) |
-| Welo Global | Romanian Linguist | Senior | — | Multi-Region Remote | 2026-11-29 | [Apply](https://jobicy.com/jobs/164874-romanian-linguist) |
+| Wintama IT Solutions GmbH | Senior Fullstack Developer:in (Java + Spring Boot / Angular) | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/wintama-it-solutions-gmbh/senior-fullstack-developerin-java-spring-boot-angular-grunwald-322893) |
+| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://jobicy.com/jobs/164948-project-sceptrum-multilingual-ai-coding-evaluation-specialist-korean) |
+| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese | Mid-Level | — | APAC / India Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164947-project-sceptrum-multilingual-ai-coding-evaluation-specialist-japanese) |
+| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German | Mid-Level | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164946-project-sceptrum-multilingual-ai-coding-evaluation-specialist-german) |
+| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French | Mid-Level | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164945-project-sceptrum-multilingual-ai-coding-evaluation-specialist-french) |
+| Vonage | Mid-Market Account Manager (German Speaking) | Senior | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164997-mid-market-account-manager-german-speaking) |
+| Virtual Assist | Bilingual Executive Assistant (Spanish-English) | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/virtual-assist/jobs/bilingual-executive-assistant-spanish-english?utm_source=api) |
+| Vertical Compute | RTL Verification Engineer | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-rtl-verification-engineer-grenoble-126940) |
+| Vertical Compute | Front End RTL Designer / SoC integration | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855) |
+| Vercel | Security Software Engineer, Detection & Response | Mid-Level | $208k–$312k | Americas / Canada | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vercel/jobs/6273062004) |
+| Valkental GmbH | Junior Creative Strategist - Video Ads für Meta (m/w/d) | Entry / Junior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/valkental-gmbh/junior-creative-strategist-video-ads-fur-meta-berlin-495286) |
+| Updike eCom GmbH | Strategischer Produktmanager (m/w/d) Eigenmarken – Produktentwicklung & Sourcing (Remote) | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854) |
+| TransPerfect | Senior Medical Writer \| UK | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/transperfect/remote-senior-medical-writer-uk-london-350934) |
+| tesa | Responsable commercial(e) France/      Sales Representative France | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.fr/jobs/companies/tesa/remote-responsable-commerciale-france-sales-representative-france-alfortville-95239) |
+| Teamworks | Account Executive I, NAIA/2-Year (North America) | Staff / Principal | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/165005-account-executive-i-naia-2-year-north-america) |
+| Teamworks | Product Success Manager II (Teamworks Football, Professional, North America) | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/165000-product-success-manager-ii-teamworks-football-professional-north-america) |
+| Stripe | Account Executive, Hunter (Central Eastern Europe) | Staff / Principal | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164994-account-executive-hunter-central-eastern-europe-3) |
+| Stripe | Deal Pricing | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8387820) |
+| Stellar Cyber | Sr. Integration Software Engineer - Taiwan | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/stellar-cyber/jobs/sr-integration-software-engineer-taiwan?utm_source=api) |
+| Start To Finish Consulting GmbH | Head of Growth (m/w/d) | Staff / Principal | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/head-of-growth-berlin-141414) |
+| Standard Bots | Regional Sales Manager (South Central) | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/164976-regional-sales-manager-south-central) |
+| Standard Bots | Regional Sales Manager (Northeast) | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/164972-regional-sales-manager-northeast) |
+| Spread Group | Senior Paid Social Manager | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/spread-group/remote-senior-paid-social-manager-berlin-292790) |
+| Speedcast | Sales Director - Energy South America | Staff / Principal | — | LATAM Only | 2026-11-30 | [Apply](https://himalayas.app/companies/speedcast/jobs/sales-director-energy-south-america?utm_source=api) |
+| SPCTR. GmbH | Account Manager Performance Marketing (m/w/d) | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/spctr-gmbh/account-manager-performance-marketing-berlin-392929) |
 
-*Showing 25 of 2542 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2537 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
