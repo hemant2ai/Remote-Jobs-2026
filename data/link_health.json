@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-30T17:44:20Z",
+  "checked_at": "2026-12-01T08:04:13Z",
   "total_urls": 93,
   "summary": {
-    "ok": 83,
+    "ok": 82,
     "protected": 7,
     "broken": 1,
-    "unreachable": 2
+    "unreachable": 3
   },
   "urls": {
     "https://automattic.com/work-with-us/": {
@@ -16,7 +16,19 @@
       "status": "ok",
       "code": 200
     },
+    "https://arkency.com/join-our-team/": {
+      "status": "ok",
+      "code": 200
+    },
     "https://boards.greenhouse.io/anthropic": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/airbnb": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/mozilla": {
       "status": "ok",
       "code": 200
     },
@@ -28,27 +40,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://boards.greenhouse.io/mozilla": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://arkency.com/join-our-team/": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/airbnb": {
-      "status": "ok",
-      "code": 200
-    },
     "https://boards.greenhouse.io/block": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/scaleai": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/netlify": {
       "status": "ok",
       "code": 200
     },
@@ -56,11 +48,19 @@
       "status": "ok",
       "code": 200
     },
-    "https://boards.greenhouse.io/wikimedia": {
+    "https://boards.greenhouse.io/netlify": {
       "status": "ok",
       "code": 200
     },
     "https://boards.greenhouse.io/fivetran": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/scaleai": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/figma": {
       "status": "ok",
       "code": 200
     },
@@ -72,27 +72,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://boards.greenhouse.io/figma": {
-      "status": "ok",
-      "code": 200
-    },
     "https://boards.greenhouse.io/workera": {
       "status": "ok",
       "code": 200
     },
-    "https://boards.greenhouse.io/lyft": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://boards.greenhouse.io/mongodb": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://careers.mheducation.com/jobs": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://careers.confluent.io/": {
+    "https://boards.greenhouse.io/wikimedia": {
       "status": "ok",
       "code": 200
     },
@@ -100,7 +84,19 @@
       "status": "ok",
       "code": 200
     },
-    "https://cursor.com/careers": {
+    "https://boards.greenhouse.io/lyft": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://careers.confluent.io/": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://careers.mheducation.com/jobs": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://boards.greenhouse.io/mongodb": {
       "status": "ok",
       "code": 200
     },
@@ -108,19 +104,15 @@
       "status": "ok",
       "code": 200
     },
-    "https://careers.abnormalsecurity.com/open-roles": {
+    "https://cash.app/careers?location=remote": {
       "status": "ok",
       "code": 200
     },
-    "https://careers.upstart.com/": {
+    "https://cursor.com/careers": {
       "status": "ok",
       "code": 200
     },
-    "https://doist.com/careers/": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/cohere": {
+    "https://boards.greenhouse.io/stripe": {
       "status": "ok",
       "code": 200
     },
@@ -128,7 +120,15 @@
       "status": "ok",
       "code": 200
     },
-    "https://canonical.com/careers/all": {
+    "https://contra.com/careers": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/cohere": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://constructor.io/about/careers/": {
       "status": "ok",
       "code": 200
     },
@@ -136,27 +136,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/harvey": {
+    "https://doist.com/careers/": {
       "status": "ok",
       "code": 200
     },
-    "https://grafana.com/about/careers/": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/modal": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://contra.com/careers": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/notion": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://cash.app/careers?location=remote": {
+    "https://careers.abnormalsecurity.com/open-roles": {
       "status": "ok",
       "code": 200
     },
@@ -164,27 +148,27 @@
       "status": "ok",
       "code": 200
     },
+    "https://jobs.ashbyhq.com/linear": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/modal": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/notion": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://careers.upstart.com/": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/harvey": {
+      "status": "ok",
+      "code": 200
+    },
     "https://jobs.ashbyhq.com/ramp": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/replit": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/render": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/supabase": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://careers.docusign.com/jobs": {
       "status": "ok",
       "code": 200
     },
@@ -196,11 +180,31 @@
       "status": "ok",
       "code": 200
     },
-    "https://constructor.io/about/careers/": {
+    "https://careers.docusign.com/jobs": {
       "status": "ok",
       "code": 200
     },
-    "https://posthog.com/careers": {
+    "https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/suno": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/supabase": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/render": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.ashbyhq.com/replit": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://grafana.com/about/careers/": {
       "status": "ok",
       "code": 200
     },
@@ -208,37 +212,21 @@
       "status": "ok",
       "code": 200
     },
+    "https://jobs.lever.co/MissionWired": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://posthog.com/careers": {
+      "status": "ok",
+      "code": 200
+    },
     "https://jobs.lever.co/palantir": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.lever.co/wealthfront": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.lever.co/spotify": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.ashbyhq.com/linear": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://jobs.lever.co/zoox": {
       "status": "ok",
       "code": 200
     },
     "https://workiva.wd1.myworkdayjobs.com/careers": {
       "status": "unreachable",
       "code": 500
-    },
-    "https://jobs.ashbyhq.com/suno": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://vercel.com/careers": {
-      "status": "ok",
-      "code": 200
     },
     "https://sentry.io/careers/": {
       "status": "ok",
@@ -248,19 +236,19 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.appcues.com/careers": {
-      "status": "ok",
-      "code": 200
-    },
     "https://www.akamai.com/careers": {
       "status": "protected",
       "code": 403
     },
-    "https://funded.club/startupjobs": {
+    "https://vercel.com/careers": {
       "status": "ok",
       "code": 200
     },
-    "https://jobs.ashbyhq.com/openai": {
+    "https://www.appcues.com/careers": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://jobs.lever.co/spotify": {
       "status": "ok",
       "code": 200
     },
@@ -268,11 +256,11 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.digitalocean.com/careers": {
+    "https://funded.club/startupjobs": {
       "status": "ok",
       "code": 200
     },
-    "https://www.docker.com/career-openings/": {
+    "https://www.cloudbeds.com/careers/": {
       "status": "ok",
       "code": 200
     },
@@ -280,31 +268,7 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.atlassian.com/company/careers": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.faire.com/careers/openings": {
-      "status": "protected",
-      "code": 403
-    },
-    "https://www.hims.com/careers": {
-      "status": "protected",
-      "code": 403
-    },
-    "https://www.cloudbeds.com/careers/": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.beekeeper.io/careers/": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.deltek.com/en/about/careers": {
-      "status": "ok",
-      "code": 200
-    },
-    "https://www.dealhub.io/careers/": {
+    "https://www.digitalocean.com/careers": {
       "status": "ok",
       "code": 200
     },
@@ -312,15 +276,39 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.jeniusbank.com/careers": {
-      "status": "unreachable",
-      "code": 503
+    "https://www.atlassian.com/company/careers": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.dealhub.io/careers/": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.faire.com/careers/openings": {
+      "status": "protected",
+      "code": 403
+    },
+    "https://www.beekeeper.io/careers/": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.docker.com/career-openings/": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.hims.com/careers": {
+      "status": "protected",
+      "code": 403
     },
     "https://www.patreon.com/careers": {
       "status": "protected",
       "code": 403
     },
-    "https://boards.greenhouse.io/stripe": {
+    "https://www.jeniusbank.com/careers": {
+      "status": "unreachable",
+      "code": 503
+    },
+    "https://www.deltek.com/en/about/careers": {
       "status": "ok",
       "code": 200
     },
@@ -328,7 +316,7 @@
       "status": "ok",
       "code": 202
     },
-    "https://www.getcensus.com/careers": {
+    "https://jobs.ashbyhq.com/openai": {
       "status": "ok",
       "code": 200
     },
@@ -336,35 +324,43 @@
       "status": "ok",
       "code": 200
     },
-    "https://www.upwork.com/careers/jobs/explore": {
-      "status": "protected",
-      "code": 403
+    "https://www.getcensus.com/careers": {
+      "status": "ok",
+      "code": 200
     },
     "https://www.usergems.com/careers": {
       "status": "ok",
       "code": 200
     },
-    "https://www.intrado.com/careers": {
+    "https://www.upwork.com/careers/jobs/explore": {
       "status": "protected",
       "code": 403
-    },
-    "https://www.ivisa.com/careers": {
-      "status": "broken",
-      "code": 404
     },
     "https://www.symetra.com/careers": {
       "status": "protected",
       "code": 403
     },
-    "https://zapier.com/jobs": {
+    "https://www.verygoodsecurity.com/careers": {
       "status": "ok",
       "code": 200
+    },
+    "https://www.ivisa.com/careers": {
+      "status": "broken",
+      "code": 404
+    },
+    "https://www.intrado.com/careers": {
+      "status": "protected",
+      "code": 403
     },
     "https://www.sorcero.com/careers": {
       "status": "ok",
       "code": 200
     },
-    "https://www.verygoodsecurity.com/careers": {
+    "https://zapier.com/jobs": {
+      "status": "ok",
+      "code": 200
+    },
+    "https://www.renaissance.com/careers/": {
       "status": "ok",
       "code": 200
     },
@@ -372,13 +368,17 @@
       "status": "ok",
       "code": 200
     },
-    "https://jobs.lever.co/MissionWired": {
+    "https://jobs.lever.co/wealthfront": {
       "status": "ok",
       "code": 200
     },
-    "https://www.renaissance.com/careers/": {
+    "https://canonical.com/careers/all": {
       "status": "ok",
       "code": 200
+    },
+    "https://jobs.lever.co/zoox": {
+      "status": "unreachable",
+      "code": 0
     }
   }
 }

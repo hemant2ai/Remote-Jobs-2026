@@ -24,12 +24,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 ## 📊 Live Snapshot
 
 <!-- REMOTE_STATS:START -->
-- **Last Synced:** 2026-11-30 (UTC)
-- **Live Remote Openings:** 2537 active remote jobs (547 with salary disclosed • 537 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (55 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1060`), Mid-Level (`990`), Staff / Principal (`447`), Entry / Junior (`36`), Intern (`4`)
-- **Top Categories:** Engineering (`753`), Sales & Marketing (`502`), AI & Data (`268`), Cloud & DevOps (`177`), Product & Design (`139`)
-- **Feed Sources:** Live: Greenhouse (`1611`), Live: Ashby (`641`), Live: RemoteOK (`95`), Live: Jobicy (`48`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Arbeitnow (`32`), Live: Himalayas (`20`), Live: Remotive (`14`)
+- **Last Synced:** 2026-12-01 (UTC)
+- **Live Remote Openings:** 2473 active remote jobs (529 with salary disclosed • 519 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (54 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`1058`), Mid-Level (`950`), Staff / Principal (`426`), Entry / Junior (`36`), Intern (`3`)
+- **Top Categories:** Engineering (`718`), Sales & Marketing (`483`), AI & Data (`273`), Cloud & DevOps (`176`), Product & Design (`141`)
+- **Feed Sources:** Live: Greenhouse (`1609`), Live: Ashby (`600`), Live: RemoteOK (`94`), Live: Jobicy (`46`), Live: Lever (`43`), Live: WorkingNomads (`33`), Live: Himalayas (`20`), Live: Arbeitnow (`14`), Live: Remotive (`14`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Wintama IT Solutions GmbH | Senior Fullstack Developer:in (Java + Spring Boot / Angular) | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/wintama-it-solutions-gmbh/senior-fullstack-developerin-java-spring-boot-angular-grunwald-322893) |
-| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Korean | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://jobicy.com/jobs/164948-project-sceptrum-multilingual-ai-coding-evaluation-specialist-korean) |
-| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - Japanese | Mid-Level | — | APAC / India Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164947-project-sceptrum-multilingual-ai-coding-evaluation-specialist-japanese) |
-| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - German | Mid-Level | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164946-project-sceptrum-multilingual-ai-coding-evaluation-specialist-german) |
-| Welo Global | Project Sceptrum - Multilingual AI Coding Evaluation Specialist - French | Mid-Level | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164945-project-sceptrum-multilingual-ai-coding-evaluation-specialist-french) |
-| Vonage | Mid-Market Account Manager (German Speaking) | Senior | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164997-mid-market-account-manager-german-speaking) |
-| Virtual Assist | Bilingual Executive Assistant (Spanish-English) | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/virtual-assist/jobs/bilingual-executive-assistant-spanish-english?utm_source=api) |
-| Vertical Compute | RTL Verification Engineer | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-rtl-verification-engineer-grenoble-126940) |
-| Vertical Compute | Front End RTL Designer / SoC integration | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.fr/jobs/companies/vertical-compute/remote-front-end-rtl-designer-soc-integration-grenoble-44855) |
-| Vercel | Security Software Engineer, Detection & Response | Mid-Level | $208k–$312k | Americas / Canada | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/vercel/jobs/6273062004) |
-| Valkental GmbH | Junior Creative Strategist - Video Ads für Meta (m/w/d) | Entry / Junior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/valkental-gmbh/junior-creative-strategist-video-ads-fur-meta-berlin-495286) |
-| Updike eCom GmbH | Strategischer Produktmanager (m/w/d) Eigenmarken – Produktentwicklung & Sourcing (Remote) | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/updike-ecom-gmbh/strategischer-produktmanager-eigenmarken-produktentwicklung-sourcing-remote-berlin-154854) |
-| TransPerfect | Senior Medical Writer \| UK | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/transperfect/remote-senior-medical-writer-uk-london-350934) |
-| tesa | Responsable commercial(e) France/      Sales Representative France | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.fr/jobs/companies/tesa/remote-responsable-commerciale-france-sales-representative-france-alfortville-95239) |
-| Teamworks | Account Executive I, NAIA/2-Year (North America) | Staff / Principal | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/165005-account-executive-i-naia-2-year-north-america) |
-| Teamworks | Product Success Manager II (Teamworks Football, Professional, North America) | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/165000-product-success-manager-ii-teamworks-football-professional-north-america) |
-| Stripe | Account Executive, Hunter (Central Eastern Europe) | Staff / Principal | — | EMEA / Europe Only | 2026-11-30 | [Apply](https://jobicy.com/jobs/164994-account-executive-hunter-central-eastern-europe-3) |
-| Stripe | Deal Pricing | Mid-Level | — | Multi-Region Remote | 2026-11-30 | [Apply](https://stripe.com/jobs/search?gh_jid=8387820) |
-| Stellar Cyber | Sr. Integration Software Engineer - Taiwan | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://himalayas.app/companies/stellar-cyber/jobs/sr-integration-software-engineer-taiwan?utm_source=api) |
-| Start To Finish Consulting GmbH | Head of Growth (m/w/d) | Staff / Principal | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/head-of-growth-berlin-141414) |
-| Standard Bots | Regional Sales Manager (South Central) | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/164976-regional-sales-manager-south-central) |
-| Standard Bots | Regional Sales Manager (Northeast) | Senior | — | Americas / Canada | 2026-11-30 | [Apply](https://jobicy.com/jobs/164972-regional-sales-manager-northeast) |
-| Spread Group | Senior Paid Social Manager | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/spread-group/remote-senior-paid-social-manager-berlin-292790) |
-| Speedcast | Sales Director - Energy South America | Staff / Principal | — | LATAM Only | 2026-11-30 | [Apply](https://himalayas.app/companies/speedcast/jobs/sales-director-energy-south-america?utm_source=api) |
-| SPCTR. GmbH | Account Manager Performance Marketing (m/w/d) | Senior | — | Multi-Region Remote | 2026-11-30 | [Apply](https://www.arbeitnow.com/jobs/companies/spctr-gmbh/account-manager-performance-marketing-berlin-392929) |
+| Wpromote | Manager, Performance Creative Strategy | Senior | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158185-manager-performance-creative-strategy) |
+| Wpromote | Group Account Director, B2B | Staff / Principal | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158171-group-account-director-b2b) |
+| Wpromote | Manager, SEO | Senior | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158192-manager-seo) |
+| Welo Global | Japanese Multimedia Content Reviewer (Music) | Mid-Level | — | APAC / India Only | 2026-12-01 | [Apply](https://jobicy.com/jobs/165114-japanese-multimedia-content-reviewer-music) |
+| Welo Global | Japanese Multimedia Content Reviewer (Apps/Gaming) | Mid-Level | — | APAC / India Only | 2026-12-01 | [Apply](https://jobicy.com/jobs/165113-japanese-multimedia-content-reviewer-apps-gaming) |
+| Welo Global | AI Trainers Network - English | Mid-Level | — | APAC / India Only | 2026-12-01 | [Apply](https://jobicy.com/jobs/158206-ai-trainers-network-english) |
+| Welo Global | AI Data Quality Specialist - English (Philippines) | Mid-Level | — | Multi-Region Remote | 2026-12-01 | [Apply](https://jobicy.com/jobs/158203-ai-data-quality-specialist-english-philippines) |
+| Welo Global | Ads Quality Rater - Vietnamese (Vietnam) | Mid-Level | — | Multi-Region Remote | 2026-12-01 | [Apply](https://jobicy.com/jobs/158199-ads-quality-rater-vietnamese-vietnam) |
+| Voyance | Sales Leads generation Specialist | Mid-Level | — | Worldwide / Anywhere | 2026-12-01 | [Apply](https://himalayas.app/companies/voyance/jobs/sales-leads-generation-specialist?utm_source=api) |
+| Twilio | Digital Sales Representative - Activate | Mid-Level | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158244-digital-sales-representative-activate) |
+| Twilio | Commercial Finance Manager, Carrier Relations | Senior | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158226-commercial-finance-manager-carrier-relations) |
+| Truelogic | Sr. Data Scientist - Marketing Experimentation | Senior | — | LATAM Only | 2026-12-01 | [Apply](https://jobicy.com/jobs/165110-sr-data-scientist-marketing-experimentation) |
+| Truelogic | Senior Production Designer - Advertising | Senior | — | LATAM Only | 2026-12-01 | [Apply](https://jobicy.com/jobs/165107-senior-production-designer-advertising) |
+| Thumbtack | Product Manager, Pro Integrations & Foundations | Senior | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158247-product-manager-pro-integrations-foundations) |
+| Thumbtack | Corporate FP&A Manager | Senior | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158254-corporate-fpa-manager) |
+| Thumbtack | Growth Marketing Manager, Paid Social | Senior | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158240-growth-marketing-manager-paid-social) |
+| Thumbtack | Application Security Engineer II | Senior | — | Americas / Canada | 2026-12-01 | [Apply](https://jobicy.com/jobs/158220-application-security-engineer-ii) |
+| SwissPeak Partners GmbH | Software Test Engineer | Mid-Level | — | Multi-Region Remote | 2026-12-01 | [Apply](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-52522) |
+| Socket | Account Executive, EMEA | Staff / Principal | — | EMEA / Europe Only | 2026-12-01 | [Apply](https://jobicy.com/jobs/165108-account-executive-emea-5) |
+| RTX | Associate Director, HCM Core & Workday Security | Entry / Junior | $157.2k–$298.8k | Americas / Canada | 2026-12-01 | [Apply](https://himalayas.app/companies/rtx/jobs/associate-director-hcm-core-workday-security?utm_source=api) |
+| RoX Health | RoX Student Talent Pool: Werkstudent/in oder Praktikant/in (m/w/d) für Digital Health Projekt (Remote/Berlin) | Mid-Level | — | Multi-Region Remote | 2026-12-01 | [Apply](https://www.arbeitnow.com/jobs/companies/rox-health/rox-student-talent-pool-werkstudent-in-oder-praktikant-in-fur-digital-health-projekt-remote-berlin-239842) |
+| Rockstardevelopers GmbH | Test Engineer – Testdesign, Testkoordination, Testautomatisierung (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-01 | [Apply](https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287) |
+| RestaurantSupply.com | Video Editor (Contractor) | Senior | — | Multi-Region Remote | 2026-12-01 | [Apply](https://himalayas.app/companies/restaurantsupply-com/jobs/video-editor-contractor?utm_source=api) |
+| PureGym AG | Group Fitness Instructor (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-01 | [Apply](https://www.arbeitnow.ch/jobs/companies/puregym-ag/remote-group-fitness-instructor-geneve-le-bouchet-8082) |
+| ProviPanda GmbH | Customer Success Manager (m/w/d) - 100% Remote | Senior | — | Multi-Region Remote | 2026-12-01 | [Apply](https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-manager-100-remote-berlin-23041) |
 
-*Showing 25 of 2537 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2473 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
