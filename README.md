@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-04 (UTC)
-- **Live Remote Openings:** 2490 active remote jobs (507 with salary disclosed • 532 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (56 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1067`), Mid-Level (`936`), Staff / Principal (`429`), Entry / Junior (`54`), Intern (`4`)
-- **Top Categories:** Engineering (`714`), Sales & Marketing (`490`), AI & Data (`278`), Cloud & DevOps (`175`), Operations & People (`134`)
-- **Feed Sources:** Live: Greenhouse (`1623`), Live: Ashby (`589`), Live: RemoteOK (`90`), Live: Jobicy (`50`), Live: Lever (`44`), Live: WorkingNomads (`36`), Live: Arbeitnow (`24`), Live: Himalayas (`20`), Live: Remotive (`14`)
+- **Live Remote Openings:** 2415 active remote jobs (498 with salary disclosed • 528 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (54 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`1038`), Mid-Level (`916`), Staff / Principal (`413`), Entry / Junior (`44`), Intern (`4`)
+- **Top Categories:** Engineering (`709`), Sales & Marketing (`467`), AI & Data (`258`), Cloud & DevOps (`172`), Operations & People (`133`)
+- **Feed Sources:** Live: Greenhouse (`1553`), Live: Ashby (`587`), Live: RemoteOK (`92`), Live: Jobicy (`50`), Live: Lever (`43`), Live: WorkingNomads (`35`), Live: Arbeitnow (`20`), Live: Himalayas (`20`), Live: Remotive (`15`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Zscaler | Senior Partner Sales Specialist | Senior | — | Multi-Region Remote | 2026-12-04 | [Apply](https://jobicy.com/jobs/166978-senior-partner-sales-specialist) |
-| Zscaler | Regional Sales Director | Staff / Principal | — | Multi-Region Remote | 2026-12-04 | [Apply](https://jobicy.com/jobs/166976-regional-sales-director-4) |
-| Wepclinical | Senior Clinical Research Associate (Netherlands) | Entry / Junior | — | Worldwide / Anywhere | 2026-12-04 | [Apply](https://www.arbeitnow.nl/jobs/companies/wepclinical/remote-senior-clinical-research-associate-netherlands-109725) |
-| Vocal Media | Social Media Fellow | Staff / Principal | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166938-social-media-fellow) |
-| Vocal Media | Part-Time Social Media Editor | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166933-part-time-social-media-editor) |
 | Vio | Quality Platform Lead | Senior | — | Worldwide / Anywhere | 2026-12-04 | [Apply](https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167) |
 | Vio | Workforce Planning Expert | Mid-Level | — | Worldwide / Anywhere | 2026-12-04 | [Apply](https://www.arbeitnow.nl/jobs/companies/vio/remote-workforce-planning-expert-288669) |
-| Tretmann | Werkstudent Influencer Marketing (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-04 | [Apply](https://www.arbeitnow.com/jobs/companies/tretmann/werkstudent-influencer-marketing-berlin-61978) |
-| Thinkific | Senior Software Development Engineer in Test (SDET) | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166947-senior-software-development-engineer-in-test-sdet-3) |
-| Temporal Technologies | Director of Engineering, Compute | Staff / Principal | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166935-director-of-engineering-compute) |
-| Temporal Technologies | Senior Staff Engineer, Open Source Server | Staff / Principal | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166930-senior-staff-engineer-open-source-server) |
-| Team Carney | Deputy Instructional Systems Designer / Course Production Lead | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/team-carney/jobs/deputy-instructional-systems-designer-course-production-lead?utm_source=api) |
-| Socure | Lead Program Manager, AI & Work Transformation | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166955-lead-program-manager-ai-work-transformation) |
-| Socure | Post-Sales Associate Solution Consultant, SLED (West) | Entry / Junior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166949-post-sales-associate-solution-consultant-sled-west) |
-| Socure | Senior Technical Program Manager, Partner Ecosystem | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166940-senior-technical-program-manager-partner-ecosystem) |
-| Simple Software Solutions Group | Sr. SAP MRO Functional Consultant – A & D - Remote | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/simple-software-solutions-group/jobs/sr-sap-mro-functional-consultant-a-d-remote?utm_source=api) |
-| Serval | Senior Field Marketing Manager, Public Sector | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166953-senior-field-marketing-manager-public-sector-2) |
-| Serval | Solutions Engineer, Strategic | Staff / Principal | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166944-solutions-engineer-strategic) |
-| Serotonin | AI Infra Engineer | Mid-Level | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166945-ai-infra-engineer) |
-| SafetyChain Software, Inc. | Senior Enterprise Account Executive | Senior | $150k | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/safetychain-software-inc/jobs/senior-enterprise-account-executive-2579590558?utm_source=api) |
-| Pylon | Account Manager | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/166946-account-manager-24) |
-| Ochsner Health | Snowflake Architect | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/ochsner-health/jobs/snowflake-architect?utm_source=api) |
-| Novalink Solutions  LLC | HR/IS Intern | Intern | — | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/novalink-solutions-llc/jobs/hr-is-intern?utm_source=api) |
-| NielsenIQ | Associate Client Manager - Retail | Entry / Junior | $69.8k–$84k | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/nielseniq/jobs/associate-client-manager-retail?utm_source=api) |
-| Nestlé Foods | Procurement Category Management Manager - Marketing (Holbrook, NY, US, 11741) | Senior | $125k–$145k | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/nestle-foods/jobs/procurement-category-management-manager-marketing-holbrook-ny-us-11741?utm_source=api) |
+| Vanta | Product Marketing Manager, Technical | Senior | $201k–$237k | Multi-Region Remote | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/vanta/034d22e8-523e-4bc8-b6b4-13df39e2ea54) |
+| Upstart | Senior Financial Analyst, FP&A | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://careers.upstart.com/jobs?gh_jid=8255481) |
+| Upgrade | Director, Credit Risk, HELOC | Staff / Principal | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/167450-director-credit-risk-heloc) |
+| Ultralytics | R&D Engineer | Mid-Level | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/167460-r-d-engineer) |
+| Turing | AI Quality Analyst - Portuguese (Portugal) | Mid-Level | $15/hr | Multi-Region Remote | 2026-12-04 | [Apply](https://himalayas.app/companies/turing/jobs/ai-quality-analyst-portuguese-portugal?utm_source=api) |
+| Turing | Go (Golang) Developer – AI Training & Code Evaluation | Mid-Level | — | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/turing/jobs/go-golang-developer-ai-training-code-evaluation?utm_source=api) |
+| Thrill Labs | Engineering Manager | Senior | — | EMEA / Europe Only | 2026-12-04 | [Apply](https://jobicy.com/jobs/167471-engineering-manager-20) |
+| Thrill Labs | Senior Back End Engineer | Senior | — | EMEA / Europe Only | 2026-12-04 | [Apply](https://jobicy.com/jobs/167467-senior-back-end-engineer-3) |
+| Thrill Labs | Senior Back End Engineer - Sportsbook | Senior | — | EMEA / Europe Only | 2026-12-04 | [Apply](https://jobicy.com/jobs/167463-senior-back-end-engineer-sportsbook) |
+| Thrill Labs | Senior Front End Engineer | Senior | — | EMEA / Europe Only | 2026-12-04 | [Apply](https://jobicy.com/jobs/167457-senior-front-end-engineer) |
+| Tether Operations Limited | Technical Product Manager, P2P Core (100% Remote) | Senior | — | APAC / India Only | 2026-12-04 | [Apply](https://himalayas.app/companies/tether-operations-limited/jobs/technical-product-manager-p2p-core-100-remote-6163484142?utm_source=api) |
+| teccle group GmbH | Senior People Operations Manager (all genders) – befristet auf 2 Jahre | Senior | — | Multi-Region Remote | 2026-12-04 | [Apply](https://www.arbeitnow.com/jobs/companies/teccle-group-gmbh/remote-senior-people-operations-manager-all-genders-befristet-auf-2-jahre-berlin-418702) |
+| Teamshares | VP of Operations | Staff / Principal | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/167447-vp-of-operations-2) |
+| Teamshares | Financial Controller - Industrial Services Industry | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://jobicy.com/jobs/167441-financial-controller-industrial-services-industry) |
+| Tailscale | Director of People Operations, Systems & Governance | Staff / Principal | — | Americas / Canada | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4760473005) |
+| Tailscale | Global Benefits Specialist | Mid-Level | — | Americas / Canada | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761034005) |
+| Tailscale | People Services Partner, Operations & Compliance | Mid-Level | — | Americas / Canada | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761031005) |
+| Tailscale | People Services Partner, Operations & Enablement | Mid-Level | — | Americas / Canada | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4758793005) |
+| Tailscale | Senior Compensation Analyst | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761033005) |
+| Syneos Health India Private Limited | Sponsor Dedicated Senior Medical Writer- Canada Remote Based | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://himalayas.app/companies/syneos-health-india-private-limited/jobs/sponsor-dedicated-senior-medical-writer-canada-remote-based?utm_source=api) |
+| Supabase | Software Engineer, Observability - Logging (Japan, Singapore) | Mid-Level | — | APAC / India Only | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723) |
+| Stripe | People Process Optimization Specialist | Mid-Level | — | Multi-Region Remote | 2026-12-04 | [Apply](https://stripe.com/jobs/search?gh_jid=8386608) |
+| Stripe | Product Lead, Authorization Boost | Senior | — | Americas / Canada | 2026-12-04 | [Apply](https://stripe.com/jobs/search?gh_jid=8447249) |
 
-*Showing 25 of 2490 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2415 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
