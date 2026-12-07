@@ -1,7 +1,7 @@
 Company,Category,ATS Source,Open Remote Roles,Career Link
 Cloudflare,Cloud & Security,Greenhouse,78,https://www.cloudflare.com/careers/jobs/
 Atlassian,Collaboration & DevTools,Manual,0,https://www.atlassian.com/company/careers
-GitLab,DevSecOps (Remote-First),Greenhouse,217,https://about.gitlab.com/jobs/
+GitLab,DevSecOps (Remote-First),Greenhouse,216,https://about.gitlab.com/jobs/
 Docker,Containers & DevTools,Ashby,45,https://www.docker.com/career-openings/
 Shopify,E-Commerce Platform,Manual,0,https://www.shopify.com/careers
 Upwork,Freelance Marketplace,Greenhouse,4,https://www.upwork.com/careers/jobs/explore
@@ -9,7 +9,7 @@ Automattic,Open Web & WordPress (Remote-First),Manual,0,https://automattic.com/w
 Canonical,Ubuntu & Open Source (Remote-First),Greenhouse,288,https://canonical.com/careers/all
 Confluent,Data Streaming,Manual,0,https://careers.confluent.io/
 DigitalOcean,Cloud & DevOps (Remote-First),Greenhouse,71,https://www.digitalocean.com/careers
-Grafana Labs,Observability & Cloud (Remote-First),Greenhouse,136,https://grafana.com/about/careers/
+Grafana Labs,Observability & Cloud (Remote-First),Greenhouse,135,https://grafana.com/about/careers/
 Vercel,Frontend Cloud & AI,Greenhouse,4,https://vercel.com/careers
 Zapier,Workflow Automation (Remote-First),Ashby,6,https://zapier.com/jobs
 Sentry,Developer Observability,Ashby,0,https://sentry.io/careers/
@@ -56,7 +56,7 @@ Quantum,Data Storage & AI Infrastructure,Ashby,0,https://jobs.ashbyhq.com/quantu
 Angel One,Fintech & Trading (India),Manual,0,https://www.angelone.in/careers
 Elastic,Search & Observability,Greenhouse,190,https://boards.greenhouse.io/elastic
 Netlify,Web Cloud Platform,Greenhouse,5,https://boards.greenhouse.io/netlify
-Tailscale,Networking & Security,Greenhouse,44,https://boards.greenhouse.io/tailscale
+Tailscale,Networking & Security,Greenhouse,43,https://boards.greenhouse.io/tailscale
 Mozilla,Open Web & AI,Greenhouse,41,https://boards.greenhouse.io/mozilla
 Wikimedia Foundation,Open Knowledge,Greenhouse,15,https://boards.greenhouse.io/wikimedia
 Fivetran,Data Pipelines,Greenhouse,27,https://boards.greenhouse.io/fivetran
@@ -64,7 +64,7 @@ MongoDB,Databases / Cloud,Greenhouse,0,https://boards.greenhouse.io/mongodb
 Datadog,Cloud Monitoring,Greenhouse,41,https://boards.greenhouse.io/datadog
 Block,Fintech / Payments,Greenhouse,2,https://boards.greenhouse.io/block
 Stripe,Fintech / Software,Greenhouse,117,https://boards.greenhouse.io/stripe
-Databricks,Data & AI,Greenhouse,70,https://boards.greenhouse.io/databricks
+Databricks,Data & AI,Greenhouse,69,https://boards.greenhouse.io/databricks
 Figma,Design / Software,Greenhouse,1,https://boards.greenhouse.io/figma
 Duolingo,EdTech / AI,Greenhouse,1,https://boards.greenhouse.io/duolingo
 Scale AI,AI / Machine Learning,Greenhouse,0,https://boards.greenhouse.io/scaleai
@@ -87,7 +87,7 @@ ElevenLabs,Voice & Audio AI,Ashby,82,https://jobs.ashbyhq.com/elevenlabs
 Perplexity,AI Search,Ashby,1,https://jobs.ashbyhq.com/perplexity
 Notion,Productivity / Software,Ashby,1,https://jobs.ashbyhq.com/notion
 Ramp,Fintech / Automation,Ashby,33,https://jobs.ashbyhq.com/ramp
-Cohere,Enterprise AI,Ashby,74,https://jobs.ashbyhq.com/cohere
+Cohere,Enterprise AI,Ashby,73,https://jobs.ashbyhq.com/cohere
 OpenAI,AI Research,Ashby,34,https://jobs.ashbyhq.com/openai
 Replit,AI Developer Tools,Ashby,3,https://jobs.ashbyhq.com/replit
 Suno,Generative Audio AI,Ashby,0,https://jobs.ashbyhq.com/suno
