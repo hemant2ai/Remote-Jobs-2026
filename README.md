@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-07 (UTC)
-- **Live Remote Openings:** 2384 active remote jobs (497 with salary disclosed • 514 Worldwide / Anywhere)
+- **Live Remote Openings:** 2391 active remote jobs (495 with salary disclosed • 513 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (54 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1008`), Mid-Level (`902`), Staff / Principal (`426`), Entry / Junior (`45`), Intern (`3`)
-- **Top Categories:** Engineering (`698`), Sales & Marketing (`459`), AI & Data (`253`), Cloud & DevOps (`178`), Product & Design (`134`)
-- **Feed Sources:** Live: Greenhouse (`1548`), Live: Ashby (`589`), Live: RemoteOK (`87`), Live: Jobicy (`47`), Live: Lever (`43`), Live: WorkingNomads (`34`), Live: Himalayas (`19`), Live: Remotive (`14`), Live: Arbeitnow (`3`)
+- **Seniority Breakdown:** Senior (`1003`), Mid-Level (`920`), Staff / Principal (`416`), Entry / Junior (`45`), Intern (`7`)
+- **Top Categories:** Engineering (`699`), Sales & Marketing (`458`), AI & Data (`251`), Cloud & DevOps (`179`), Product & Design (`133`)
+- **Feed Sources:** Live: Greenhouse (`1546`), Live: Ashby (`584`), Live: RemoteOK (`87`), Live: Jobicy (`49`), Live: Lever (`40`), Live: WorkingNomads (`34`), Live: Himalayas (`20`), Live: Arbeitnow (`17`), Live: Remotive (`14`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| XTEL | Technical Catalyst Lead | Senior | — | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/xtel/jobs/technical-catalyst-lead?utm_source=api) |
-| Viatris | Director - Product Security Investigations & Special Projects | Staff / Principal | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://himalayas.app/companies/viatris/jobs/director-product-security-investigations-special-projects?utm_source=api) |
-| Team Internet | Senior System Engineer - (m/f/d) | Senior | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://himalayas.app/companies/team-internet/jobs/senior-system-engineer-m-f-d?utm_source=api) |
-| Talentry, LLC | Sr. Director of Infrastructure (Enterprise) | Staff / Principal | $250k–$300k | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/talentry-llc/jobs/sr-director-of-infrastructure-enterprise?utm_source=api) |
-| Sysdig | Staff Software Engineer (Monitor Team) | Staff / Principal | €59k–€74k | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/sysdig/jobs/staff-software-engineer-monitor-team-2104969677?utm_source=api) |
-| Projector Creative&Tech Online Institute | Автор/ка курсу «MilTech Legal » (part-time) | Mid-Level | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://himalayas.app/companies/projector-creative-amp-tech-online-institute/jobs/miltech-legal-part-time?utm_source=api) |
-| Projector Creative&Tech Online Institute | Автор/ка курсу "AI Product Engineer" (part-time) | Senior | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://himalayas.app/companies/projector-creative-amp-tech-online-institute/jobs/ai-product-engineer-part-time?utm_source=api) |
-| MDY | Trabajo Remoto / Atención al Cliente Call Center / Planilla Completa + Bonos con | Entry / Junior | PEN 1.2k | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/mdy/jobs/trabajo-remoto-atencion-al-cliente-call-center-planilla-completa-bonos-con?utm_source=api) |
-| Keyrus | Senior Analytics Engineer | Senior | — | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/keyrus-tn/jobs/senior-analytics-engineer?utm_source=api) |
-| JumpCloud | Engineering Manager, Privileged Access Management (PAM)  - India | Senior | — | APAC / India Only | 2026-12-07 | [Apply](https://himalayas.app/companies/jumpcloud/jobs/engineering-manager-privileged-access-management-pam-india?utm_source=api) |
-| Gnosis | Senior DevOps Engineer (Remote from Europe) | Senior | — | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/gnosis/jobs/senior-devops-engineer-remote-from-europe?utm_source=api) |
-| GE Vernova | Power System Protection and Control Engineer | Senior | $98.4k–$164k | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/ge-vernova/jobs/power-system-protection-and-control-engineer?utm_source=api) |
-| Fortrea | Statistical Programming Opportunities \| Programmer II, Senior & Principal Levels | Staff / Principal | — | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/fortrea/jobs/statistical-programming-opportunities-programmer-ii-senior-principal-levels?utm_source=api) |
-| Binance | KYC & KYB Manager | Senior | — | APAC / India Only | 2026-12-07 | [Apply](https://himalayas.app/companies/binance/jobs/kyc-kyb-manager?utm_source=api) |
-| Big Ideas Social Media Inc. | Junior Digital Marketing Manager | Entry / Junior | $9–$11/hr | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/big-ideas-social-media-inc/jobs/junior-digital-marketing-manager?utm_source=api) |
-| Auxmoney Gmbh | Werkstudent im Collections (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-07 | [Apply](https://www.arbeitnow.com/jobs/companies/auxmoney-gmbh/remote-werkstudent-im-collections-dusseldorf-411999) |
-| Arpu Telecommunication Services | Carrier Relations Manager -Thailand | Senior | — | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/arpu-telecommunication-services/jobs/carrier-relations-manager-thailand?utm_source=api) |
-| Aretec | Tier 1 Analyst | Entry / Junior | — | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/aretec/jobs/tier-1-analyst?utm_source=api) |
-| Allsup Employment Services | VA Claims Specialist | Entry / Junior | $35.4k–$45k | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/allsup-employment-services/jobs/va-claims-specialist?utm_source=api) |
-| Adaptive Biotechnologies | Insurance Specialist | Mid-Level | $22–$27/hr | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/adaptive-biotechnologies/jobs/insurance-specialist?utm_source=api) |
-| Valdera | Senior Manager, Value Creation (Europe) | Senior | — | EMEA / Europe Only | 2026-12-06 | [Apply](https://jobicy.com/jobs/167778-senior-manager-value-creation-europe) |
-| Valdera | Customer Success Manager (Europe) | Senior | — | EMEA / Europe Only | 2026-12-06 | [Apply](https://jobicy.com/jobs/167773-customer-success-manager-europe-2) |
-| Twilio | Staff Software Engineer, Developer Success | Staff / Principal | — | US Work Auth Only | 2026-12-06 | [Apply](https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632) |
-| Trading 212 | AML & Financial Crime Manager | Senior | — | Multi-Region Remote | 2026-12-06 | [Apply](https://jobicy.com/jobs/167738-aml-financial-crime-manager) |
-| Trading 212 | Senior Product Manager | Senior | — | EMEA / Europe Only | 2026-12-06 | [Apply](https://jobicy.com/jobs/167734-senior-product-manager-22) |
+| Workera | Customer Success Associate (Technical Implementation) - India | Entry / Junior | — | Worldwide / Anywhere | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/workera/jobs/4760242005) |
+| WE venture | Gründer:in im Inkubator für Klima und Gemeinwohl | Mid-Level | — | Multi-Region Remote | 2026-12-07 | [Apply](https://www.arbeitnow.com/jobs/companies/we-venture/grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089) |
+| Walmart - Internal | Senior Data Scientist | Senior | $117k–$234k | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/walmart-com/jobs/senior-data-scientist-7708361524?utm_source=api) |
+| Vigil | Senior Data Engineer GCP | Senior | — | LATAM Only | 2026-12-07 | [Apply](https://himalayas.app/companies/vigil/jobs/senior-data-engineer-gcp?utm_source=api) |
+| Vercel | Customer Support Engineer | Mid-Level | — | APAC / India Only | 2026-12-07 | [Apply](https://job-boards.greenhouse.io/vercel/jobs/6230763004) |
+| Twilio | Machine Learning Engineer 4 | Senior | — | Americas / Canada | 2026-12-07 | [Apply](https://jobicy.com/jobs/167936-machine-learning-engineer-4-2) |
+| Twilio | Machine Learning Engineer 2 | Mid-Level | — | Americas / Canada | 2026-12-07 | [Apply](https://jobicy.com/jobs/167933-machine-learning-engineer-2-2) |
+| Twilio | Digital Sales Representative - Expansion | Senior | — | Americas / Canada | 2026-12-07 | [Apply](https://jobicy.com/jobs/167930-digital-sales-representative-expansion) |
+| Twilio | Developer Software Engineer, P2 | Mid-Level | — | Americas / Canada | 2026-12-07 | [Apply](https://jobicy.com/jobs/167925-developer-software-engineer-p2) |
+| Twilio | Developer Evangelist | Mid-Level | — | Americas / Canada | 2026-12-07 | [Apply](https://jobicy.com/jobs/167921-developer-evangelist) |
+| TRM Labs | Threat Intelligence Analyst, Asset Tracer | Senior | — | Americas / Canada | 2026-12-07 | [Apply](https://jobicy.com/jobs/167906-threat-intelligence-analyst-asset-tracer) |
+| TRM Labs | Threat Intelligence Analyst, Money Laundering Networks | Staff / Principal | — | Americas / Canada | 2026-12-07 | [Apply](https://jobicy.com/jobs/167900-threat-intelligence-analyst-money-laundering-networks) |
+| TRM Labs | Customer Success Manager, Public Sector EMEA (French Speaking) | Senior | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking) |
+| Teya | Field Sales Representative - Doncaster | Mid-Level | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://jobicy.com/jobs/167894-field-sales-representative-doncaster) |
+| Terra | Digital Strategist | Mid-Level | $100k–$140k | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/terra/jobs/digital-strategist?utm_source=api) |
+| Teleport | Senior Backend Engineer - Performance - UK | Senior | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://jobicy.com/jobs/167891-senior-backend-engineer-performance-uk) |
+| Suvoda | Contractor- Global Study Coordinator (Hungarian&French) | Mid-Level | — | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/suvoda/jobs/contractor-global-study-coordinator-hungarian-french?utm_source=api) |
+| Stripe | People Process Optimization Specialist | Mid-Level | — | Multi-Region Remote | 2026-12-07 | [Apply](https://stripe.com/jobs/search?gh_jid=8386608) |
+| Seegrid | Field Operations Engineer - Pittsburgh, PA | Mid-Level | — | Americas / Canada | 2026-12-07 | [Apply](https://himalayas.app/companies/seegrid/jobs/field-operations-engineer-pittsburgh-pa?utm_source=api) |
+| RightHand Robotics | Robotics Field Engineer/Technician, EU | Mid-Level | €50k–€90k | EMEA / Europe Only | 2026-12-07 | [Apply](https://himalayas.app/companies/righthand-robotics/jobs/robotics-field-engineer-technician-eu?utm_source=api) |
+| RecruitMyMom | Bookkeeper and CIPC Administrator | Mid-Level | — | Multi-Region Remote | 2026-12-07 | [Apply](https://himalayas.app/companies/recruitmymom/jobs/bookkeeper-and-cipc-administrator?utm_source=api) |
+| PostHog | Growth Marketer | Mid-Level | — | Worldwide / Anywhere | 2026-12-07 | [Apply](https://jobs.ashbyhq.com/PostHog/d7d97802-bff0-4b4a-afb2-186f719bc7df) |
+| Polara | Founding Engineer @ AI Legal Tech (m/f/d) | Mid-Level | — | Multi-Region Remote | 2026-12-07 | [Apply](https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121) |
+| Pigment | Enterprise Account Executive - Iberia | Staff / Principal | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://jobicy.com/jobs/167948-enterprise-account-executive-iberia-3) |
+| Pigment | Enterprise Account Executive - Benelux | Staff / Principal | — | EMEA / Europe Only | 2026-12-07 | [Apply](https://jobicy.com/jobs/167945-enterprise-account-executive-benelux-3) |
 
-*Showing 25 of 2384 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2391 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
