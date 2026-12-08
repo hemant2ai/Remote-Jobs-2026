@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-08 (UTC)
-- **Live Remote Openings:** 2387 active remote jobs (493 with salary disclosed • 517 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (54 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`1007`), Mid-Level (`907`), Staff / Principal (`423`), Entry / Junior (`46`), Intern (`4`)
-- **Top Categories:** Engineering (`693`), Sales & Marketing (`457`), AI & Data (`248`), Cloud & DevOps (`181`), Operations & People (`132`)
-- **Feed Sources:** Live: Greenhouse (`1559`), Live: Ashby (`579`), Live: RemoteOK (`83`), Live: Jobicy (`49`), Live: Lever (`42`), Live: WorkingNomads (`34`), Live: Himalayas (`20`), Live: Remotive (`14`), Live: Arbeitnow (`7`)
+- **Live Remote Openings:** 2387 active remote jobs (508 with salary disclosed • 521 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (52 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`995`), Mid-Level (`921`), Staff / Principal (`420`), Entry / Junior (`50`), Intern (`1`)
+- **Top Categories:** Engineering (`693`), Sales & Marketing (`455`), AI & Data (`245`), Cloud & DevOps (`179`), Product & Design (`134`)
+- **Feed Sources:** Live: Greenhouse (`1543`), Live: Ashby (`576`), Live: RemoteOK (`86`), Live: Jobicy (`50`), Live: Lever (`39`), Live: WorkingNomads (`34`), Live: Arbeitnow (`24`), Live: Himalayas (`20`), Live: Remotive (`15`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,31 +54,31 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Wipfli | Senior Consultant, Healthcare - Facility and Capital Planning | Senior | $80k–$108k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/wipfli/jobs/senior-consultant-healthcare-facility-and-capital-planning?utm_source=api) |
-| Walmart - Internal | Senior Manager, Business Analysis and Insights | Senior | $80k–$155k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/walmart-com/jobs/senior-manager-business-analysis-and-insights?utm_source=api) |
-| Walmart - Internal | (USA) Director, People | Staff / Principal | $143k–$286k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/walmart-com/jobs/usa-director-people?utm_source=api) |
-| Teleperformance | Property & Casualty Licensed Insurance Representative -- Remote | Entry / Junior | — | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/teleperformanceusa/jobs/property-casualty-licensed-insurance-representative-remote-3848014194?utm_source=api) |
-| Talenom Spain | Asesor/a laboral | Mid-Level | — | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/talenom-spain/jobs/asesor-a-laboral?utm_source=api) |
+| Veeva Systems | Account Partner - Commercial | Senior | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-commercial-5073875312?utm_source=api) |
+| Veeva Systems | Business Consultant - Patient Analytics | Mid-Level | $70k–$140k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-patient-analytics?utm_source=api) |
+| Veeva Systems | Account Partner - Data Cloud | Mid-Level | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-data-cloud?utm_source=api) |
+| Veeva Systems | Business Consultant - R&D | Mid-Level | €49k–€80k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-r-d-609163973?utm_source=api) |
+| Veeva Systems | Account Partner - Marketing Analytics | Senior | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-marketing-analytics?utm_source=api) |
+| Veeva Systems | Business Consultant - Global Analytics | Senior | $70k–$140k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-global-analytics?utm_source=api) |
+| Veeva Systems | Business Consultant - Global Medical Business Consulting | Senior | €49k–€80k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-global-medical-business-consulting-3994028138?utm_source=api) |
+| Veeva Systems | Associate Field Marketing Manager / Manager | Entry / Junior | €40k–€90k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/associate-field-marketing-manager-manager-2982082793?utm_source=api) |
+| Veeva Systems | Commercial Services CRM Manager | Senior | $100k–$200k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/commercial-services-crm-manager?utm_source=api) |
+| Veeva Systems | Business Consultant - Medical Content | Mid-Level | CA$115k–CA$165k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-medical-content-9291162521?utm_source=api) |
+| Veeva Systems | Account Partner | Senior | €110k–€220k | Multi-Region Remote | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-977052174?utm_source=api) |
+| Veeva Systems | Business Systems Analyst - IT Finance | Mid-Level | $70k–$110k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-systems-analyst-it-finance?utm_source=api) |
+| Veeva Systems | Account Partner Quality - Biotech | Mid-Level | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-quality-biotech?utm_source=api) |
+| Veeva Systems | Account Partner - CRO | Mid-Level | €100k–€170k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-cro-7887728450?utm_source=api) |
+| Veeva Systems | Associate Manager - Field Marketing | Entry / Junior | $65k–$115k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/associate-manager-field-marketing?utm_source=api) |
+| Veeva Systems | Associate Quality Engineer | Entry / Junior | CA$55k–CA$95k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/associate-quality-engineer?utm_source=api) |
+| Veeva Systems | Account Partner - R&D | Senior | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-r-d?utm_source=api) |
+| Upstart | Software Engineer, Delivery | Mid-Level | — | Americas / Canada | 2026-12-08 | [Apply](https://careers.upstart.com/jobs?gh_jid=8159614) |
+| Upstart | Software Engineer, Developer Platform | Mid-Level | — | Americas / Canada | 2026-12-08 | [Apply](https://careers.upstart.com/jobs?gh_jid=8026826) |
+| Trusted Shops SE (DE) | Senior Product Manager Growth (f/m/d) | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-product-manager-growth-cologne-366098) |
+| Tailscale | GTM Engineer | Mid-Level | — | EMEA / Europe Only | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761528005) |
+| Sumo Logic | Staff Site Reliability Engineer, FinOps | Staff / Principal | — | Multi-Region Remote | 2026-12-08 | [Apply](https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops) |
 | Stripe | Deal Pricing Lead | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://stripe.com/jobs/search?gh_jid=8397983) |
-| SPIRIT/21 | SAP Public Cloud Consultant (w/m/d) - intern | Intern | — | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/spirit-21/jobs/sap-public-cloud-consultant-w-m-d-intern?utm_source=api) |
-| Rippling | Partner Manager, Private Equity | Senior | $320k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/rippling/jobs/partner-manager-private-equity?utm_source=api) |
-| Piedmont Healthcare | Physician Recruitment Coordinator | Entry / Junior | — | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/piedmont-healthcare/jobs/physician-recruitment-coordinator?utm_source=api) |
-| Nomios | Senior Sales Executive | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/nomios/remote-senior-sales-executive-scotland-103807) |
-| Motorola Solutions | Product Marketing Manager | Senior | — | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/motorola-solutions/jobs/product-marketing-manager?utm_source=api) |
-| Modern Campus | Implementation Consultant | Mid-Level | — | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/modern-campus/jobs/implementation-consultant?utm_source=api) |
-| Mercor | Audio Engineer - Fully Remote \| Upto $15/hr | Mid-Level | $15/hr | Multi-Region Remote | 2026-12-08 | [Apply](https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-upto-15-hr-6652492898?utm_source=api) |
-| Mercor | Applied Mathematics Specialist - Fully Remote \| Upto $90/hr | Mid-Level | $70–$90/hr | Multi-Region Remote | 2026-12-08 | [Apply](https://himalayas.app/companies/mercor/jobs/applied-mathematics-specialist-fully-remote-upto-90-hr-3649131786?utm_source=api) |
-| Intero Integrity Services | Senior Integrity Engineer | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://www.arbeitnow.nl/jobs/companies/intero-integrity-services/remote-senior-integrity-engineer-tricht-19744) |
-| Hexaware Technologies Limited | Technical Scrum Master | Senior | — | LATAM Only | 2026-12-08 | [Apply](https://himalayas.app/companies/hexaware-technologies-limited/jobs/technical-scrum-master?utm_source=api) |
-| Hexaware Technologies Limited | Cloud Engineering Lead - .Net/Azure | Senior | — | LATAM Only | 2026-12-08 | [Apply](https://himalayas.app/companies/hexaware-technologies-limited/jobs/cloud-engineering-lead-net-azure?utm_source=api) |
-| Grupo Financiero Inbursa | Agente digital de seguros | Entry / Junior | — | LATAM Only | 2026-12-08 | [Apply](https://himalayas.app/companies/grupo-financiero-inbursa/jobs/agente-digital-de-seguros?utm_source=api) |
-| GE Vernova | Senior Technical Lead | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://himalayas.app/companies/ge-vernova/jobs/senior-technical-lead?utm_source=api) |
-| Emumba | Senior Software Engineer – Networking (C/C++, DPDK/VPP) | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://himalayas.app/companies/emumba/jobs/senior-software-engineer-networking-c-c-dpdk-vpp?utm_source=api) |
-| Elastic | Site Reliability Engineer, Platform Infrastructure | Mid-Level | — | APAC / India Only | 2026-12-08 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8457046&gh_jid=8457046) |
-| Elastic | Sr. Software Engineer - IT Software Engineering | Senior | — | Americas / Canada | 2026-12-08 | [Apply](https://jobs.elastic.co/jobs?gh_jid=8350342&gh_jid=8350342) |
-| Crowe | Senior Databricks Security Engineer and AI Automation | Senior | — | LATAM Only | 2026-12-08 | [Apply](https://himalayas.app/companies/crowe/jobs/senior-databricks-security-engineer-and-ai-automation?utm_source=api) |
-| Compass Group | REMOTE SENIOR SOURCING / PROCUREMENT ANALYST (Magnolia, TX, US, 77354-3860) | Senior | $80k–$90k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/compass-group-be/jobs/remote-senior-sourcing-procurement-analyst-magnolia-tx-us-77354-3860?utm_source=api) |
-| Alliance Biotech Solutions LLC | CSV Engineer - LabWare Upgrade | Senior | — | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/alliance-biotech-solutions-llc/jobs/csv-engineer-labware-upgrade?utm_source=api) |
+| Stripe | Partner Development Manager, Link - Payments Partnerships | Senior | — | Americas / Canada | 2026-12-08 | [Apply](https://stripe.com/jobs/search?gh_jid=8090126) |
+| Stanley Consultants | Client Service Manager | Senior | — | Americas / Canada | 2026-12-08 | [Apply](https://jobicy.com/jobs/168089-client-service-manager) |
 
 *Showing 25 of 2387 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
