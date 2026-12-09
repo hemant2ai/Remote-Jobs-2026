@@ -24,12 +24,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 ## 📊 Live Snapshot
 
 <!-- REMOTE_STATS:START -->
-- **Last Synced:** 2026-12-08 (UTC)
-- **Live Remote Openings:** 2387 active remote jobs (508 with salary disclosed • 521 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (52 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`995`), Mid-Level (`921`), Staff / Principal (`420`), Entry / Junior (`50`), Intern (`1`)
-- **Top Categories:** Engineering (`693`), Sales & Marketing (`455`), AI & Data (`245`), Cloud & DevOps (`179`), Product & Design (`134`)
-- **Feed Sources:** Live: Greenhouse (`1543`), Live: Ashby (`576`), Live: RemoteOK (`86`), Live: Jobicy (`50`), Live: Lever (`39`), Live: WorkingNomads (`34`), Live: Arbeitnow (`24`), Live: Himalayas (`20`), Live: Remotive (`15`)
+- **Last Synced:** 2026-12-09 (UTC)
+- **Live Remote Openings:** 2358 active remote jobs (498 with salary disclosed • 511 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (53 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`987`), Mid-Level (`912`), Staff / Principal (`411`), Entry / Junior (`47`), Intern (`1`)
+- **Top Categories:** Engineering (`689`), Sales & Marketing (`445`), AI & Data (`251`), Cloud & DevOps (`174`), Product & Design (`128`)
+- **Feed Sources:** Live: Greenhouse (`1539`), Live: Ashby (`565`), Live: RemoteOK (`84`), Live: Jobicy (`50`), Live: Lever (`40`), Live: WorkingNomads (`35`), Live: Himalayas (`20`), Live: Remotive (`15`), Live: Arbeitnow (`10`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Veeva Systems | Account Partner - Commercial | Senior | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-commercial-5073875312?utm_source=api) |
-| Veeva Systems | Business Consultant - Patient Analytics | Mid-Level | $70k–$140k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-patient-analytics?utm_source=api) |
-| Veeva Systems | Account Partner - Data Cloud | Mid-Level | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-data-cloud?utm_source=api) |
-| Veeva Systems | Business Consultant - R&D | Mid-Level | €49k–€80k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-r-d-609163973?utm_source=api) |
-| Veeva Systems | Account Partner - Marketing Analytics | Senior | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-marketing-analytics?utm_source=api) |
-| Veeva Systems | Business Consultant - Global Analytics | Senior | $70k–$140k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-global-analytics?utm_source=api) |
-| Veeva Systems | Business Consultant - Global Medical Business Consulting | Senior | €49k–€80k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-global-medical-business-consulting-3994028138?utm_source=api) |
-| Veeva Systems | Associate Field Marketing Manager / Manager | Entry / Junior | €40k–€90k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/associate-field-marketing-manager-manager-2982082793?utm_source=api) |
-| Veeva Systems | Commercial Services CRM Manager | Senior | $100k–$200k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/commercial-services-crm-manager?utm_source=api) |
-| Veeva Systems | Business Consultant - Medical Content | Mid-Level | CA$115k–CA$165k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-consultant-medical-content-9291162521?utm_source=api) |
-| Veeva Systems | Account Partner | Senior | €110k–€220k | Multi-Region Remote | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-977052174?utm_source=api) |
-| Veeva Systems | Business Systems Analyst - IT Finance | Mid-Level | $70k–$110k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/business-systems-analyst-it-finance?utm_source=api) |
-| Veeva Systems | Account Partner Quality - Biotech | Mid-Level | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-quality-biotech?utm_source=api) |
-| Veeva Systems | Account Partner - CRO | Mid-Level | €100k–€170k | EMEA / Europe Only | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-cro-7887728450?utm_source=api) |
-| Veeva Systems | Associate Manager - Field Marketing | Entry / Junior | $65k–$115k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/associate-manager-field-marketing?utm_source=api) |
-| Veeva Systems | Associate Quality Engineer | Entry / Junior | CA$55k–CA$95k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/associate-quality-engineer?utm_source=api) |
-| Veeva Systems | Account Partner - R&D | Senior | $80k–$300k | Americas / Canada | 2026-12-08 | [Apply](https://himalayas.app/companies/veeva-systems/jobs/account-partner-r-d?utm_source=api) |
-| Upstart | Software Engineer, Delivery | Mid-Level | — | Americas / Canada | 2026-12-08 | [Apply](https://careers.upstart.com/jobs?gh_jid=8159614) |
-| Upstart | Software Engineer, Developer Platform | Mid-Level | — | Americas / Canada | 2026-12-08 | [Apply](https://careers.upstart.com/jobs?gh_jid=8026826) |
-| Trusted Shops SE (DE) | Senior Product Manager Growth (f/m/d) | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://www.arbeitnow.com/jobs/companies/trusted-shops-se-de/remote-senior-product-manager-growth-cologne-366098) |
-| Tailscale | GTM Engineer | Mid-Level | — | EMEA / Europe Only | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761528005) |
-| Sumo Logic | Staff Site Reliability Engineer, FinOps | Staff / Principal | — | Multi-Region Remote | 2026-12-08 | [Apply](https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops) |
-| Stripe | Deal Pricing Lead | Senior | — | Multi-Region Remote | 2026-12-08 | [Apply](https://stripe.com/jobs/search?gh_jid=8397983) |
-| Stripe | Partner Development Manager, Link - Payments Partnerships | Senior | — | Americas / Canada | 2026-12-08 | [Apply](https://stripe.com/jobs/search?gh_jid=8090126) |
-| Stanley Consultants | Client Service Manager | Senior | — | Americas / Canada | 2026-12-08 | [Apply](https://jobicy.com/jobs/168089-client-service-manager) |
+| veeamsoftware | Senior Account Executive, Enterprise Sales (Public Accounts) | Senior | — | Worldwide / Anywhere | 2026-12-09 | [Apply](https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-senior-account-executive-enterprise-sales-public-accounts-293105) |
+| Tenstorrent | Staff Field Application Engineer, Customer Success | Staff / Principal | $100k–$500k | Multi-Region Remote | 2026-12-09 | [Apply](https://himalayas.app/companies/tenstorrent/jobs/staff-field-application-engineer-customer-success?utm_source=api) |
+| Syneos Health India Private Limited | Sr CRA - Sweden, Sponsor-dedicated | Senior | — | Multi-Region Remote | 2026-12-09 | [Apply](https://himalayas.app/companies/syneos-health-india-private-limited/jobs/sr-cra-sweden-sponsor-dedicated?utm_source=api) |
+| Stitch Consulting Services, Inc. | Senior Marketing Strategist | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/stitch-consulting-services-inc/jobs/senior-marketing-strategist?utm_source=api) |
+| SRI International | Communications Lead (Sci Tech) | Senior | $81.9k–$135.7k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/sri-international/jobs/communications-lead-sci-tech?utm_source=api) |
+| purestorage | System Engineering Manager, Commercial | Senior | — | Worldwide / Anywhere | 2026-12-09 | [Apply](https://www.arbeitnow.com/jobs/companies/purestorage/remote-system-engineering-manager-commercial-298672) |
+| purestorage | Director, Systems (Presales) Engineering Strategics - FSI - UK | Staff / Principal | — | Worldwide / Anywhere | 2026-12-09 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-director-systems-presales-engineering-strategics-fsi-uk-254241) |
+| Opentello | Data Scientist | Mid-Level | $115k–$155k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/opentello/jobs/data-scientist?utm_source=api) |
+| NSTECH | AI Engineer \| Remoto | Mid-Level | — | LATAM Only | 2026-12-09 | [Apply](https://himalayas.app/companies/nstech/jobs/ai-engineer-remoto?utm_source=api) |
+| Myriad360 | Field Marketing Manager- Detroit | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/myriad360/jobs/field-marketing-manager-detroit?utm_source=api) |
+| Lighthouse IT | Analista de Segurança da Informação Pleno | Mid-Level | — | LATAM Only | 2026-12-09 | [Apply](https://himalayas.app/companies/lighthouse-it/jobs/analista-de-seguranca-da-informacao-pleno?utm_source=api) |
+| Leidos | Aerospace Modeling and Simulation Engineer | Entry / Junior | $59.6k–$108.1k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/leidos/jobs/aerospace-modeling-and-simulation-engineer?utm_source=api) |
+| Huntress | Security Operations Analyst | Mid-Level | A$110k–A$140k | APAC / India Only | 2026-12-09 | [Apply](https://himalayas.app/companies/huntress/jobs/security-operations-analyst-4115202646?utm_source=api) |
+| hc1 | Project Manager, Solution Implementation | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/hc1/jobs/project-manager-solution-implementation?utm_source=api) |
+| Gulf Coast Automation Group | Microsoft 365 Security & Compliance Architect | Senior | $180k–$200k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/gulf-coast-automation-group/jobs/microsoft-365-security-compliance-architect?utm_source=api) |
+| Estácio | PROFESSOR I  A - PSICOLOGIA - VIA CORPVS  - ESTÁCIO AO VIVO | Mid-Level | — | LATAM Only | 2026-12-09 | [Apply](https://himalayas.app/companies/estacio/jobs/professor-i-a-psicologia-via-corpvs-estacio-ao-vivo?utm_source=api) |
+| Esmcorp | Functional Specialist / Business Requirements Analyst | Senior | $120k–$130k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/esmcorp/jobs/functional-specialist-business-requirements-analyst?utm_source=api) |
+| Deccan AI | Mobile QA Tester – AI Agent Evaluation (Freelance) | Entry / Junior | $20–$45/hr | Worldwide / Anywhere | 2026-12-09 | [Apply](https://himalayas.app/companies/deccan-ai/jobs/mobile-qa-tester-ai-agent-evaluation-freelance?utm_source=api) |
+| ComTec Solutions | Software Engineer | Mid-Level | — | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/comtec-solutions/jobs/software-engineer?utm_source=api) |
+| Bright Horizons | Talent Acquisition Partner - FTC | Mid-Level | £33k | EMEA / Europe Only | 2026-12-09 | [Apply](https://himalayas.app/companies/bright-horizons/jobs/talent-acquisition-partner-ftc?utm_source=api) |
+| Be.change Consulting | Ingeniero de Datos | Mid-Level | — | Multi-Region Remote | 2026-12-09 | [Apply](https://himalayas.app/companies/be-change-consulting/jobs/ingeniero-de-datos?utm_source=api) |
+| Ashby | HR Business Partner, EPD | Mid-Level | $160k–$220k | Worldwide / Anywhere | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/Ashby/ebd055d2-aaa0-4ecc-ad6f-9d284d153db5) |
+| Akad Seguros | Engenheiro(a) de Software \| Sênior | Senior | — | LATAM Only | 2026-12-09 | [Apply](https://himalayas.app/companies/akad-seguros/jobs/engenheiro-a-de-software-senior?utm_source=api) |
+| Airbnb | Staff Software Engineer, Data Warehouse | Staff / Principal | $212k–$265k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/airbnb/jobs/staff-software-engineer-data-warehouse?utm_source=api) |
+| Workera | Enterprise Account Executive, US | Mid-Level | — | Worldwide / Anywhere | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/workera/jobs/4761852005) |
 
-*Showing 25 of 2387 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2358 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
