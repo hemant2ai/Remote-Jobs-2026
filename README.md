@@ -24,12 +24,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 ## 📊 Live Snapshot
 
 <!-- REMOTE_STATS:START -->
-- **Last Synced:** 2026-12-09 (UTC)
-- **Live Remote Openings:** 2335 active remote jobs (499 with salary disclosed • 511 Worldwide / Anywhere)
+- **Last Synced:** 2026-12-10 (UTC)
+- **Live Remote Openings:** 2340 active remote jobs (496 with salary disclosed • 519 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (52 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`974`), Mid-Level (`904`), Staff / Principal (`415`), Entry / Junior (`41`), Intern (`1`)
-- **Top Categories:** Engineering (`684`), Sales & Marketing (`448`), AI & Data (`243`), Cloud & DevOps (`173`), Operations & People (`128`)
-- **Feed Sources:** Live: Greenhouse (`1545`), Live: Ashby (`570`), Live: RemoteOK (`85`), Live: Jobicy (`47`), Live: Himalayas (`19`), Live: WorkingNomads (`19`), Live: Lever (`19`), Live: Arbeitnow (`18`), Live: Remotive (`13`)
+- **Seniority Breakdown:** Senior (`979`), Mid-Level (`905`), Staff / Principal (`407`), Entry / Junior (`48`), Intern (`1`)
+- **Top Categories:** Engineering (`701`), Sales & Marketing (`444`), AI & Data (`241`), Cloud & DevOps (`175`), Product & Design (`124`)
+- **Feed Sources:** Live: Greenhouse (`1539`), Live: Ashby (`571`), Live: RemoteOK (`91`), Live: Jobicy (`38`), Live: WorkingNomads (`35`), Live: Himalayas (`20`), Live: Lever (`19`), Live: Remotive (`14`), Live: Arbeitnow (`13`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Wikimedia Foundation | Lead HR Business Partner (Contract) | Senior | — | Worldwide / Anywhere | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8465178) |
-| Vermont Mutual | Commercial Lines Underwriting Supervisor | Senior | $100k–$125k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/vermont-mutual/jobs/commercial-lines-underwriting-supervisor?utm_source=api) |
-| Vercel | Security Engineer, Cloud | Mid-Level | — | Americas / Canada | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/vercel/jobs/6102335004) |
-| Vercel | Security Software Engineer, Detection & Response | Mid-Level | $208k–$312k | Americas / Canada | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/vercel/jobs/6273062004) |
-| Veeam Software | Senior Account Executive, Enterprise | Senior | — | EMEA / Europe Only | 2026-12-09 | [Apply](https://jobicy.com/jobs/168183-senior-account-executive-enterprise-5) |
-| Vanta | Senior Product Manager, GRC Platform | Senior | $207k–$244k | Multi-Region Remote | 2026-12-09 | [Apply](https://jobs.ashbyhq.com/vanta/7816b5fe-e916-43b8-9200-d0d45298ba9f) |
-| Valsoft Corporation | Senior Accountant | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/valsoft-corporation/jobs/senior-accountant?utm_source=api) |
-| Uvvo UG (haftungsbeschränkt) | Freelance Recruiter (m/w/d) – auf Provisionsbasis | Mid-Level | — | Multi-Region Remote | 2026-12-09 | [Apply](https://www.arbeitnow.com/jobs/companies/uvvo-ug-haftungsbeschrankt/freelance-recruiter-auf-provisionsbasis-hanover-454123) |
-| Upwork | Senior Lead, Governance, Risk and Compliance | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://job-boards.greenhouse.io/upwork/jobs/8229754003) |
-| Ultima Genomics | Senior Field Application Scientist | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://jobicy.com/jobs/168236-senior-field-application-scientist) |
-| Ultima Genomics | Sales Manager, Genomic Tools & Applications, NorCal | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://jobicy.com/jobs/168227-sales-manager-genomic-tools-applications-norcal) |
-| The Business Year | Project Assistant | Mid-Level | — | Multi-Region Remote | 2026-12-09 | [Apply](https://himalayas.app/companies/the-business-year/jobs/project-assistant?utm_source=api) |
-| Tebra | AI Senior Forward Deployed Engineer | Senior | $179.5k–$205k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/tebra/jobs/ai-senior-forward-deployed-engineer?utm_source=api) |
-| SwissPeak Partners GmbH | Software Test Engineer | Mid-Level | — | Multi-Region Remote | 2026-12-09 | [Apply](https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-497135) |
-| Stripe | Engineering Manager, Stream Analytics | Senior | — | Multi-Region Remote | 2026-12-09 | [Apply](https://stripe.com/jobs/search?gh_jid=8317310) |
-| Stripe | Integrated Campaigns Manager, OpenRouter | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://stripe.com/jobs/search?gh_jid=8445140) |
-| Stepan Company | Senior Field Sales Executive (Remote, US) | Senior | $106k–$167k | Americas / Canada | 2026-12-09 | [Apply](https://himalayas.app/companies/stepan-company/jobs/senior-field-sales-executive-remote-us-1412756455?utm_source=api) |
-| Scopely | Principal UX Designer | Staff / Principal | — | Americas / Canada | 2026-12-09 | [Apply](https://jobicy.com/jobs/168235-principal-ux-designer-2) |
-| Scopely | Lead UI Designer | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://jobicy.com/jobs/168226-lead-ui-designer) |
-| Rigetti Computing | Senior Counsel, Commercial & Government Contracts | Senior | — | Americas / Canada | 2026-12-09 | [Apply](https://jobicy.com/jobs/168233-senior-counsel-commercial-government-contracts) |
-| Redgate | VP Strategic Partners & Alliances | Staff / Principal | — | Americas / Canada | 2026-12-09 | [Apply](https://jobicy.com/jobs/168231-vp-strategic-partners-alliances) |
-| Rare Emotion UG | Fashion Designer (m/w/d) – Kollektionsentwicklung | Mid-Level | — | Multi-Region Remote | 2026-12-09 | [Apply](https://www.arbeitnow.com/jobs/companies/rare-emotion-ug/fashion-designer-kollektionsentwicklung-berlin-361557) |
-| Rare Emotion UG | Content Creator (m/w/d) – Fashion | Mid-Level | — | Multi-Region Remote | 2026-12-09 | [Apply](https://www.arbeitnow.com/jobs/companies/rare-emotion-ug/content-creator-fashion-berlin-367308) |
-| Ramp | Technical Consultant \| Enterprise | Mid-Level | — | Americas / Canada | 2026-12-09 | [Apply](https://jobicy.com/jobs/168230-technical-consultant-enterprise) |
-| Polly English | Looking For Online ESL Teachers - Remote- Joining Rewards of up to USD $100 | Mid-Level | — | Americas / Canada | 2026-12-09 | [Apply](https://www.workingnomads.com/job/go/2083667/) |
+| Ziff Davis | PR Associate | Entry / Junior | $75k–$85k | Americas / Canada | 2026-12-10 | [Apply](https://himalayas.app/companies/ziff-davis/jobs/pr-associate?utm_source=api) |
+| YipitData | Manager, Sales Development | Senior | $110k–$120k | Americas / Canada | 2026-12-10 | [Apply](https://himalayas.app/companies/yipitdata/jobs/manager-sales-development?utm_source=api) |
+| WilkinGuttenplan, P.C. | Tax Senior, Professional & Financial Services - Fully Remote or Hybrid | Senior | $88k–$115k | Americas / Canada | 2026-12-10 | [Apply](https://himalayas.app/companies/wilkinguttenplan-p-c/jobs/tax-senior-professional-financial-services-fully-remote-or-hybrid?utm_source=api) |
+| Welo Global | Korean Metadata Specialist in Japan | Mid-Level | — | APAC / India Only | 2026-12-10 | [Apply](https://jobicy.com/jobs/159536-korean-metadata-specialist-in-japan) |
+| Welo Global | Hydrus - Session Director - English (British) - V2 | Staff / Principal | — | EMEA / Europe Only | 2026-12-10 | [Apply](https://jobicy.com/jobs/159682-hydrus-session-director-english-british-v2) |
+| Virtus Recursos Humanos | Tech Lead / Arquiteto – Staff | Staff / Principal | — | LATAM Only | 2026-12-10 | [Apply](https://himalayas.app/companies/virtus-recursos-humanos/jobs/tech-lead-arquiteto-staff?utm_source=api) |
+| Transparent Energy | Marketing Campaign Manager | Senior | $100k–$120k | Americas / Canada | 2026-12-10 | [Apply](https://himalayas.app/companies/transparent-energy/jobs/marketing-campaign-manager?utm_source=api) |
+| Tines | Senior Partner Sales Manager | Senior | $250k–$295k | Americas / Canada | 2026-12-10 | [Apply](https://himalayas.app/companies/tines/jobs/senior-partner-sales-manager?utm_source=api) |
+| Tenda Negocios Imobiliarios S.A. | ESTAGIÁRIO JURÍDICO IMOBILIÁRIO | Entry / Junior | BRL 1.5k | LATAM Only | 2026-12-10 | [Apply](https://himalayas.app/companies/tenda-negocios-imobiliarios-s-a/jobs/estagiario-juridico-imobiliario?utm_source=api) |
+| TELUS Digital | Personalized Internet Assessor - Spanish Speaker in ES | Mid-Level | — | EMEA / Europe Only | 2026-12-10 | [Apply](https://www.workingnomads.com/job/go/2065529/) |
+| TELUS Digital | Personalized Internet Assessor - Spanish Speaker in US | Mid-Level | — | Americas / Canada | 2026-12-10 | [Apply](https://www.workingnomads.com/job/go/2086785/) |
+| Teleport | Senior Site Reliability Engineer - AUS | Senior | — | APAC / India Only | 2026-12-10 | [Apply](https://jobicy.com/jobs/168280-senior-site-reliability-engineer-aus) |
+| Supabase | Software Engineer - Spark (APAC) | Mid-Level | — | APAC / India Only | 2026-12-10 | [Apply](https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113) |
+| Splash Financial | Senior Operations System Specialist | Senior | $82k–$120k | Americas / Canada | 2026-12-10 | [Apply](https://himalayas.app/companies/splash-financial/jobs/senior-operations-system-specialist?utm_source=api) |
+| Spin Technology | Pre-sales Solutions Engineer (Europe-based) | Staff / Principal | — | EMEA / Europe Only | 2026-12-10 | [Apply](https://jobicy.com/jobs/168262-pre-sales-solutions-engineer-europe-based) |
+| Skillsoft | Learning Solutions Partner | Staff / Principal | — | EMEA / Europe Only | 2026-12-10 | [Apply](https://jobicy.com/jobs/168263-learning-solutions-partner-2) |
+| Signifyd | Senior Risk Intelligence Analyst | Senior | — | Americas / Canada | 2026-12-10 | [Apply](https://jobicy.com/jobs/168255-senior-risk-intelligence-analyst) |
+| Ruby Labs | US Tax and Accounting Specialist (CPA / EA), Part-time | Mid-Level | — | EMEA / Europe Only | 2026-12-10 | [Apply](https://jobicy.com/jobs/168286-us-tax-and-accounting-specialist-cpa-ea-part-time) |
+| Rocket Money | Business Operations Manager - Deposit Products | Senior | — | Americas / Canada | 2026-12-10 | [Apply](https://jobicy.com/jobs/168253-business-operations-manager-deposit-products) |
+| Quince | Senior Manager, Global Raw Materials Procurement - Leather | Senior | — | EMEA / Europe Only | 2026-12-10 | [Apply](https://jobicy.com/jobs/168290-senior-manager-global-raw-materials-procurement-leather) |
+| Proxify | Senior Cybersecurity Engineer | Senior | — | Multi-Region Remote | 2026-12-10 | [Apply](https://www.workingnomads.com/job/go/2086726/) |
+| Proxify | Senior Backend Developer (Python) | Senior | — | Multi-Region Remote | 2026-12-10 | [Apply](https://www.workingnomads.com/job/go/2086725/) |
+| Proxify | Senior DevSecOps Engineer (Cloud & Application Security) | Senior | — | Multi-Region Remote | 2026-12-10 | [Apply](https://www.workingnomads.com/job/go/2086723/) |
+| Proxify | Senior Data Scientist (Analytics & dbt) | Senior | — | Multi-Region Remote | 2026-12-10 | [Apply](https://www.workingnomads.com/job/go/2086718/) |
+| Proxify | Senior Data Engineer (PySpark & Cloud Data Platforms) | Senior | — | Multi-Region Remote | 2026-12-10 | [Apply](https://www.workingnomads.com/job/go/2086697/) |
 
-*Showing 25 of 2335 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2340 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---

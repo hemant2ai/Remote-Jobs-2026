@@ -1,8 +1,8 @@
 Company,Category,ATS Source,Open Remote Roles,Career Link
 Cloudflare,Cloud & Security,Greenhouse,80,https://www.cloudflare.com/careers/jobs/
 Atlassian,Collaboration & DevTools,Manual,0,https://www.atlassian.com/company/careers
-GitLab,DevSecOps (Remote-First),Greenhouse,219,https://about.gitlab.com/jobs/
-Docker,Containers & DevTools,Ashby,41,https://www.docker.com/career-openings/
+GitLab,DevSecOps (Remote-First),Greenhouse,216,https://about.gitlab.com/jobs/
+Docker,Containers & DevTools,Ashby,39,https://www.docker.com/career-openings/
 Shopify,E-Commerce Platform,Manual,0,https://www.shopify.com/careers
 Upwork,Freelance Marketplace,Greenhouse,5,https://www.upwork.com/careers/jobs/explore
 Automattic,Open Web & WordPress (Remote-First),Manual,0,https://automattic.com/work-with-us/
@@ -37,7 +37,7 @@ Contra,Independent Work Platform (Remote-First),Ashby,2,https://contra.com/caree
 Doist,Productivity Tools (Remote-First),Manual,0,https://doist.com/careers/
 Funded.club,Startup Recruiting,Manual,0,https://funded.club/startupjobs
 MissionWired,Digital Strategy,Lever,11,https://jobs.lever.co/MissionWired
-Workera,AI Skills Intelligence,Greenhouse,5,https://boards.greenhouse.io/workera
+Workera,AI Skills Intelligence,Greenhouse,6,https://boards.greenhouse.io/workera
 Jenius Bank,Digital Banking,Manual,0,https://www.jeniusbank.com/careers
 Beekeeper,Frontline Workforce SaaS,Manual,0,https://www.beekeeper.io/careers/
 DealHub.io,Revenue & CPQ SaaS,Manual,0,https://www.dealhub.io/careers/
@@ -54,21 +54,21 @@ iVisa,Travel Documentation Platform,Manual,0,https://www.ivisa.com/careers
 Symetra,Insurance & Financial Services,Manual,0,https://www.symetra.com/careers
 Quantum,Data Storage & AI Infrastructure,Ashby,0,https://jobs.ashbyhq.com/quantum
 Angel One,Fintech & Trading (India),Manual,0,https://www.angelone.in/careers
-Elastic,Search & Observability,Greenhouse,185,https://boards.greenhouse.io/elastic
+Elastic,Search & Observability,Greenhouse,186,https://boards.greenhouse.io/elastic
 Netlify,Web Cloud Platform,Greenhouse,5,https://boards.greenhouse.io/netlify
-Tailscale,Networking & Security,Greenhouse,42,https://boards.greenhouse.io/tailscale
-Mozilla,Open Web & AI,Greenhouse,42,https://boards.greenhouse.io/mozilla
+Tailscale,Networking & Security,Greenhouse,41,https://boards.greenhouse.io/tailscale
+Mozilla,Open Web & AI,Greenhouse,43,https://boards.greenhouse.io/mozilla
 Wikimedia Foundation,Open Knowledge,Greenhouse,14,https://boards.greenhouse.io/wikimedia
 Fivetran,Data Pipelines,Greenhouse,25,https://boards.greenhouse.io/fivetran
 MongoDB,Databases / Cloud,Greenhouse,0,https://boards.greenhouse.io/mongodb
 Datadog,Cloud Monitoring,Greenhouse,44,https://boards.greenhouse.io/datadog
 Block,Fintech / Payments,Greenhouse,2,https://boards.greenhouse.io/block
-Stripe,Fintech / Software,Greenhouse,117,https://boards.greenhouse.io/stripe
+Stripe,Fintech / Software,Greenhouse,114,https://boards.greenhouse.io/stripe
 Databricks,Data & AI,Greenhouse,71,https://boards.greenhouse.io/databricks
 Figma,Design / Software,Greenhouse,1,https://boards.greenhouse.io/figma
 Duolingo,EdTech / AI,Greenhouse,2,https://boards.greenhouse.io/duolingo
 Scale AI,AI / Machine Learning,Greenhouse,0,https://boards.greenhouse.io/scaleai
-Anthropic,AI Research,Greenhouse,68,https://boards.greenhouse.io/anthropic
+Anthropic,AI Research,Greenhouse,67,https://boards.greenhouse.io/anthropic
 Airbnb,Travel Tech,Greenhouse,20,https://boards.greenhouse.io/airbnb
 Lyft,Mobility / Software,Greenhouse,0,https://boards.greenhouse.io/lyft
 Palantir,Enterprise Data & AI,Lever,1,https://jobs.lever.co/palantir
@@ -76,9 +76,9 @@ Spotify,Consumer Tech / Audio,Lever,0,https://jobs.lever.co/spotify
 Zoox,Autonomous Vehicles,Lever,0,https://jobs.lever.co/zoox
 Wealthfront,Fintech,Lever,7,https://jobs.lever.co/wealthfront
 PostHog,Open Source Analytics,Ashby,10,https://posthog.com/careers
-Supabase,Open Source Backend,Ashby,78,https://jobs.ashbyhq.com/supabase
+Supabase,Open Source Backend,Ashby,80,https://jobs.ashbyhq.com/supabase
 Linear,Developer Tools,Ashby,20,https://jobs.ashbyhq.com/linear
-Ashby,Recruiting SaaS,Ashby,70,https://jobs.ashbyhq.com/ashby
+Ashby,Recruiting SaaS,Ashby,67,https://jobs.ashbyhq.com/ashby
 Render,Cloud Hosting,Ashby,39,https://jobs.ashbyhq.com/render
 Vanta,Security Compliance,Ashby,22,https://jobs.ashbyhq.com/vanta
 Cursor,AI Developer Tools,Ashby,0,https://cursor.com/careers
@@ -88,7 +88,7 @@ Perplexity,AI Search,Ashby,1,https://jobs.ashbyhq.com/perplexity
 Notion,Productivity / Software,Ashby,1,https://jobs.ashbyhq.com/notion
 Ramp,Fintech / Automation,Ashby,32,https://jobs.ashbyhq.com/ramp
 Cohere,Enterprise AI,Ashby,71,https://jobs.ashbyhq.com/cohere
-OpenAI,AI Research,Ashby,36,https://jobs.ashbyhq.com/openai
+OpenAI,AI Research,Ashby,38,https://jobs.ashbyhq.com/openai
 Replit,AI Developer Tools,Ashby,4,https://jobs.ashbyhq.com/replit
 Suno,Generative Audio AI,Ashby,0,https://jobs.ashbyhq.com/suno
-Harvey,Legal AI,Ashby,19,https://jobs.ashbyhq.com/harvey
+Harvey,Legal AI,Ashby,20,https://jobs.ashbyhq.com/harvey
