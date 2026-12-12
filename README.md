@@ -24,12 +24,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 ## 📊 Live Snapshot
 
 <!-- REMOTE_STATS:START -->
-- **Last Synced:** 2026-12-11 (UTC)
-- **Live Remote Openings:** 2347 active remote jobs (488 with salary disclosed • 542 Worldwide / Anywhere)
+- **Last Synced:** 2026-12-12 (UTC)
+- **Live Remote Openings:** 2339 active remote jobs (481 with salary disclosed • 529 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`990`), Mid-Level (`904`), Staff / Principal (`406`), Entry / Junior (`45`), Intern (`2`)
-- **Top Categories:** Engineering (`704`), Sales & Marketing (`455`), AI & Data (`245`), Cloud & DevOps (`177`), Product & Design (`121`)
-- **Feed Sources:** Live: Greenhouse (`1539`), Live: Ashby (`563`), Live: RemoteOK (`94`), Live: Jobicy (`43`), Live: WorkingNomads (`35`), Live: Arbeitnow (`21`), Live: Himalayas (`20`), Live: Lever (`19`), Live: Remotive (`13`)
+- **Seniority Breakdown:** Senior (`982`), Mid-Level (`910`), Staff / Principal (`402`), Entry / Junior (`44`), Intern (`1`)
+- **Top Categories:** Engineering (`710`), Sales & Marketing (`455`), AI & Data (`237`), Cloud & DevOps (`176`), Product & Design (`121`)
+- **Feed Sources:** Live: Greenhouse (`1530`), Live: Ashby (`562`), Live: RemoteOK (`93`), Live: Jobicy (`46`), Live: WorkingNomads (`35`), Live: Arbeitnow (`22`), Live: Himalayas (`20`), Live: Lever (`19`), Live: Remotive (`12`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| WorkWave | Customer Success Specialist | Mid-Level | $65k–$75k | Americas / Canada | 2026-12-11 | [Apply](https://himalayas.app/companies/workwave/jobs/customer-success-specialist?utm_source=api) |
-| Workera | Enterprise Account Executive, EU | Mid-Level | — | EMEA / Europe Only | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/workera/jobs/4763208005) |
-| Workera | Skills Strategy Manager | Senior | — | Worldwide / Anywhere | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/workera/jobs/4759208005) |
-| Wikimedia Foundation | Product Marketing Designer (Contract) | Mid-Level | — | Worldwide / Anywhere | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8472765) |
-| Wikimedia Foundation | Trust & Safety Lead, Product and Community Practice | Senior | — | Worldwide / Anywhere | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8473395) |
-| WEPAYMENTS | Analista de PLD e Compliance Sênior | Senior | — | LATAM Only | 2026-12-11 | [Apply](https://himalayas.app/companies/wepayments/jobs/analista-de-pld-e-compliance-senior?utm_source=api) |
-| Welo Global | Bellatrix: English > Turkish Lyric Translation Reviewer | Mid-Level | $5/hr | Multi-Region Remote | 2026-12-11 | [Apply](https://himalayas.app/companies/welo-global/jobs/bellatrix-english-turkish-lyric-translation-reviewer?utm_source=api) |
-| Weiler Consult GmbH | AI Engineer, Agentic AI (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-11 | [Apply](https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/ai-engineer-agentic-ai-berlin-31383) |
-| Upstart | Software Engineer, Site Reliability | Mid-Level | — | Americas / Canada | 2026-12-11 | [Apply](https://careers.upstart.com/jobs?gh_jid=8223417) |
-| TRM Labs | Senior Software Engineer, Internal Tools & AI Automation | Senior | — | Americas / Canada | 2026-12-11 | [Apply](https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation) |
-| TRM Labs | Customer Success Manager, Public Sector (German Speaking) | Senior | — | EMEA / Europe Only | 2026-12-11 | [Apply](https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking) |
-| TINET | Desarrollador Mobile Android | Mid-Level | — | Multi-Region Remote | 2026-12-11 | [Apply](https://himalayas.app/companies/tinet/jobs/desarrollador-mobile-android?utm_source=api) |
-| Think Academy US | Early Childhood Math Teacher (PT) | Senior | — | Worldwide / Anywhere | 2026-12-11 | [Apply](https://jobicy.com/jobs/168496-early-childhood-math-teacher-pt) |
-| TEACHY Education | Account Manager / Customer Success (m/w/d) \| Psychologie & Bildung \| Teilzeit oder Vollzeit \| remote | Senior | — | Multi-Region Remote | 2026-12-11 | [Apply](https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-teilzeit-oder-vollzeit-remote-berlin-126592) |
-| Talk360 | Senior Voice Routing Specialist | Senior | — | Multi-Region Remote | 2026-12-11 | [Apply](https://www.arbeitnow.nl/jobs/companies/talk360/remote-senior-voice-routing-specialist-amsterdam-35365) |
-| Tailscale | ABM Campaign Manager | Senior | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4750007005) |
-| Tailscale | Billing Engineer | Mid-Level | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4740934005) |
-| Tailscale | Commercial Legal Counsel | Mid-Level | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4735278005) |
-| Tailscale | Community Engagement and Advocacy Manager | Senior | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4751877005) |
-| Tailscale | Customer Account Executive | Mid-Level | — | EMEA / Europe Only | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4756281005) |
-| Tailscale | Customer Reliability Engineer | Mid-Level | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4715148005) |
-| Tailscale | Developer Relations Engineer | Mid-Level | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4754059005) |
-| Tailscale | Director, APAC Go-to-Market | Staff / Principal | — | APAC / India Only | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4726020005) |
-| Tailscale | Director, People Platforms & Operations | Staff / Principal | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4760478005) |
-| Tailscale | Director, Production Engineering | Staff / Principal | — | Americas / Canada | 2026-12-11 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4762896005) |
+| Weiler Consult GmbH | Senior Power BI, Fabric & Datenbank Experte (m/w/d) | Senior | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/senior-power-bi-fabric-datenbank-experte-berlin-269405) |
+| Truelogic | Junior Back-End Engineer - Management Solutions (Mexico) | Entry / Junior | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168603-junior-back-end-engineer-management-solutions-mexico) |
+| Truelogic | Junior Back-End Engineer - Management Solutions (Brazil) | Entry / Junior | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168602-junior-back-end-engineer-management-solutions-brazil) |
+| Truelogic | Talent Sourcer (Design & Creative) - Technology & Creative Network | Staff / Principal | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168601-talent-sourcer-design-creative-technology-creative-network) |
+| Truelogic | Talent Sourcer (Strategy & Consulting) - Technology & Creative Network | Staff / Principal | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168599-talent-sourcer-strategy-consulting-technology-creative-network) |
+| TRM Labs | Customer Success Systems, Revenue Ops | Mid-Level | — | Americas / Canada | 2026-12-12 | [Apply](https://jobicy.com/jobs/168584-customer-success-systems-revenue-ops) |
+| Trading 212 | Internal Audit Manager | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168596-internal-audit-manager) |
+| tbo | Partner Lead Experience | Senior | — | LATAM Only | 2026-12-12 | [Apply](https://himalayas.app/companies/tbo/jobs/partner-lead-experience?utm_source=api) |
+| Sutherland | Network Engineer \| Bulgaria \| Remote \| USA EST or CST working hours | Senior | — | Multi-Region Remote | 2026-12-12 | [Apply](https://himalayas.app/companies/sutherland/jobs/network-engineer-bulgaria-remote-usa-est-or-cst-working-hours?utm_source=api) |
+| Stichting GGZ inGeest | Solution Architect Amsterdam | Mid-Level | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.nl/jobs/companies/stichting-ggz-ingeest/remote-solution-architect-amsterdam-469417) |
+| StackAdapt | Senior Account Executive | Senior | — | APAC / India Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168600-senior-account-executive-20) |
+| StackAdapt | Head of APAC Client Services | Staff / Principal | — | APAC / India Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168598-head-of-apac-client-services-2) |
+| Sonicwall | Solutions Engineer | Mid-Level | — | Worldwide / Anywhere | 2026-12-12 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/sonicwall/remote-solutions-engineer-46525) |
+| ShopFully | Senior Application Security Engineer | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168597-senior-application-security-engineer-7) |
+| SafeLease | Account Manager | Senior | — | Americas / Canada | 2026-12-12 | [Apply](https://jobicy.com/jobs/168646-account-manager-26) |
+| SafeLease | Business Development Representative | Mid-Level | — | Americas / Canada | 2026-12-12 | [Apply](https://jobicy.com/jobs/168639-business-development-representative-31) |
+| RH Partners | Stage – IA générative & création de vidéos d’Activité Physique Adaptée (APA) | Mid-Level | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-stage-ia-generative-creation-de-videos-dactivite-physique-adaptee-apa-bordeaux-298045) |
+| Recare Deutschland GmbH | Site Reliability Engineer (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-site-reliability-engineer-berlin-281565) |
+| RCM Staff LLC | Patient Care Coordinator (athenahealth, Neurology) | Entry / Junior | — | Multi-Region Remote | 2026-12-12 | [Apply](https://himalayas.app/companies/rcm-staff-llc/jobs/patient-care-coordinator-athenahealth-neurology?utm_source=api) |
+| Pigment | Talent Acquisition Manager GTM | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168590-talent-acquisition-manager-gtm) |
+| Pigment | Solution Consultant - Switzerland | Staff / Principal | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168583-solution-consultant-switzerland) |
+| Okta | Senior Manager, Customer Success | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168630-senior-manager-customer-success-4) |
+| Okta | Regional Alliance Manager, Mexico | Senior | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168626-regional-alliance-manager-mexico) |
+| NTConsult | Automação de Testes Pleno | Mid-Level | — | LATAM Only | 2026-12-12 | [Apply](https://himalayas.app/companies/ntconsult/jobs/automacao-de-testes-pleno?utm_source=api) |
+| Newsweek | Director of Technology, Ad Tech | Staff / Principal | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168633-director-of-technology-ad-tech) |
 
-*Showing 25 of 2347 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2339 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
