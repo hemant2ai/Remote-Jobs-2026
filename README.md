@@ -24,12 +24,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 ## 📊 Live Snapshot
 
 <!-- REMOTE_STATS:START -->
-- **Last Synced:** 2026-12-12 (UTC)
-- **Live Remote Openings:** 2339 active remote jobs (481 with salary disclosed • 529 Worldwide / Anywhere)
+- **Last Synced:** 2026-12-13 (UTC)
+- **Live Remote Openings:** 2326 active remote jobs (483 with salary disclosed • 539 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`982`), Mid-Level (`910`), Staff / Principal (`402`), Entry / Junior (`44`), Intern (`1`)
-- **Top Categories:** Engineering (`710`), Sales & Marketing (`455`), AI & Data (`237`), Cloud & DevOps (`176`), Product & Design (`121`)
-- **Feed Sources:** Live: Greenhouse (`1530`), Live: Ashby (`562`), Live: RemoteOK (`93`), Live: Jobicy (`46`), Live: WorkingNomads (`35`), Live: Arbeitnow (`22`), Live: Himalayas (`20`), Live: Lever (`19`), Live: Remotive (`12`)
+- **Seniority Breakdown:** Senior (`979`), Mid-Level (`899`), Staff / Principal (`406`), Entry / Junior (`40`), Intern (`2`)
+- **Top Categories:** Engineering (`719`), Sales & Marketing (`451`), AI & Data (`231`), Cloud & DevOps (`170`), Product & Design (`120`)
+- **Feed Sources:** Live: Greenhouse (`1528`), Live: Ashby (`562`), Live: RemoteOK (`94`), Live: WorkingNomads (`35`), Live: Jobicy (`32`), Live: Arbeitnow (`24`), Live: Himalayas (`20`), Live: Lever (`19`), Live: Remotive (`12`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Weiler Consult GmbH | Senior Power BI, Fabric & Datenbank Experte (m/w/d) | Senior | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/senior-power-bi-fabric-datenbank-experte-berlin-269405) |
-| Truelogic | Junior Back-End Engineer - Management Solutions (Mexico) | Entry / Junior | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168603-junior-back-end-engineer-management-solutions-mexico) |
-| Truelogic | Junior Back-End Engineer - Management Solutions (Brazil) | Entry / Junior | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168602-junior-back-end-engineer-management-solutions-brazil) |
-| Truelogic | Talent Sourcer (Design & Creative) - Technology & Creative Network | Staff / Principal | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168601-talent-sourcer-design-creative-technology-creative-network) |
-| Truelogic | Talent Sourcer (Strategy & Consulting) - Technology & Creative Network | Staff / Principal | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168599-talent-sourcer-strategy-consulting-technology-creative-network) |
-| TRM Labs | Customer Success Systems, Revenue Ops | Mid-Level | — | Americas / Canada | 2026-12-12 | [Apply](https://jobicy.com/jobs/168584-customer-success-systems-revenue-ops) |
-| Trading 212 | Internal Audit Manager | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168596-internal-audit-manager) |
-| tbo | Partner Lead Experience | Senior | — | LATAM Only | 2026-12-12 | [Apply](https://himalayas.app/companies/tbo/jobs/partner-lead-experience?utm_source=api) |
-| Sutherland | Network Engineer \| Bulgaria \| Remote \| USA EST or CST working hours | Senior | — | Multi-Region Remote | 2026-12-12 | [Apply](https://himalayas.app/companies/sutherland/jobs/network-engineer-bulgaria-remote-usa-est-or-cst-working-hours?utm_source=api) |
-| Stichting GGZ inGeest | Solution Architect Amsterdam | Mid-Level | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.nl/jobs/companies/stichting-ggz-ingeest/remote-solution-architect-amsterdam-469417) |
-| StackAdapt | Senior Account Executive | Senior | — | APAC / India Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168600-senior-account-executive-20) |
-| StackAdapt | Head of APAC Client Services | Staff / Principal | — | APAC / India Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168598-head-of-apac-client-services-2) |
-| Sonicwall | Solutions Engineer | Mid-Level | — | Worldwide / Anywhere | 2026-12-12 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/sonicwall/remote-solutions-engineer-46525) |
-| ShopFully | Senior Application Security Engineer | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168597-senior-application-security-engineer-7) |
-| SafeLease | Account Manager | Senior | — | Americas / Canada | 2026-12-12 | [Apply](https://jobicy.com/jobs/168646-account-manager-26) |
-| SafeLease | Business Development Representative | Mid-Level | — | Americas / Canada | 2026-12-12 | [Apply](https://jobicy.com/jobs/168639-business-development-representative-31) |
-| RH Partners | Stage – IA générative & création de vidéos d’Activité Physique Adaptée (APA) | Mid-Level | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.fr/jobs/companies/rh-partners/remote-stage-ia-generative-creation-de-videos-dactivite-physique-adaptee-apa-bordeaux-298045) |
-| Recare Deutschland GmbH | Site Reliability Engineer (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-12 | [Apply](https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-site-reliability-engineer-berlin-281565) |
-| RCM Staff LLC | Patient Care Coordinator (athenahealth, Neurology) | Entry / Junior | — | Multi-Region Remote | 2026-12-12 | [Apply](https://himalayas.app/companies/rcm-staff-llc/jobs/patient-care-coordinator-athenahealth-neurology?utm_source=api) |
-| Pigment | Talent Acquisition Manager GTM | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168590-talent-acquisition-manager-gtm) |
-| Pigment | Solution Consultant - Switzerland | Staff / Principal | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168583-solution-consultant-switzerland) |
-| Okta | Senior Manager, Customer Success | Senior | — | EMEA / Europe Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168630-senior-manager-customer-success-4) |
-| Okta | Regional Alliance Manager, Mexico | Senior | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168626-regional-alliance-manager-mexico) |
-| NTConsult | Automação de Testes Pleno | Mid-Level | — | LATAM Only | 2026-12-12 | [Apply](https://himalayas.app/companies/ntconsult/jobs/automacao-de-testes-pleno?utm_source=api) |
-| Newsweek | Director of Technology, Ad Tech | Staff / Principal | — | LATAM Only | 2026-12-12 | [Apply](https://jobicy.com/jobs/168633-director-of-technology-ad-tech) |
+| Vivenu | (Senior) Sales Manager (d/f/m) – Live Entertainment | Senior | — | Worldwide / Anywhere | 2026-12-13 | [Apply](https://www.arbeitnow.com/jobs/companies/vivenu/remote-senior-sales-manager-live-entertainment-81236) |
+| Vio | Disputes & Chargebacks Manager | Senior | — | Worldwide / Anywhere | 2026-12-13 | [Apply](https://www.arbeitnow.nl/jobs/companies/vio/remote-disputes-chargebacks-manager-379117) |
+| VertiGIS Group | Senior Geospatial Consultant (FME) | Senior | — | Multi-Region Remote | 2026-12-13 | [Apply](https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-senior-geospatial-consultant-fme-cambridge-475456) |
+| Veradigm | AVP Account Executive | Staff / Principal | $163k–$216.3k | Americas / Canada | 2026-12-13 | [Apply](https://himalayas.app/companies/veradigm/jobs/avp-account-executive?utm_source=api) |
+| Updater | VP, Strategic Finance & Business Operations | Staff / Principal | — | Americas / Canada | 2026-12-13 | [Apply](https://jobicy.com/jobs/161695-vp-strategic-finance-business-operations) |
+| Twilio | Staff Software Engineer (L4) | Staff / Principal | — | EMEA / Europe Only | 2026-12-13 | [Apply](https://jobicy.com/jobs/161641-staff-software-engineer-l4) |
+| Superside | Senior Account Manager | Senior | — | LATAM Only | 2026-12-13 | [Apply](https://jobicy.com/jobs/161657-senior-account-manager-2) |
+| Standard Bots | Applications Engineering Manager (West Coast) | Senior | — | Americas / Canada | 2026-12-13 | [Apply](https://jobicy.com/jobs/161607-applications-engineering-manager-west-coast) |
+| Standard Bots | Senior Applications Engineer (West Coast) | Senior | — | Americas / Canada | 2026-12-13 | [Apply](https://jobicy.com/jobs/161605-senior-applications-engineer-west-coast) |
+| Spines | AI Video Trailer Creator / Multimedia Content Specialist | Mid-Level | — | LATAM Only | 2026-12-13 | [Apply](https://himalayas.app/companies/spines/jobs/ai-video-trailer-creator-multimedia-content-specialist?utm_source=api) |
+| Softtek | Prod Func Cons SAP Finance & Control Ma | Senior | — | APAC / India Only | 2026-12-13 | [Apply](https://himalayas.app/companies/softtek/jobs/prod-func-cons-sap-finance-control-ma?utm_source=api) |
+| Sayari | Field Intelligence Analyst (Remote, UAE) | Mid-Level | — | Multi-Region Remote | 2026-12-13 | [Apply](https://jobicy.com/jobs/161636-field-intelligence-analyst-remote-uae) |
+| Satellite Office | GK POS Developer | Mid-Level | PHP 300k–PHP 400k | Multi-Region Remote | 2026-12-13 | [Apply](https://himalayas.app/companies/satellite-office/jobs/gk-pos-developer?utm_source=api) |
+| Sakinatou Agency | Independent Business Development Partner | Mid-Level | — | Multi-Region Remote | 2026-12-13 | [Apply](https://www.arbeitnow.ch/jobs/companies/sakinatou-agency/independent-business-development-partner-zurich-344958) |
+| Relevate Health | Director, Marketing Operations | Staff / Principal | — | Americas / Canada | 2026-12-13 | [Apply](https://himalayas.app/companies/relevate-health/jobs/director-marketing-operations?utm_source=api) |
+| Qventus | Director, Client Success | Staff / Principal | — | Americas / Canada | 2026-12-13 | [Apply](https://jobicy.com/jobs/161701-director-client-success) |
+| Pylon | Technical Oversight - Post Closing | Mid-Level | — | Americas / Canada | 2026-12-13 | [Apply](https://jobicy.com/jobs/161700-technical-oversight-post-closing) |
+| Prosegur | Desarrollador de Soluciones Digitales 2 - Desarrollador de Soluciones Digitales | Entry / Junior | — | Multi-Region Remote | 2026-12-13 | [Apply](https://himalayas.app/companies/prosegur/jobs/desarrollador-de-soluciones-digitales-2-desarrollador-de-soluciones-digitales?utm_source=api) |
+| Prosci | Senior Specialist, Cloud Engineer - Canada | Senior | CA$100k–CA$120k | Americas / Canada | 2026-12-13 | [Apply](https://himalayas.app/companies/prosci/jobs/senior-specialist-cloud-engineer-canada?utm_source=api) |
+| Particle41 | JD Edwards Data & ERP Consultant | Senior | — | LATAM Only | 2026-12-13 | [Apply](https://jobicy.com/jobs/161620-jd-edwards-data-erp-consultant) |
+| Particle41 | Lead DevOps Engineer | Senior | — | Americas / Canada | 2026-12-13 | [Apply](https://jobicy.com/jobs/161625-lead-devops-engineer) |
+| Pack.com | Marketing Operations & CRM Specialist | Mid-Level | — | LATAM Only | 2026-12-13 | [Apply](https://himalayas.app/companies/pack-com/jobs/marketing-operations-crm-specialist?utm_source=api) |
+| OutSystems | Senior Solution Architect | Senior | — | LATAM Only | 2026-12-13 | [Apply](https://himalayas.app/companies/outsystems/jobs/senior-solution-architect-4357239646?utm_source=api) |
+| On City | On City selecciona Desarrollador RPA | Mid-Level | — | LATAM Only | 2026-12-13 | [Apply](https://himalayas.app/companies/on-city/jobs/on-city-selecciona-desarrollador-rpa?utm_source=api) |
+| Neros Technologies | Field Instructor | Senior | — | Americas / Canada | 2026-12-13 | [Apply](https://jobicy.com/jobs/161661-field-instructor) |
 
-*Showing 25 of 2339 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2326 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
