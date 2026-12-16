@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-16 (UTC)
-- **Live Remote Openings:** 2327 active remote jobs (467 with salary disclosed • 526 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`977`), Mid-Level (`906`), Staff / Principal (`400`), Entry / Junior (`40`), Intern (`4`)
-- **Top Categories:** Engineering (`711`), Sales & Marketing (`460`), AI & Data (`226`), Cloud & DevOps (`163`), Product & Design (`124`)
-- **Feed Sources:** Live: Greenhouse (`1519`), Live: Ashby (`560`), Live: RemoteOK (`90`), Live: Jobicy (`49`), Live: WorkingNomads (`41`), Live: Himalayas (`20`), Live: Arbeitnow (`19`), Live: Lever (`18`), Live: Remotive (`11`)
+- **Live Remote Openings:** 2314 active remote jobs (463 with salary disclosed • 515 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (50 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`980`), Mid-Level (`899`), Staff / Principal (`393`), Entry / Junior (`39`), Intern (`3`)
+- **Top Categories:** Engineering (`702`), Sales & Marketing (`460`), AI & Data (`225`), Cloud & DevOps (`160`), Product & Design (`123`)
+- **Feed Sources:** Live: Greenhouse (`1522`), Live: Ashby (`557`), Live: RemoteOK (`92`), Live: Jobicy (`44`), Live: WorkingNomads (`40`), Live: Himalayas (`20`), Live: Arbeitnow (`16`), Live: Remotive (`12`), Live: Lever (`11`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Zscaler | Commercial Account Executive | Staff / Principal | — | Multi-Region Remote | 2026-12-16 | [Apply](https://jobicy.com/jobs/162480-commercial-account-executive-9) |
-| Zscaler | Account Executive, Enterprise | Staff / Principal | — | Multi-Region Remote | 2026-12-16 | [Apply](https://jobicy.com/jobs/162478-account-executive-enterprise-5) |
-| water IT Security GmbH | Security Analyst 2nd Lvl (m/w/d) | Mid-Level | — | Multi-Region Remote | 2026-12-16 | [Apply](https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api) |
+| Versapay | Customer Success Manager, Digital (Payments) | Senior | CA$80k–CA$100k | Americas / Canada | 2026-12-16 | [Apply](https://himalayas.app/companies/versapay/jobs/customer-success-manager-digital-payments-6259924918?utm_source=api) |
 | VDK Groep B.V. | Teamleider Werktuigbouwkundige Installaties | Mid-Level | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/remote-teamleider-werktuigbouwkundige-installaties-barneveld-384081) |
-| TransPerfect | SEO Specialist | Mid-Level | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.arbeitnow.com/jobs/companies/transperfect/remote-seo-specialist-berlin-145852) |
-| Tether Operations Limited | Head of AI Expansion | Staff / Principal | — | Multi-Region Remote | 2026-12-16 | [Apply](https://himalayas.app/companies/tether-operations-limited/jobs/head-of-ai-expansion?utm_source=api) |
-| Temporal Technologies | Staff Developer Advocate, Enterprise - EMEA | Staff / Principal | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea) |
-| Temporal Technologies | Senior Account Executive, New Logo | Senior | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/162479-senior-account-executive-new-logo) |
-| Temporal Technologies | Senior Account Executive, New Logo (France) | Senior | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/162477-senior-account-executive-new-logo-france) |
-| Temporal Technologies | Business Development Representative, EMEA | Senior | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/162485-business-development-representative-emea-2) |
-| Tekmetric | Customer Results Manager II | Senior | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/169265-customer-results-manager-ii-2) |
-| Sun Coast Sciences | Protocol Review Specialist | Mid-Level | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.workingnomads.com/job/go/2101778/) |
-| Sun Coast Sciences | Appointment Setting Representative | Mid-Level | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.workingnomads.com/job/go/2101776/) |
-| Sun Coast Sciences | Phone Sales Recovery Agent | Mid-Level | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.workingnomads.com/job/go/2101774/) |
-| StackAdapt | Account Executive - Southwest | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/169264-account-executive-southwest-2) |
-| StackAdapt | Account Executive - New York | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/169259-account-executive-new-york) |
-| SPIRIT/21 | Lead Sales Development (w/m/d) - intern | Intern | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://himalayas.app/companies/spirit-21/jobs/lead-sales-development-w-m-d-intern?utm_source=api) |
-| Smartsheet | Engineering Manager, Dashboards | Senior | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/162422-engineering-manager-dashboards) |
-| Smartling | Solution Consultant | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/162468-solution-consultant) |
-| SB Energy | Senior Manager, Contracts - Data Center | Senior | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/162475-senior-manager-contracts-data-center) |
-| Sapio Sciences | Engineering Manager, Customer Support | Senior | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/169263-engineering-manager-customer-support) |
-| Sapio Sciences | Director, Field Marketing | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://jobicy.com/jobs/169258-director-field-marketing-2) |
-| resonads GmbH | Direct Response Copywriter - Vollzeit (m/w/d) | Entry / Junior | €4k | EMEA / Europe Only | 2026-12-16 | [Apply](https://himalayas.app/companies/resonads-gmbh/jobs/direct-response-copywriter-vollzeit-m-w-d?utm_source=api) |
-| resonads GmbH | Performance-Marketing Manager - Vollzeit (m/w/d) | Senior | €4k | EMEA / Europe Only | 2026-12-16 | [Apply](https://himalayas.app/companies/resonads-gmbh/jobs/performance-marketing-manager-vollzeit-m-w-d?utm_source=api) |
-| resonads GmbH | Paid Social Manager - Vollzeit (m/w/d) | Senior | €4k | EMEA / Europe Only | 2026-12-16 | [Apply](https://himalayas.app/companies/resonads-gmbh/jobs/paid-social-manager-vollzeit-m-w-d?utm_source=api) |
+| Twtspain | Analista Programador/a Java - 100% Remoto (España) | Mid-Level | €22k–€24k | EMEA / Europe Only | 2026-12-16 | [Apply](https://himalayas.app/companies/twtspain/jobs/analista-programador-a-java-100-remoto-espana?utm_source=api) |
+| Tenable | Territory Account Manager - Enterprise | Senior | — | LATAM Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/169471-territory-account-manager-enterprise) |
+| Tenable | Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo | Senior | — | LATAM Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/169466-technical-support-engineer-bilingual-english-portuguese-brasil-sao-paulo) |
+| Tenable | Channel Account Manager | Senior | — | Multi-Region Remote | 2026-12-16 | [Apply](https://jobicy.com/jobs/169457-channel-account-manager-7) |
+| TEACHY Education | Account Manager / Customer Success (m/w/d) \| Psychologie & Bildung \| Vollzeit \| remote | Senior | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871) |
+| Tailscale | ABM Campaign Manager | Senior | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4750008005) |
+| Tailscale | Billing Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4740934005) |
+| Tailscale | Commercial Legal Counsel | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4735278005) |
+| Tailscale | Community Engagement and Advocacy Manager | Senior | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4751829005) |
+| Tailscale | Customer Account Executive | Mid-Level | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4756281005) |
+| Tailscale | Customer Reliability Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4715160005) |
+| Tailscale | Developer Relations Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4754059005) |
+| Tailscale | Director, APAC Go-to-Market | Staff / Principal | — | APAC / India Only | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4726020005) |
+| Tailscale | Director, People Platforms & Operations | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4760478005) |
+| Tailscale | Director, Production Engineering | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4762896005) |
+| Tailscale | Director, Revenue Enablement | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4756274005) |
+| Tailscale | Documentation Platform Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4750594005) |
+| Tailscale | Enterprise Account Executive | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4738677005) |
+| Tailscale | Forward Deployed Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4724897005) |
+| Tailscale | Global Benefits Specialist | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761034005) |
+| Tailscale | GTM Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761527005) |
+| Tailscale | Head of Communications | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4746913005) |
+| Tailscale | Head of Legal | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4735072005) |
 
-*Showing 25 of 2327 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2314 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
