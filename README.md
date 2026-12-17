@@ -24,12 +24,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 ## 📊 Live Snapshot
 
 <!-- REMOTE_STATS:START -->
-- **Last Synced:** 2026-12-16 (UTC)
-- **Live Remote Openings:** 2314 active remote jobs (463 with salary disclosed • 515 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (50 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`980`), Mid-Level (`899`), Staff / Principal (`393`), Entry / Junior (`39`), Intern (`3`)
-- **Top Categories:** Engineering (`702`), Sales & Marketing (`460`), AI & Data (`225`), Cloud & DevOps (`160`), Product & Design (`123`)
-- **Feed Sources:** Live: Greenhouse (`1522`), Live: Ashby (`557`), Live: RemoteOK (`92`), Live: Jobicy (`44`), Live: WorkingNomads (`40`), Live: Himalayas (`20`), Live: Arbeitnow (`16`), Live: Remotive (`12`), Live: Lever (`11`)
+- **Last Synced:** 2026-12-17 (UTC)
+- **Live Remote Openings:** 2321 active remote jobs (462 with salary disclosed • 510 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`986`), Mid-Level (`893`), Staff / Principal (`398`), Entry / Junior (`41`), Intern (`3`)
+- **Top Categories:** Engineering (`695`), Sales & Marketing (`463`), AI & Data (`232`), Cloud & DevOps (`158`), Product & Design (`126`)
+- **Feed Sources:** Live: Greenhouse (`1528`), Live: Ashby (`555`), Live: RemoteOK (`92`), Live: Jobicy (`44`), Live: WorkingNomads (`40`), Live: Himalayas (`19`), Live: Lever (`18`), Live: Arbeitnow (`13`), Live: Remotive (`12`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Versapay | Customer Success Manager, Digital (Payments) | Senior | CA$80k–CA$100k | Americas / Canada | 2026-12-16 | [Apply](https://himalayas.app/companies/versapay/jobs/customer-success-manager-digital-payments-6259924918?utm_source=api) |
-| VDK Groep B.V. | Teamleider Werktuigbouwkundige Installaties | Mid-Level | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.arbeitnow.nl/jobs/companies/vdk-groep-bv/remote-teamleider-werktuigbouwkundige-installaties-barneveld-384081) |
-| Twtspain | Analista Programador/a Java - 100% Remoto (España) | Mid-Level | €22k–€24k | EMEA / Europe Only | 2026-12-16 | [Apply](https://himalayas.app/companies/twtspain/jobs/analista-programador-a-java-100-remoto-espana?utm_source=api) |
-| Tenable | Territory Account Manager - Enterprise | Senior | — | LATAM Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/169471-territory-account-manager-enterprise) |
-| Tenable | Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo | Senior | — | LATAM Only | 2026-12-16 | [Apply](https://jobicy.com/jobs/169466-technical-support-engineer-bilingual-english-portuguese-brasil-sao-paulo) |
-| Tenable | Channel Account Manager | Senior | — | Multi-Region Remote | 2026-12-16 | [Apply](https://jobicy.com/jobs/169457-channel-account-manager-7) |
-| TEACHY Education | Account Manager / Customer Success (m/w/d) \| Psychologie & Bildung \| Vollzeit \| remote | Senior | — | Multi-Region Remote | 2026-12-16 | [Apply](https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871) |
-| Tailscale | ABM Campaign Manager | Senior | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4750008005) |
-| Tailscale | Billing Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4740934005) |
-| Tailscale | Commercial Legal Counsel | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4735278005) |
-| Tailscale | Community Engagement and Advocacy Manager | Senior | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4751829005) |
-| Tailscale | Customer Account Executive | Mid-Level | — | EMEA / Europe Only | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4756281005) |
-| Tailscale | Customer Reliability Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4715160005) |
-| Tailscale | Developer Relations Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4754059005) |
-| Tailscale | Director, APAC Go-to-Market | Staff / Principal | — | APAC / India Only | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4726020005) |
-| Tailscale | Director, People Platforms & Operations | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4760478005) |
-| Tailscale | Director, Production Engineering | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4762896005) |
-| Tailscale | Director, Revenue Enablement | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4756274005) |
-| Tailscale | Documentation Platform Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4750594005) |
-| Tailscale | Enterprise Account Executive | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4738677005) |
-| Tailscale | Forward Deployed Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4724897005) |
-| Tailscale | Global Benefits Specialist | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761034005) |
-| Tailscale | GTM Engineer | Mid-Level | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4761527005) |
-| Tailscale | Head of Communications | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4746913005) |
-| Tailscale | Head of Legal | Staff / Principal | — | Americas / Canada | 2026-12-16 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4735072005) |
+| Washington University in St. Louis | Grants Specialist II (Financial Team) - Financial Services | Mid-Level | $53.1k–$90.6k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/washu/jobs/grants-specialist-ii-financial-team-financial-services?utm_source=api) |
+| Terac | Advanced STEM Experts (PhD Level): Scientific Reasoning For AI Training | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/terac/jobs/advanced-stem-experts-phd-level-scientific-reasoning-for-ai-training?utm_source=api) |
+| Scale Virtually | AI Implementation & Client Support Specialist | Mid-Level | — | Multi-Region Remote | 2026-12-17 | [Apply](https://himalayas.app/companies/scale-virtually/jobs/ai-implementation-client-support-specialist?utm_source=api) |
+| Partner Service SAC | ¡Trabaja desde casa con Claro!/AM/ Full time / Semi Full/ Asesor de Atención al | Entry / Junior | PEN 1.2k–PEN 1.5k | Multi-Region Remote | 2026-12-17 | [Apply](https://himalayas.app/companies/partner-service-sac/jobs/trabaja-desde-casa-con-claro-am-full-time-semi-full-asesor-de-atencion-al?utm_source=api) |
+| Pager Health | Senior Recruiter | Senior | $130k–$140k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/pager-health/jobs/senior-recruiter?utm_source=api) |
+| Outcess | Clinical Research Analyst | Mid-Level | — | Multi-Region Remote | 2026-12-17 | [Apply](https://himalayas.app/companies/outcess/jobs/clinical-research-analyst?utm_source=api) |
+| Newsweek | QA Engineer | Mid-Level | — | APAC / India Only | 2026-12-17 | [Apply](https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api) |
+| Nango | Developer Relations (Founding) | Senior | $150k–$220k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/nango/jobs/developer-relations-founding-4872058637?utm_source=api) |
+| Makersite GmbH | Senior Python Backend Engineer (m/f/x) | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738) |
+| M-KOPA | Lead Security Engineer | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://himalayas.app/companies/m-kopa/jobs/lead-security-engineer-7073883780?utm_source=api) |
+| LeTueLezioni | Insegnante per Dare Lezioni Private - Liceo Scientifico | Entry / Junior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://himalayas.app/companies/letuelezioni/jobs/insegnante-per-dare-lezioni-private-liceo-scientifico-139022838?utm_source=api) |
+| Kong | Staff Solutions Engineer, UK (AI Connectivity) | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://himalayas.app/companies/kong/jobs/staff-solutions-engineer-uk-ai-connectivity?utm_source=api) |
+| Jerry | Senior Conversion Copywriter, Growth | Senior | $120k–$165k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/jerry/jobs/senior-conversion-copywriter-growth-9523384719?utm_source=api) |
+| Jerry | Senior Associate, Business Operations (growth-stage startup) | Entry / Junior | $140k–$160k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/jerry/jobs/senior-associate-business-operations-growth-stage-startup-1416111250?utm_source=api) |
+| Humana | Associate Director, Quality Engineering | Entry / Junior | $142.3k–$195.7k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/humana/jobs/associate-director-quality-engineering?utm_source=api) |
+| Hilobyaktiia | Machine Learning Engineer (m/f/d) | Mid-Level | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102) |
+| Dojo Five | Staff Electrical Engineer \| 1099 Independent Contractor | Staff / Principal | — | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/dojo-five/jobs/staff-electrical-engineer-1099-independent-contractor?utm_source=api) |
+| Distribusion Technologies | Engineering Manager, Infrastructure & Operations (all genders) | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616) |
+| Distribusion Technologies | Senior Application Security Engineer (all genders) | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780) |
+| Distribusion Technologies | Lead Technical Product Manager, Rail Integrations (all genders) | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-lead-technical-product-manager-rail-integrations-all-genders-berlin-466274) |
+| Davidson Hospitality Group | Remote Reservations Agent | Mid-Level | — | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/davidson-hospitality-group/jobs/remote-reservations-agent?utm_source=api) |
+| Clera | Senior Account Executive | Senior | $140k–$200k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/clera/jobs/senior-account-executive?utm_source=api) |
+| Bjak | Engineering Manager - AI Payments App | Senior | — | APAC / India Only | 2026-12-17 | [Apply](https://himalayas.app/companies/bjak/jobs/engineering-manager-ai-payments-app-9014707583?utm_source=api) |
+| Auraport UG | Recruiter (m/w/d) für die Eisenbahn gesucht! | Mid-Level | — | Multi-Region Remote | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/auraport-ug/recruiter-fur-die-eisenbahn-gesucht-berlin-498087) |
+| Allara Health | 1099 Telehealth Internal/Family Medicine MD/DO \| Flexible Schedule | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/allara-health/jobs/1099-telehealth-internal-family-medicine-md-do-flexible-schedule?utm_source=api) |
 
-*Showing 25 of 2314 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2321 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
