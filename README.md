@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-17 (UTC)
-- **Live Remote Openings:** 2329 active remote jobs (463 with salary disclosed • 511 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`982`), Mid-Level (`897`), Staff / Principal (`404`), Entry / Junior (`43`), Intern (`3`)
-- **Top Categories:** Engineering (`710`), Sales & Marketing (`473`), AI & Data (`228`), Cloud & DevOps (`153`), Product & Design (`128`)
-- **Feed Sources:** Live: Greenhouse (`1529`), Live: Ashby (`554`), Live: RemoteOK (`93`), Live: Jobicy (`49`), Live: WorkingNomads (`41`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Arbeitnow (`13`), Live: Remotive (`12`)
+- **Live Remote Openings:** 2328 active remote jobs (463 with salary disclosed • 508 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (50 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`990`), Mid-Level (`896`), Staff / Principal (`396`), Entry / Junior (`41`), Intern (`5`)
+- **Top Categories:** Engineering (`706`), Sales & Marketing (`471`), AI & Data (`228`), Cloud & DevOps (`154`), Product & Design (`128`)
+- **Feed Sources:** Live: Greenhouse (`1525`), Live: Ashby (`553`), Live: RemoteOK (`93`), Live: Jobicy (`49`), Live: WorkingNomads (`41`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Arbeitnow (`17`), Live: Remotive (`12`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Zscaler | Senior Sales Engineer - Italy | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://jobicy.com/jobs/162586-senior-sales-engineer-italy) |
-| Zscaler | Senior Sales Engineer - Germany | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162584-senior-sales-engineer-germany) |
-| Zscaler | Staff Backend Developer - Threat Intelligence | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162597-staff-backend-developer-threat-intelligence) |
-| Zscaler | Senior Sales Engineer - UK | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162592-senior-sales-engineer-uk) |
-| Zscaler | Senior Sales Engineer, Public Sector - Germany | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162590-senior-sales-engineer-public-sector-germany) |
+| Zscaler | Senior Technical Writer | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://jobicy.com/jobs/169651-senior-technical-writer-3) |
+| Zscaler | Sales Account Executive -Public Sector | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169648-sales-account-executive-public-sector-2) |
 | YNAB | Relentlessly Curious Payments Operations Specialist | Mid-Level | — | Americas / Canada | 2026-12-17 | [Apply](https://www.workingnomads.com/job/go/2104337/) |
-| World Bicycle Relief | Grant Accounting Manager | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://himalayas.app/companies/world-bicycle-relief/jobs/grant-accounting-manager?utm_source=api) |
-| VosCours | Copy of Professeur de Maths - Enseignant cours particuliers | Mid-Level | €12–€28/hr | EMEA / Europe Only | 2026-12-17 | [Apply](https://himalayas.app/companies/voscours/jobs/copy-of-professeur-de-maths-enseignant-cours-particuliers?utm_source=api) |
-| Vital Virtuals LLC | MEDICAL VIRTUAL ASSISTANT | Mid-Level | $5–$6/hr | Multi-Region Remote | 2026-12-17 | [Apply](https://himalayas.app/companies/vital-virtuals-llc/jobs/medical-virtual-assistant?utm_source=api) |
-| Vantage | Senior Engineer, AI & Data Platform | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform) |
-| Vality One Recruitment GmbH | Technical Sales Manager – Composites (gn) (gn) | Senior | — | Multi-Region Remote | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/vality-one-recruitment-gmbh/technical-sales-manager-composites-gn-gn-munich-175115) |
-| Valdera | Customer Success Manager (North America) | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/169516-customer-success-manager-north-america-2) |
-| UpCodes | Senior Sales Development Representative | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/162671-senior-sales-development-representative) |
-| Unison | Salesforce Administrator | Mid-Level | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/169515-salesforce-administrator-4) |
-| Truelogic | Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR) | Senior | — | LATAM Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr) |
-| TokPortal | Freelance TikTok Account Setup Assistant | Entry / Junior | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/169508-freelance-tiktok-account-setup-assistant) |
-| Temporal Technologies | Senior Account Executive, Growth | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162696-senior-account-executive-growth) |
-| Temporal Technologies | Manager, Developer Advocacy (EMEA) | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162709-manager-developer-advocacy-emea) |
-| Temporal Technologies | Sales Director, Commercial | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162706-sales-director-commercial) |
-| Temporal Technologies | Staff Product Manager, Self-Hosted and Connected Temporal | Staff / Principal | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/162622-staff-product-manager-self-hosted-and-connected-temporal) |
-| Temporal Technologies | Account Executive, Commercial New Logo | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162616-account-executive-commercial-new-logo) |
-| Tekmetric | Director of Talent Development | Staff / Principal | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/169518-director-of-talent-development) |
-| StackAdapt | VP, Sales EMEA | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/162715-vp-sales-emea) |
-| Social Influence LLC | Sales Executive | Staff / Principal | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/162621-sales-executive) |
-| Rimini Street, Inc | Sr. Solution Engineer, AMS | Senior | — | APAC / India Only | 2026-12-17 | [Apply](https://himalayas.app/companies/rimini-street-inc/jobs/sr-solution-engineer-ams-5290536730?utm_source=api) |
+| Wikimedia Foundation | Trust & Safety Lead, Product and Community Practice | Senior | — | Worldwide / Anywhere | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8473395) |
+| Welo Global | Artemis AI Data Rater - English (Canada) | Entry / Junior | $4/hr | APAC / India Only | 2026-12-17 | [Apply](https://himalayas.app/companies/welo-global/jobs/artemis-ai-data-rater-english-canada?utm_source=api) |
+| Vercel | Majors Account Executive, DACH | Mid-Level | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/vercel/jobs/5848322004) |
+| VC Lab | Agentic Growth & Conversion Specialist | Mid-Level | $60k–$130k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/vc-lab/jobs/agentic-growth-conversion-specialist?utm_source=api) |
+| Upstart | Capital Management & Stress Testing Manager | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://careers.upstart.com/jobs?gh_jid=8498995) |
+| Toast | Customer Care Tax Expert | Mid-Level | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/169629-customer-care-tax-expert-2) |
+| Toast | Bilingual Strategic Cuisines Inside Account Executive (Mandarin) | Staff / Principal | — | Americas / Canada | 2026-12-17 | [Apply](https://jobicy.com/jobs/169622-bilingual-strategic-cuisines-inside-account-executive-mandarin-3) |
+| Tailscale | Sales Development Representative (Outbound) | Mid-Level | — | Worldwide / Anywhere | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4717966005) |
+| Tailscale | Senior Forward-Deployed Engineer, Digital & AI Sovereignty | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://job-boards.greenhouse.io/tailscale/jobs/4763147005) |
+| Strongpoint Partners | Retirement Plan Administrator, (HSR) | Mid-Level | $60k–$70k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/strongpoint-partners/jobs/retirement-plan-administrator-hsr?utm_source=api) |
+| Stripe | AI Transformation Lead, Marketing | Senior | — | Americas / Canada | 2026-12-17 | [Apply](https://stripe.com/jobs/search?gh_jid=8499408) |
+| Stripe | Backend Engineer, Developer & End-user Experience Platform | Mid-Level | — | Americas / Canada | 2026-12-17 | [Apply](https://stripe.com/jobs/search?gh_jid=7292520) |
+| SPLICE | Data Engineer II (Remote US) | Mid-Level | $95k–$118.7k | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/splicehere/jobs/data-engineer-ii-remote-us?utm_source=api) |
+| SoSafe | Head of Customer Marketing | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169644-head-of-customer-marketing-2) |
+| Sonatus | Senior Pre-Sales Engineer | Senior | — | APAC / India Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169635-senior-pre-sales-engineer) |
+| Software Mind | [8AB] Full Stack Developer (.NET + Vue3) | Mid-Level | — | LATAM Only | 2026-12-17 | [Apply](https://himalayas.app/companies/software-mind/jobs/8ab-full-stack-developer-net-vue3?utm_source=api) |
+| Searoutes | Product Engineer (Web) | Mid-Level | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248) |
+| SCAN | Revenue Accounting Specialist - SCAN Temp | Mid-Level | $44–$76/hr | Americas / Canada | 2026-12-17 | [Apply](https://himalayas.app/companies/scan/jobs/revenue-accounting-specialist-scan-temp?utm_source=api) |
+| Samsara | Staff Software Engineer, Cloud Platform | Staff / Principal | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169660-staff-software-engineer-cloud-platform) |
+| Samsara | Sr. Product Marketing Manager | Senior | — | LATAM Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169659-sr-product-marketing-manager-2) |
+| Samsara | Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B) | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169658-senior-software-engineer-agentic-customer-platform-poland-remote-b2b-3) |
+| Samsara | Senior Security Engineer - Enterprise Security | Senior | — | EMEA / Europe Only | 2026-12-17 | [Apply](https://jobicy.com/jobs/169657-senior-security-engineer-enterprise-security-2) |
 
-*Showing 25 of 2329 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2328 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
