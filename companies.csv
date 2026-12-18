@@ -1,7 +1,7 @@
 Company,Category,ATS Source,Open Remote Roles,Career Link
 Cloudflare,Cloud & Security,Greenhouse,92,https://www.cloudflare.com/careers/jobs/
 Atlassian,Collaboration & DevTools,Manual,0,https://www.atlassian.com/company/careers
-GitLab,DevSecOps (Remote-First),Greenhouse,214,https://about.gitlab.com/jobs/
+GitLab,DevSecOps (Remote-First),Greenhouse,215,https://about.gitlab.com/jobs/
 Docker,Containers & DevTools,Ashby,28,https://www.docker.com/career-openings/
 Shopify,E-Commerce Platform,Manual,0,https://www.shopify.com/careers
 Upwork,Freelance Marketplace,Greenhouse,3,https://www.upwork.com/careers/jobs/explore
@@ -56,10 +56,10 @@ Quantum,Data Storage & AI Infrastructure,Ashby,0,https://jobs.ashbyhq.com/quantu
 Angel One,Fintech & Trading (India),Manual,0,https://www.angelone.in/careers
 Elastic,Search & Observability,Greenhouse,185,https://boards.greenhouse.io/elastic
 Netlify,Web Cloud Platform,Greenhouse,3,https://boards.greenhouse.io/netlify
-Tailscale,Networking & Security,Greenhouse,49,https://boards.greenhouse.io/tailscale
+Tailscale,Networking & Security,Greenhouse,45,https://boards.greenhouse.io/tailscale
 Mozilla,Open Web & AI,Greenhouse,44,https://boards.greenhouse.io/mozilla
-Wikimedia Foundation,Open Knowledge,Greenhouse,15,https://boards.greenhouse.io/wikimedia
-Fivetran,Data Pipelines,Greenhouse,24,https://boards.greenhouse.io/fivetran
+Wikimedia Foundation,Open Knowledge,Greenhouse,14,https://boards.greenhouse.io/wikimedia
+Fivetran,Data Pipelines,Greenhouse,25,https://boards.greenhouse.io/fivetran
 MongoDB,Databases / Cloud,Greenhouse,0,https://boards.greenhouse.io/mongodb
 Datadog,Cloud Monitoring,Greenhouse,51,https://boards.greenhouse.io/datadog
 Block,Fintech / Payments,Greenhouse,1,https://boards.greenhouse.io/block
@@ -75,10 +75,10 @@ Palantir,Enterprise Data & AI,Lever,0,https://jobs.lever.co/palantir
 Spotify,Consumer Tech / Audio,Lever,0,https://jobs.lever.co/spotify
 Zoox,Autonomous Vehicles,Lever,0,https://jobs.lever.co/zoox
 Wealthfront,Fintech,Lever,7,https://jobs.lever.co/wealthfront
-PostHog,Open Source Analytics,Ashby,7,https://posthog.com/careers
+PostHog,Open Source Analytics,Ashby,5,https://posthog.com/careers
 Supabase,Open Source Backend,Ashby,80,https://jobs.ashbyhq.com/supabase
 Linear,Developer Tools,Ashby,21,https://jobs.ashbyhq.com/linear
-Ashby,Recruiting SaaS,Ashby,57,https://jobs.ashbyhq.com/ashby
+Ashby,Recruiting SaaS,Ashby,55,https://jobs.ashbyhq.com/ashby
 Render,Cloud Hosting,Ashby,39,https://jobs.ashbyhq.com/render
 Vanta,Security Compliance,Ashby,17,https://jobs.ashbyhq.com/vanta
 Cursor,AI Developer Tools,Ashby,0,https://cursor.com/careers

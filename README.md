@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-18 (UTC)
-- **Live Remote Openings:** 2326 active remote jobs (467 with salary disclosed • 513 Worldwide / Anywhere)
+- **Live Remote Openings:** 2298 active remote jobs (455 with salary disclosed • 510 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`990`), Mid-Level (`892`), Staff / Principal (`399`), Entry / Junior (`42`), Intern (`3`)
-- **Top Categories:** Engineering (`696`), Sales & Marketing (`476`), AI & Data (`228`), Cloud & DevOps (`158`), Product & Design (`126`)
-- **Feed Sources:** Live: Greenhouse (`1525`), Live: Ashby (`551`), Live: RemoteOK (`92`), Live: Jobicy (`49`), Live: WorkingNomads (`41`), Live: Himalayas (`20`), Live: Arbeitnow (`18`), Live: Lever (`18`), Live: Remotive (`12`)
+- **Seniority Breakdown:** Senior (`973`), Mid-Level (`888`), Staff / Principal (`392`), Entry / Junior (`42`), Intern (`3`)
+- **Top Categories:** Engineering (`687`), Sales & Marketing (`470`), AI & Data (`220`), Cloud & DevOps (`153`), Product & Design (`127`)
+- **Feed Sources:** Live: Greenhouse (`1521`), Live: Ashby (`547`), Live: RemoteOK (`92`), Live: Jobicy (`40`), Live: WorkingNomads (`40`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Remotive (`13`), Live: Arbeitnow (`7`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Zocks | Principal Content Marketer | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169749-principal-content-marketer) |
+| Zocks | Enterprise Account Executive | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169745-enterprise-account-executive-57) |
+| Voltera Power | Design Manager (EV Infrastructure) | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169702-design-manager-ev-infrastructure) |
+| Vestis | Director, Digital Marketing | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/vestis/jobs/director-digital-marketing-9980512035?utm_source=api) |
+| Verse | Customer Success Manager | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169743-customer-success-manager-11) |
+| Veeam Software | Sovereign Cloud Manager | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169729-sovereign-cloud-manager) |
+| Veeam Software | Senior Account Executive, Commercial Accounts | Senior | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169726-senior-account-executive-commercial-accounts) |
+| Veeam Software | Director, Public Sector – UK&I | Staff / Principal | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169724-director-public-sector-uk-i) |
 | Vanta | Founding Mid Market Account Executive, Canada | Mid-Level | CA$286k–CA$336k | Americas / Canada | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/vanta/7ac110f0-8f6d-4edb-81ad-e0f8530326b2) |
-| Trimble | Business Development Manager - Mid-Market | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://himalayas.app/companies/trimble/jobs/business-development-manager-mid-market?utm_source=api) |
+| Vanilla Technologies | Senior Product Manager | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169747-senior-product-manager-25) |
+| Upwork | Executive Assistant to Chief Operating and Legal Officer | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/upwork/jobs/8221084003) |
 | Theknotworldwide | Account Executive New Business, French Market (based in Barcelona) | Mid-Level | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://www.arbeitnow.fr/jobs/companies/theknotworldwide/remote-account-executive-new-business-french-market-based-in-barcelona-288298) |
-| Swarmaero | Technical Program Manager, Software | Senior | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170) |
-| Perle | Language Lead - German (Bosnia) | Senior | — | Multi-Region Remote | 2026-12-18 | [Apply](https://himalayas.app/companies/perle/jobs/language-lead-german-bosnia?utm_source=api) |
-| Otsuka Pharmaceutical | Vice President, Global Clinical Development, NIR | Staff / Principal | $250k–$388.1k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/otsuka-pharmaceutical/jobs/vice-president-global-clinical-development-nir?utm_source=api) |
-| Legion Health | Staff Psychiatrist (MD or DO) — Remote \| Telehealth \| Full-Time or Part-Time \| W | Staff / Principal | $300k–$500k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/legion-health/jobs/staff-psychiatrist-md-or-do-remote-telehealth-full-time-or-part-time-w?utm_source=api) |
-| Kong | Deal Desk Director - International | Staff / Principal | — | Multi-Region Remote | 2026-12-18 | [Apply](https://himalayas.app/companies/kong/jobs/deal-desk-director-international-7509237532?utm_source=api) |
-| Kong | Software Engineer AI Gateway | Mid-Level | €63.8k–€78.8k | Multi-Region Remote | 2026-12-18 | [Apply](https://himalayas.app/companies/kong/jobs/software-engineer-ai-gateway-4666465496?utm_source=api) |
-| Jerry | Legal Operations Associate, Compliance & Automation | Entry / Junior | $65k–$90k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/jerry/jobs/legal-operations-associate-compliance-automation-696841897?utm_source=api) |
-| Immiland Canada | Desarrollador/a -React Native | Senior | — | Multi-Region Remote | 2026-12-18 | [Apply](https://himalayas.app/companies/immiland-canada/jobs/desarrollador-a-react-native?utm_source=api) |
-| GuidePoint Security LLC | Associate IGA Engineer (Remote in the US) | Entry / Junior | — | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/guidepoint-security-llc/jobs/associate-iga-engineer-remote-in-the-us?utm_source=api) |
-| Five9 | Public Relations Manager - Contractor | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://himalayas.app/companies/five9/jobs/public-relations-manager-contractor?utm_source=api) |
-| Creative Chaos | Senior Native Developer (iOS & Android) | Senior | — | Multi-Region Remote | 2026-12-18 | [Apply](https://himalayas.app/companies/csquareonline/jobs/senior-native-developer-ios-android?utm_source=api) |
-| CorroHealth | Auditing & Education Consultant - Profee | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/corrohealth/jobs/auditing-education-consultant-profee?utm_source=api) |
-| Cohere | Software Engineer, Product Infrastructure — Performance and Scalability | Mid-Level | CA$280k–CA$415k | Americas / Canada | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91) |
-| Cohere | Software Engineer, Product Infrastructure — Cloud Platform | Mid-Level | CA$280k–CA$415k | Americas / Canada | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8) |
-| Cohere | Software Engineer, Product Infrastructure — Reliability & Observability | Mid-Level | CA$280k–CA$415k | Multi-Region Remote | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c) |
-| Clera | Senior Technical Sales Lead, Life Sciences | Senior | $150k–$175k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/clera/jobs/senior-technical-sales-lead-life-sciences-1890988291?utm_source=api) |
-| Claritev | Associate Counsel - Vendor Legal | Entry / Junior | $140k–$165k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/claritev-com/jobs/associate-counsel-vendor-legal?utm_source=api) |
-| City Cast | City Cast Madison, 'Keep it Local' Newsletter Writer | Mid-Level | $40/hr | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/city-cast/jobs/city-cast-madison-keep-it-local-newsletter-writer?utm_source=api) |
-| CDW | Principal Lead Engineer - Azure AI - Managed Services | Staff / Principal | $156k–$240k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/cdw/jobs/principal-lead-engineer-azure-ai-managed-services?utm_source=api) |
-| Cars.com | Compliance Analyst | Mid-Level | $46.5k–$55.8k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/cars-com/jobs/compliance-analyst?utm_source=api) |
-| Brandwatch | Principal DevOps Engineer | Staff / Principal | — | LATAM Only | 2026-12-18 | [Apply](https://himalayas.app/companies/brandwatch/jobs/principal-devops-engineer?utm_source=api) |
-| AmerisourceBergen | Gestionnaire de cas bilingue/Bilingual Reimbursement Specialist | Mid-Level | CA$45.9k–CA$71.9k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/amerisourcebergen/jobs/gestionnaire-de-cas-bilingue-bilingual-reimbursement-specialist?utm_source=api) |
+| Tendo | Principal Data Analyst | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169750-principal-data-analyst) |
+| Tendo | Clinical Documentation Specialist (CDS) | Mid-Level | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169746-clinical-documentation-specialist-cds) |
+| Submittable | Director, Technical Program Management | Staff / Principal | $145k–$165k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/submittable/jobs/director-technical-program-management?utm_source=api) |
+| StackAdapt | Commercial Counsel | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169751-commercial-counsel-8) |
+| StackAdapt | Account Manager, Quebec | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169748-account-manager-quebec) |
+| StackAdapt | Account Manager, PNW | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169742-account-manager-pnw) |
+| SEIDOR | Data Specialist | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://himalayas.app/companies/seidor/jobs/data-specialist?utm_source=api) |
+| Rillet | Head of Security | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169744-head-of-security-2) |
+| Real Gaming | Director of Growth Marketing | Staff / Principal | $8k–$12k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/real-gaming/jobs/director-of-growth-marketing?utm_source=api) |
+| Qualified Digital | Lead Adobe Journey Optimizer (AJO) Architect | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169707-lead-adobe-journey-optimizer-ajo-architect) |
+| Qualified Digital | Lead Adobe Experience Platform (AEP) Architect | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169704-lead-adobe-experience-platform-aep-architect) |
+| Prophecy | Enterprise Account Executive | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169700-enterprise-account-executive-56) |
+| Proof | Client Service Operations Manager, Creditors Rights | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169705-client-service-operations-manager-creditors-rights) |
 
-*Showing 25 of 2326 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2298 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
