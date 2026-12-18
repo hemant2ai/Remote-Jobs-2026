@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-18 (UTC)
-- **Live Remote Openings:** 2327 active remote jobs (462 with salary disclosed • 505 Worldwide / Anywhere)
+- **Live Remote Openings:** 2312 active remote jobs (458 with salary disclosed • 507 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`976`), Mid-Level (`918`), Staff / Principal (`390`), Entry / Junior (`41`), Intern (`2`)
-- **Top Categories:** Engineering (`695`), Sales & Marketing (`476`), AI & Data (`230`), Cloud & DevOps (`148`), Product & Design (`129`)
-- **Feed Sources:** Live: Greenhouse (`1521`), Live: Ashby (`550`), Live: RemoteOK (`92`), Live: Jobicy (`50`), Live: WorkingNomads (`40`), Live: Arbeitnow (`23`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Remotive (`13`)
+- **Seniority Breakdown:** Senior (`977`), Mid-Level (`908`), Staff / Principal (`384`), Entry / Junior (`39`), Intern (`4`)
+- **Top Categories:** Engineering (`692`), Sales & Marketing (`473`), AI & Data (`228`), Cloud & DevOps (`148`), Product & Design (`126`)
+- **Feed Sources:** Live: Greenhouse (`1517`), Live: Ashby (`549`), Live: RemoteOK (`92`), Live: Jobicy (`48`), Live: WorkingNomads (`39`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Arbeitnow (`16`), Live: Remotive (`13`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,11 +54,9 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Xtentio Consulting GmbH | MDM Consultant | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://www.arbeitnow.com/jobs/companies/xtentio-consulting-gmbh/mdm-consultant-berlin-463565) |
-| Xsolla | Senior Database Administrator | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://himalayas.app/companies/xsolla/jobs/senior-database-administrator?utm_source=api) |
-| Xsolla | Developer Evangelist - Community | Mid-Level | $150k–$175k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/xsolla/jobs/developer-evangelist-community?utm_source=api) |
+| Zscaler | Account Executive - Enterprise | Staff / Principal | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169924-account-executive-enterprise-9) |
+| Workera | Skills Strategy Manager | Senior | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/workera/jobs/4759208005) |
 | Wikimedia Foundation | Election Liaison (Contract) | Mid-Level | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8357083) |
-| WeVote | Product Marketing Lead | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/wevote/jobs/product-marketing-lead?utm_source=api) |
 | Welo Global | MSR Project - Spanish (Spain) Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169849-msr-project-spanish-spain-culture-expert-v2) |
 | Welo Global | MSR Project - Korean Culture Expert (V2) | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169847-msr-project-korean-culture-expert-v2) |
 | Welo Global | MSR Project - German Quality Control | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169845-msr-project-german-quality-control) |
@@ -76,11 +74,13 @@ flowchart LR
 | Welo Global | English to Korean Linguist & Copy Editor for UI, Product & Marketing Content | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169819-english-to-korean-linguist-copy-editor-for-ui-product-marketing-content) |
 | Welo Global | Data Annotation Project Manager | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169816-data-annotation-project-manager) |
 | Welo Global | Bulgarian Localization QA Tester / Proofreader | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169814-bulgarian-localization-qa-tester-proofreader-2) |
-| Welo Global | Bellatrix: Japanese > Simplified Chinese Lyric Translation Reviewer | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169812-bellatrix-japanese-simplified-chinese-lyric-translation-reviewer) |
-| Welo Global | Bellatrix: Japanese > Korean Lyric Translation Reviewer | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169810-bellatrix-japanese-korean-lyric-translation-reviewer) |
-| Welo Global | Bellatrix: English > Turkish Lyric Translation Reviewer | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169808-bellatrix-english-turkish-lyric-translation-reviewer) |
+| veeamsoftware | Senior Account Executive, Commercial Accounts | Senior | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623) |
+| Vanta | Founding Mid Market Account Executive, Canada | Mid-Level | CA$286k–CA$336k | Americas / Canada | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/vanta/7ac110f0-8f6d-4edb-81ad-e0f8530326b2) |
+| Value-Based RCM, Inc. | Senior Director of Sales | Staff / Principal | $150k–$300k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/value-based-rcm-inc/jobs/senior-director-of-sales?utm_source=api) |
+| UserGems | Customer Success Manager | Senior | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/usergems/jobs/5353624004) |
+| Upwork | Corporate & Securities Paralegal | Mid-Level | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/upwork/jobs/8238862003) |
 
-*Showing 25 of 2327 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2312 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
