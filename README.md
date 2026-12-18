@@ -25,11 +25,11 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 
 <!-- REMOTE_STATS:START -->
 - **Last Synced:** 2026-12-18 (UTC)
-- **Live Remote Openings:** 2298 active remote jobs (455 with salary disclosed • 510 Worldwide / Anywhere)
+- **Live Remote Openings:** 2327 active remote jobs (462 with salary disclosed • 505 Worldwide / Anywhere)
 - **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`973`), Mid-Level (`888`), Staff / Principal (`392`), Entry / Junior (`42`), Intern (`3`)
-- **Top Categories:** Engineering (`687`), Sales & Marketing (`470`), AI & Data (`220`), Cloud & DevOps (`153`), Product & Design (`127`)
-- **Feed Sources:** Live: Greenhouse (`1521`), Live: Ashby (`547`), Live: RemoteOK (`92`), Live: Jobicy (`40`), Live: WorkingNomads (`40`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Remotive (`13`), Live: Arbeitnow (`7`)
+- **Seniority Breakdown:** Senior (`976`), Mid-Level (`918`), Staff / Principal (`390`), Entry / Junior (`41`), Intern (`2`)
+- **Top Categories:** Engineering (`695`), Sales & Marketing (`476`), AI & Data (`230`), Cloud & DevOps (`148`), Product & Design (`129`)
+- **Feed Sources:** Live: Greenhouse (`1521`), Live: Ashby (`550`), Live: RemoteOK (`92`), Live: Jobicy (`50`), Live: WorkingNomads (`40`), Live: Arbeitnow (`23`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Remotive (`13`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,33 +54,33 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| Zocks | Principal Content Marketer | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169749-principal-content-marketer) |
-| Zocks | Enterprise Account Executive | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169745-enterprise-account-executive-57) |
-| Voltera Power | Design Manager (EV Infrastructure) | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169702-design-manager-ev-infrastructure) |
-| Vestis | Director, Digital Marketing | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/vestis/jobs/director-digital-marketing-9980512035?utm_source=api) |
-| Verse | Customer Success Manager | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169743-customer-success-manager-11) |
-| Veeam Software | Sovereign Cloud Manager | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169729-sovereign-cloud-manager) |
-| Veeam Software | Senior Account Executive, Commercial Accounts | Senior | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169726-senior-account-executive-commercial-accounts) |
-| Veeam Software | Director, Public Sector – UK&I | Staff / Principal | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169724-director-public-sector-uk-i) |
-| Vanta | Founding Mid Market Account Executive, Canada | Mid-Level | CA$286k–CA$336k | Americas / Canada | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/vanta/7ac110f0-8f6d-4edb-81ad-e0f8530326b2) |
-| Vanilla Technologies | Senior Product Manager | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169747-senior-product-manager-25) |
-| Upwork | Executive Assistant to Chief Operating and Legal Officer | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/upwork/jobs/8221084003) |
-| Theknotworldwide | Account Executive New Business, French Market (based in Barcelona) | Mid-Level | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://www.arbeitnow.fr/jobs/companies/theknotworldwide/remote-account-executive-new-business-french-market-based-in-barcelona-288298) |
-| Tendo | Principal Data Analyst | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169750-principal-data-analyst) |
-| Tendo | Clinical Documentation Specialist (CDS) | Mid-Level | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169746-clinical-documentation-specialist-cds) |
-| Submittable | Director, Technical Program Management | Staff / Principal | $145k–$165k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/submittable/jobs/director-technical-program-management?utm_source=api) |
-| StackAdapt | Commercial Counsel | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169751-commercial-counsel-8) |
-| StackAdapt | Account Manager, Quebec | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169748-account-manager-quebec) |
-| StackAdapt | Account Manager, PNW | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169742-account-manager-pnw) |
-| SEIDOR | Data Specialist | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://himalayas.app/companies/seidor/jobs/data-specialist?utm_source=api) |
-| Rillet | Head of Security | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169744-head-of-security-2) |
-| Real Gaming | Director of Growth Marketing | Staff / Principal | $8k–$12k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/real-gaming/jobs/director-of-growth-marketing?utm_source=api) |
-| Qualified Digital | Lead Adobe Journey Optimizer (AJO) Architect | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169707-lead-adobe-journey-optimizer-ajo-architect) |
-| Qualified Digital | Lead Adobe Experience Platform (AEP) Architect | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169704-lead-adobe-experience-platform-aep-architect) |
-| Prophecy | Enterprise Account Executive | Staff / Principal | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169700-enterprise-account-executive-56) |
-| Proof | Client Service Operations Manager, Creditors Rights | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169705-client-service-operations-manager-creditors-rights) |
+| Xtentio Consulting GmbH | MDM Consultant | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://www.arbeitnow.com/jobs/companies/xtentio-consulting-gmbh/mdm-consultant-berlin-463565) |
+| Xsolla | Senior Database Administrator | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://himalayas.app/companies/xsolla/jobs/senior-database-administrator?utm_source=api) |
+| Xsolla | Developer Evangelist - Community | Mid-Level | $150k–$175k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/xsolla/jobs/developer-evangelist-community?utm_source=api) |
+| Wikimedia Foundation | Election Liaison (Contract) | Mid-Level | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8357083) |
+| WeVote | Product Marketing Lead | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/wevote/jobs/product-marketing-lead?utm_source=api) |
+| Welo Global | MSR Project - Spanish (Spain) Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169849-msr-project-spanish-spain-culture-expert-v2) |
+| Welo Global | MSR Project - Korean Culture Expert (V2) | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169847-msr-project-korean-culture-expert-v2) |
+| Welo Global | MSR Project - German Quality Control | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169845-msr-project-german-quality-control) |
+| Welo Global | MSR Project - German Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169843-msr-project-german-culture-expert-v2) |
+| Welo Global | MSR Project - French (France) Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169841-msr-project-french-france-culture-expert-v2) |
+| Welo Global | MSR Project - English (United Kingdom) Quality Control | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169839-msr-project-english-united-kingdom-quality-control) |
+| Welo Global | MSR Project - English (United Kingdom) Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169837-msr-project-english-united-kingdom-culture-expert-v2) |
+| Welo Global | Lithuanian Localization QA Tester / Proofreader | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169835-lithuanian-localization-qa-tester-proofreader) |
+| Welo Global | Life Sciences Project Manager | Senior | — | LATAM Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169833-life-sciences-project-manager) |
+| Welo Global | Kazakh Localization QA Tester / Proofreader | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169831-kazakh-localization-qa-tester-proofreader-2) |
+| Welo Global | Global Sales Manager - Life Sciences | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169828-global-sales-manager-life-sciences) |
+| Welo Global | German to English Linguists for Patent | Mid-Level | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169826-german-to-english-linguists-for-patent) |
+| Welo Global | English to Ukrainian Linguist & Copy Editor for UI, Product & Marketing Content | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169823-english-to-ukrainian-linguist-copy-editor-for-ui-product-marketing-content) |
+| Welo Global | English to Latvian Review Lead for UI, Marketing & Product Content | Senior | — | APAC / India Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169821-english-to-latvian-review-lead-for-ui-marketing-product-content-2) |
+| Welo Global | English to Korean Linguist & Copy Editor for UI, Product & Marketing Content | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169819-english-to-korean-linguist-copy-editor-for-ui-product-marketing-content) |
+| Welo Global | Data Annotation Project Manager | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169816-data-annotation-project-manager) |
+| Welo Global | Bulgarian Localization QA Tester / Proofreader | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169814-bulgarian-localization-qa-tester-proofreader-2) |
+| Welo Global | Bellatrix: Japanese > Simplified Chinese Lyric Translation Reviewer | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169812-bellatrix-japanese-simplified-chinese-lyric-translation-reviewer) |
+| Welo Global | Bellatrix: Japanese > Korean Lyric Translation Reviewer | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169810-bellatrix-japanese-korean-lyric-translation-reviewer) |
+| Welo Global | Bellatrix: English > Turkish Lyric Translation Reviewer | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169808-bellatrix-english-turkish-lyric-translation-reviewer) |
 
-*Showing 25 of 2298 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
+*Showing 25 of 2327 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
 
 ---
