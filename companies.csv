@@ -1,7 +1,7 @@
 Company,Category,ATS Source,Open Remote Roles,Career Link
 Cloudflare,Cloud & Security,Greenhouse,92,https://www.cloudflare.com/careers/jobs/
 Atlassian,Collaboration & DevTools,Manual,0,https://www.atlassian.com/company/careers
-GitLab,DevSecOps (Remote-First),Greenhouse,210,https://about.gitlab.com/jobs/
+GitLab,DevSecOps (Remote-First),Greenhouse,209,https://about.gitlab.com/jobs/
 Docker,Containers & DevTools,Ashby,28,https://www.docker.com/career-openings/
 Shopify,E-Commerce Platform,Manual,0,https://www.shopify.com/careers
 Upwork,Freelance Marketplace,Greenhouse,4,https://www.upwork.com/careers/jobs/explore
@@ -11,7 +11,7 @@ Confluent,Data Streaming,Manual,0,https://careers.confluent.io/
 DigitalOcean,Cloud & DevOps (Remote-First),Greenhouse,65,https://www.digitalocean.com/careers
 Grafana Labs,Observability & Cloud (Remote-First),Greenhouse,109,https://grafana.com/about/careers/
 Vercel,Frontend Cloud & AI,Greenhouse,7,https://vercel.com/careers
-Zapier,Workflow Automation (Remote-First),Ashby,1,https://zapier.com/jobs
+Zapier,Workflow Automation (Remote-First),Ashby,2,https://zapier.com/jobs
 Sentry,Developer Observability,Ashby,0,https://sentry.io/careers/
 DocuSign,Digital Agreements,Manual,0,https://careers.docusign.com/jobs
 Cloudbeds,Hospitality SaaS,Greenhouse,42,https://www.cloudbeds.com/careers/
@@ -23,14 +23,14 @@ VAST Data,AI Data Infrastructure,Manual,0,https://vastdata.com/careers/
 Faire,Wholesale Marketplace,Greenhouse,0,https://www.faire.com/careers/openings
 Patreon,Creator Economy,Ashby,1,https://www.patreon.com/careers
 Abnormal Security,AI Email Security,Greenhouse,0,https://careers.abnormalsecurity.com/open-roles
-Upstart,AI Lending & Fintech,Greenhouse,54,https://careers.upstart.com/
+Upstart,AI Lending & Fintech,Greenhouse,55,https://careers.upstart.com/
 Deltek,Enterprise SaaS,Manual,0,https://www.deltek.com/en/about/careers
 Quest Software,IT Management Software,Manual,0,https://www.quest.com/company/careers.aspx
 Cengage Group,EdTech & Learning,Manual,0,https://cengage.wd5.myworkdayjobs.com/CengageNorthAmericaCareers
 McGraw Hill,EdTech & Publishing,Manual,0,https://careers.mheducation.com/jobs
 Rec Room,Gaming & Social VR,Manual,0,https://recroom.com/careers
 Hims & Hers,Digital Health,Manual,0,https://www.hims.com/careers
-Workiva,Financial Reporting SaaS,Manual,0,https://workiva.wd1.myworkdayjobs.com/careers
+Workiva,Financial Reporting SaaS,Manual,1,https://workiva.wd1.myworkdayjobs.com/careers
 Appcues,Product Adoption SaaS,Ashby,1,https://www.appcues.com/careers
 Constructor,AI Search & Discovery,Ashby,37,https://constructor.io/about/careers/
 Contra,Independent Work Platform (Remote-First),Ashby,2,https://contra.com/careers
@@ -55,11 +55,11 @@ Symetra,Insurance & Financial Services,Manual,0,https://www.symetra.com/careers
 Quantum,Data Storage & AI Infrastructure,Ashby,0,https://jobs.ashbyhq.com/quantum
 Angel One,Fintech & Trading (India),Manual,0,https://www.angelone.in/careers
 Elastic,Search & Observability,Greenhouse,192,https://boards.greenhouse.io/elastic
-Netlify,Web Cloud Platform,Greenhouse,3,https://boards.greenhouse.io/netlify
-Tailscale,Networking & Security,Greenhouse,46,https://boards.greenhouse.io/tailscale
+Netlify,Web Cloud Platform,Greenhouse,2,https://boards.greenhouse.io/netlify
+Tailscale,Networking & Security,Greenhouse,47,https://boards.greenhouse.io/tailscale
 Mozilla,Open Web & AI,Greenhouse,43,https://boards.greenhouse.io/mozilla
 Wikimedia Foundation,Open Knowledge,Greenhouse,14,https://boards.greenhouse.io/wikimedia
-Fivetran,Data Pipelines,Greenhouse,25,https://boards.greenhouse.io/fivetran
+Fivetran,Data Pipelines,Greenhouse,24,https://boards.greenhouse.io/fivetran
 MongoDB,Databases / Cloud,Greenhouse,0,https://boards.greenhouse.io/mongodb
 Datadog,Cloud Monitoring,Greenhouse,48,https://boards.greenhouse.io/datadog
 Block,Fintech / Payments,Greenhouse,1,https://boards.greenhouse.io/block
@@ -76,19 +76,19 @@ Spotify,Consumer Tech / Audio,Lever,0,https://jobs.lever.co/spotify
 Zoox,Autonomous Vehicles,Lever,0,https://jobs.lever.co/zoox
 Wealthfront,Fintech,Lever,7,https://jobs.lever.co/wealthfront
 PostHog,Open Source Analytics,Ashby,5,https://posthog.com/careers
-Supabase,Open Source Backend,Ashby,80,https://jobs.ashbyhq.com/supabase
+Supabase,Open Source Backend,Ashby,82,https://jobs.ashbyhq.com/supabase
 Linear,Developer Tools,Ashby,21,https://jobs.ashbyhq.com/linear
 Ashby,Recruiting SaaS,Ashby,57,https://jobs.ashbyhq.com/ashby
 Render,Cloud Hosting,Ashby,39,https://jobs.ashbyhq.com/render
-Vanta,Security Compliance,Ashby,17,https://jobs.ashbyhq.com/vanta
+Vanta,Security Compliance,Ashby,16,https://jobs.ashbyhq.com/vanta
 Cursor,AI Developer Tools,Ashby,0,https://cursor.com/careers
 Modal,AI Cloud Infrastructure,Ashby,1,https://jobs.ashbyhq.com/modal
-ElevenLabs,Voice & Audio AI,Ashby,80,https://jobs.ashbyhq.com/elevenlabs
+ElevenLabs,Voice & Audio AI,Ashby,78,https://jobs.ashbyhq.com/elevenlabs
 Perplexity,AI Search,Ashby,2,https://jobs.ashbyhq.com/perplexity
 Notion,Productivity / Software,Ashby,1,https://jobs.ashbyhq.com/notion
 Ramp,Fintech / Automation,Ashby,26,https://jobs.ashbyhq.com/ramp
-Cohere,Enterprise AI,Ashby,91,https://jobs.ashbyhq.com/cohere
-OpenAI,AI Research,Ashby,38,https://jobs.ashbyhq.com/openai
+Cohere,Enterprise AI,Ashby,92,https://jobs.ashbyhq.com/cohere
+OpenAI,AI Research,Ashby,37,https://jobs.ashbyhq.com/openai
 Replit,AI Developer Tools,Ashby,3,https://jobs.ashbyhq.com/replit
 Suno,Generative Audio AI,Ashby,0,https://jobs.ashbyhq.com/suno
 Harvey,Legal AI,Ashby,16,https://jobs.ashbyhq.com/harvey

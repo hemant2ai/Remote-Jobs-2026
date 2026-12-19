@@ -24,12 +24,12 @@ A **centralized, auto-updated remote jobs hub** combining a curated directory of
 ## 📊 Live Snapshot
 
 <!-- REMOTE_STATS:START -->
-- **Last Synced:** 2026-12-18 (UTC)
-- **Live Remote Openings:** 2312 active remote jobs (458 with salary disclosed • 507 Worldwide / Anywhere)
-- **Curated Remote Companies:** 93 companies (51 with live ATS feeds active)
-- **Seniority Breakdown:** Senior (`977`), Mid-Level (`908`), Staff / Principal (`384`), Entry / Junior (`39`), Intern (`4`)
-- **Top Categories:** Engineering (`692`), Sales & Marketing (`473`), AI & Data (`228`), Cloud & DevOps (`148`), Product & Design (`126`)
-- **Feed Sources:** Live: Greenhouse (`1517`), Live: Ashby (`549`), Live: RemoteOK (`92`), Live: Jobicy (`48`), Live: WorkingNomads (`39`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Arbeitnow (`16`), Live: Remotive (`13`)
+- **Last Synced:** 2026-12-19 (UTC)
+- **Live Remote Openings:** 2312 active remote jobs (462 with salary disclosed • 513 Worldwide / Anywhere)
+- **Curated Remote Companies:** 93 companies (52 with live ATS feeds active)
+- **Seniority Breakdown:** Senior (`970`), Mid-Level (`910`), Staff / Principal (`384`), Entry / Junior (`45`), Intern (`3`)
+- **Top Categories:** Engineering (`689`), Sales & Marketing (`472`), AI & Data (`229`), Cloud & DevOps (`150`), Product & Design (`128`)
+- **Feed Sources:** Live: Greenhouse (`1515`), Live: Ashby (`549`), Live: RemoteOK (`94`), Live: Jobicy (`48`), Live: WorkingNomads (`39`), Live: Himalayas (`20`), Live: Lever (`18`), Live: Arbeitnow (`16`), Live: Remotive (`13`)
 <!-- REMOTE_STATS:END -->
 
 ---
@@ -54,31 +54,31 @@ flowchart LR
 <!-- REMOTE_TABLE:START -->
 | Company | Role | Level | Salary | Scope / Region | Posted | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
+| Workiva | Account Executive - Corporate Commercial Expansions | Mid-Level | $172k–$280k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/workiva/jobs/account-executive-corporate-commercial-expansions?utm_source=api) |
+| Vestd | SMB Accountant Executive - UK | Mid-Level | £50k | EMEA / Europe Only | 2026-12-19 | [Apply](https://himalayas.app/companies/vestd/jobs/smb-accountant-executive-uk?utm_source=api) |
+| Supabase | Support Associate | Entry / Junior | — | Worldwide / Anywhere | 2026-12-19 | [Apply](https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902) |
+| Revolution Learning | Part-Time Sales & Marketing Associate | Entry / Junior | $35/hr | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/revolution-learning/jobs/part-time-sales-marketing-associate?utm_source=api) |
+| RARO RECRUTAMENTO EM TI LTDA. | Pessoa DevOps Sênior | Senior | — | LATAM Only | 2026-12-19 | [Apply](https://himalayas.app/companies/raro-recrutamento-em-ti-ltda/jobs/pessoa-devops-senior?utm_source=api) |
+| nicos GmbH | Junior Account Manager (m/w/d) - Managed Services, Enterprise & Mittelstand | Entry / Junior | — | EMEA / Europe Only | 2026-12-19 | [Apply](https://himalayas.app/companies/nicos-gmbh/jobs/junior-account-manager-m-w-d-managed-services-enterprise-mittelstand?utm_source=api) |
+| Moffitt Cancer Center | REV CYCLE SYSTEMS ANALYST II | Mid-Level | $81k–$123.4k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/moffitt-cancer-center/jobs/rev-cycle-systems-analyst-ii?utm_source=api) |
+| Ideasoft | QA Automation Engineer (Backend) | Mid-Level | — | Worldwide / Anywhere | 2026-12-19 | [Apply](https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912) |
+| HireBoost | Paid Ads Specialist | Mid-Level | $2.5k–$3k | LATAM Only | 2026-12-19 | [Apply](https://himalayas.app/companies/hireboost/jobs/paid-ads-specialist?utm_source=api) |
+| HealthSnap | Bilingual - Spanish/English LPN Care Navigator | Entry / Junior | $22–$27/hr | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/healthsnap/jobs/bilingual-spanish-english-lpn-care-navigator?utm_source=api) |
+| EquipNet | Wholesale Merchandise Sales Representative | Entry / Junior | $75k–$85k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/equipnet/jobs/wholesale-merchandise-sales-representative?utm_source=api) |
+| Electronic Arts | UX Intern &  Test | Intern | — | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/electronic-arts/jobs/ux-intern-test?utm_source=api) |
+| EAB (Education Advisory Board) | Senior Director, Research Advisory Services Terrain Lead (Higher Ed Advancement | Staff / Principal | $95k–$140k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/eab-education-advisory-board/jobs/senior-director-research-advisory-services-terrain-lead-higher-ed-advancement?utm_source=api) |
+| Davies North America | Claim Counsel - D&O/Professional Liability | Senior | $110k–$135k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/davies-north-america/jobs/claim-counsel-d-o-professional-liability?utm_source=api) |
+| CROZ DACH GmbH | Db2 for z/OS Systems Programmer / DBA (w/m/d) in Voll- oder Teilzeit | Mid-Level | €80k–€100k | Multi-Region Remote | 2026-12-19 | [Apply](https://himalayas.app/companies/crozdach/jobs/db2-for-z-os-systems-programmer-dba-w-m-d-in-voll-oder-teilzeit?utm_source=api) |
+| Clera | Founding Engineer | Senior | $156k–$182k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/clera/jobs/founding-engineer-2343761073?utm_source=api) |
+| Clera | Regional VP Sales, West | Staff / Principal | — | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/clera/jobs/regional-vp-sales-west-9412067950?utm_source=api) |
+| Clera | Product Engineer, Healthcare Operations | Mid-Level | — | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/clera/jobs/product-engineer-healthcare-operations?utm_source=api) |
+| Clera | Chief of Staff to the CEO | Staff / Principal | $150k–$225k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/clera/jobs/chief-of-staff-to-the-ceo?utm_source=api) |
+| Aran Industries | Founding Member of Technical Staff - Power Systems Engineer | Staff / Principal | $200k–$275k | Americas / Canada | 2026-12-19 | [Apply](https://himalayas.app/companies/aran-industries/jobs/founding-member-of-technical-staff-power-systems-engineer?utm_source=api) |
+| AlphaPet Ventures GmbH | AI & Project Manager (m/w/d) | Senior | — | EMEA / Europe Only | 2026-12-19 | [Apply](https://himalayas.app/companies/alphapet-ventures-gmbh/jobs/ai-project-manager-m-w-d-8232160400?utm_source=api) |
+| AIR | MultiCloud Solution Architect \| Remote | Mid-Level | — | LATAM Only | 2026-12-19 | [Apply](https://himalayas.app/companies/aircompany/jobs/multicloud-solution-architect-remote?utm_source=api) |
 | Zscaler | Account Executive - Enterprise | Staff / Principal | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169924-account-executive-enterprise-9) |
-| Workera | Skills Strategy Manager | Senior | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/workera/jobs/4759208005) |
-| Wikimedia Foundation | Election Liaison (Contract) | Mid-Level | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/wikimedia/jobs/8357083) |
-| Welo Global | MSR Project - Spanish (Spain) Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169849-msr-project-spanish-spain-culture-expert-v2) |
-| Welo Global | MSR Project - Korean Culture Expert (V2) | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169847-msr-project-korean-culture-expert-v2) |
-| Welo Global | MSR Project - German Quality Control | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169845-msr-project-german-quality-control) |
-| Welo Global | MSR Project - German Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169843-msr-project-german-culture-expert-v2) |
-| Welo Global | MSR Project - French (France) Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169841-msr-project-french-france-culture-expert-v2) |
-| Welo Global | MSR Project - English (United Kingdom) Quality Control | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169839-msr-project-english-united-kingdom-quality-control) |
-| Welo Global | MSR Project - English (United Kingdom) Culture Expert (V2) | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169837-msr-project-english-united-kingdom-culture-expert-v2) |
-| Welo Global | Lithuanian Localization QA Tester / Proofreader | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169835-lithuanian-localization-qa-tester-proofreader) |
-| Welo Global | Life Sciences Project Manager | Senior | — | LATAM Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169833-life-sciences-project-manager) |
-| Welo Global | Kazakh Localization QA Tester / Proofreader | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169831-kazakh-localization-qa-tester-proofreader-2) |
-| Welo Global | Global Sales Manager - Life Sciences | Senior | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169828-global-sales-manager-life-sciences) |
-| Welo Global | German to English Linguists for Patent | Mid-Level | — | Americas / Canada | 2026-12-18 | [Apply](https://jobicy.com/jobs/169826-german-to-english-linguists-for-patent) |
-| Welo Global | English to Ukrainian Linguist & Copy Editor for UI, Product & Marketing Content | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169823-english-to-ukrainian-linguist-copy-editor-for-ui-product-marketing-content) |
-| Welo Global | English to Latvian Review Lead for UI, Marketing & Product Content | Senior | — | APAC / India Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169821-english-to-latvian-review-lead-for-ui-marketing-product-content-2) |
-| Welo Global | English to Korean Linguist & Copy Editor for UI, Product & Marketing Content | Mid-Level | — | Multi-Region Remote | 2026-12-18 | [Apply](https://jobicy.com/jobs/169819-english-to-korean-linguist-copy-editor-for-ui-product-marketing-content) |
-| Welo Global | Data Annotation Project Manager | Senior | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169816-data-annotation-project-manager) |
-| Welo Global | Bulgarian Localization QA Tester / Proofreader | Mid-Level | — | EMEA / Europe Only | 2026-12-18 | [Apply](https://jobicy.com/jobs/169814-bulgarian-localization-qa-tester-proofreader-2) |
-| veeamsoftware | Senior Account Executive, Commercial Accounts | Senior | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://www.arbeitnow.ch/jobs/companies/veeamsoftware/remote-senior-account-executive-commercial-accounts-49623) |
-| Vanta | Founding Mid Market Account Executive, Canada | Mid-Level | CA$286k–CA$336k | Americas / Canada | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/vanta/7ac110f0-8f6d-4edb-81ad-e0f8530326b2) |
-| Value-Based RCM, Inc. | Senior Director of Sales | Staff / Principal | $150k–$300k | Americas / Canada | 2026-12-18 | [Apply](https://himalayas.app/companies/value-based-rcm-inc/jobs/senior-director-of-sales?utm_source=api) |
-| UserGems | Customer Success Manager | Senior | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/usergems/jobs/5353624004) |
-| Upwork | Corporate & Securities Paralegal | Mid-Level | — | Worldwide / Anywhere | 2026-12-18 | [Apply](https://job-boards.greenhouse.io/upwork/jobs/8238862003) |
+| Zapier | Sr. Backend Engineer | Senior | ₹6410.1k–₹9615.1k | APAC / India Only | 2026-12-18 | [Apply](https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8) |
+| Z1 Tech | Account Executive, Ad Sales | Mid-Level | — | US Work Auth Only | 2026-12-18 | [Apply](https://remoteOK.com/remote-jobs/remote-account-executive-ad-sales-z1-tech-1139121) |
 
 *Showing 25 of 2312 live remote jobs. Browse & filter all listings in the [Interactive Web Portal](https://hemant2ai.github.io/Remote-Jobs-2026/) or [`Remote_Jobs.csv`](Remote_Jobs.csv).*
 <!-- REMOTE_TABLE:END -->
